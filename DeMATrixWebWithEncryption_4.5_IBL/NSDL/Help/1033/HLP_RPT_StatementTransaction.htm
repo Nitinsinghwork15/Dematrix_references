@@ -1,0 +1,228 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"> <!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<title>Statement Transaction Report</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252">
+		<link rel="stylesheet" href="MSPC.css" type="text/css">
+		<LINK href="../../css/eDPBOSS.CSS" type="text/css" rel="stylesheet">
+			<script language="JScript" src="MSPC.js"></script>
+	</head>
+	<body>
+		<a name="top">
+			<h4>Statement Transaction Report</h4>
+		</a>
+		<p>
+			This&nbsp;page&nbsp;facilitates&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+		<UL>
+			<LI>
+				<P><A href="#Overview"> Overview</A></P>
+			<LI>
+				<P><A href="#InpParams"> Input Parameters</A></P>
+			<LI>
+				<P><A href="#ViewRpt"> Generating the Report </A>
+				</P>
+			</LI>
+		</UL>
+		<P>&nbsp;</P>
+		<P>
+			<a name="Overview"><b><u>Overview</u></b> </a>
+		</P>
+		<P>Statement Transaction report prints clients day to day transactions done with 
+			the DP. This report is available for Simple and Clearing members . The details 
+			of client's transaction with his balance for every single ISIN with whom he has 
+			transacted is printed in the report. The user is provided with various options 
+			with which he can synchronious his output.
+		</P>
+		<P>&nbsp;</P>
+		<P><A name="InpParams"><b><u>Input Parameters</u></b></A></P>
+		<P>Following are various options provided for viewing the report:</P>
+		<table ID="Table3" style="WIDTH: 556px; HEIGHT: 209px" border="1">
+			<tr>
+				<td width="15%">Client Type
+				</td>
+				<td width="45%">This is a drop down list with the options SIMPLE and CLEARING. In 
+					order to view the report for Simple members select the SIMPLE option and for 
+					clearing members the CLEARING option.
+				</td>
+			</tr>
+			<tr>
+				<td>Branch</td>
+				<td>By default the value displayed is blank. In order to view report for clients 
+					belonging to a specific Branch, the Branch code can be given. To view report 
+					for all branches leave the field blank.
+				</td>
+			</tr>
+			<tr>
+				<td>Scheme</td>
+				<td>By default the value displayed is blank. In order to view report for clients 
+					belonging to a specific Scheme, the Scheme code can be given. The Scheme 
+					considered for the client will be his current scheme. To view report 
+					irrespective of scheme leave the field blank.
+				</td>
+			</tr>
+			<tr>
+				<td>ISIN</td>
+				<td>By default the value displayed is blank. In order to view report for clients 
+					belonging to a specific ISIN, the ISIN code can be given. In order to view the 
+					report for all ISIN leave the field blank.
+				</td>
+			</tr>
+			<tr>
+				<td>Print</td>
+				<td>This parameter defines the type of data to be printed. The drop down is listed 
+					with TRANS, TRANS &amp; HOLDG and TRANS/HOLD.
+					<br>
+					<strong>TRANS:</strong>&nbsp;This option will print only clients having 
+					transactions. Also the clients transactions will be only printed even though 
+					holding for that client exists.
+					<br>
+					<strong>TRANS &amp; HOLDG:</strong>&nbsp;This option will print only clients 
+					having transactions. Here the client's transactions along with his holdings 
+					will be only printed.
+					<br>
+					<strong>TRANS/HOLD:</strong>&nbsp;This option will print clients having 
+					transactions or holdings. Here all clients having either holding or transaction 
+					will be printed.
+				</td>
+			</tr>
+			<tr>
+				<td>Report For</td>
+				<td>This option consists of three options namely ALL, GROUPED and NON GROUPED.
+					<br>
+					<strong>ALL:</strong>&nbsp;Selecting this option will print all clients 
+					irrespective whether the client belongs to a group or not.
+					<br>
+					<strong>GROUPED:</strong>&nbsp;This option will print clients belonging to a 
+					specific group. The group id has to be mentioned, discussed below.
+					<br>
+					<strong>NON GROUPED:</strong>&nbsp;Here all clients that do not belong to any 
+					group will be printed.
+				</td>
+			</tr>
+			<tr>
+				<td>Date</td>
+				<td>This is a mandatory field. Transactions of clients for the specified period 
+					will be printed.
+				</td>
+			</tr>
+			<tr>
+				<td>Client ID</td>
+				<td>This option is provided to view report for some specific clients. Client ID 
+					falling in this range will only be printed in the report. An optional input, if 
+					not provided will print all clients.
+				</td>
+			</tr>
+			<tr>
+				<td>Group ID</td>
+				<td>This input is avaliable only if the 'Report For' option mentioned above is 
+					selected as GROUPED. Client's exisiting in the given Group ID will be printed.
+				</td>
+			</tr>
+			<tr>
+				<td>Frequency</td>
+				<td>This is the Statement Frequency of client defined while creating the Schemes. 
+					If this option is checked it will not print all those clients whose Statement 
+					Frequency is defined as Not Applicable. Option left as unchecked will print all 
+					clients irrespective of their Statement Frequency.
+				</td>
+			</tr>
+			<tr>
+				<td>No Data To Print</td>
+				<td>This option is provided in order to print clients not having transactions or 
+					holding as per the PRINT input. The description printed for such clients will 
+					be 'No Data to print'. Now this will only be printed if this option is checked. 
+					Unchecked will leave this option not to print clients having no transaction or 
+					holding as per the PRINT input.
+				</td>
+			</tr>
+			<tr>
+				<td>PinCode - Wise</td>
+				<td>Sometimes in order to dispatch the reports city wise there is a need for 
+					Pincode - wise sorting. Option checked will print the report PinCode - Wise 
+					else it will be printed in the branch and client ID sorting.
+				</td>
+			</tr>
+			<tr>
+				<td>Text File</td>
+				<td>Text File option will print the report in DOT MATRIX format, specifically used 
+					to print on GENERIC printer drivers. The report will be avaliable in pure text 
+					format. This can be saved in a text file and printed from the DOS commmand to 
+					get the best results. At present this report is available only in Text File 
+					option and so this option is checked and not editable.
+				</td>
+			</tr>
+			<tr>
+				<td>Add Notes</td>
+				<td>This is a special feature provided to print disclaimer at the end of the report 
+					for each client. The notes if provided will be printed in the report.
+				</td>
+			</tr>
+		</table>
+		<P>&nbsp;</P>
+		<P><A name="ViewRpt"><b><u>Generating the Report</u></b></P>
+		<P>Following are steps to be followed for displaying the report:</P>
+		<UL>
+			<LI>
+				Choose the <STRONG>CLIENT TYPE</STRONG> from the drop down list. Select <STRONG>SIMPLE</STRONG>
+				for simple members and <STRONG>CLEARING</STRONG>
+			for clearing memebers.
+			<LI>
+				Enter the <STRONG>BRANCH</STRONG> in order to view report for a single branch. 
+				A button is provided on the right side of the field with <STRONG>[...]</STRONG>
+			This is a help list for the Branch. Click on this button to get the exisiting 
+			branches in the system.
+			<LI>
+				Specifiy the <STRONG>SCHEME</STRONG> to view report of clients belonging to a 
+				single scheme. A button is provided on the right side of the field with <STRONG>[...]</STRONG>
+			This is a help list for the Scheme. Click on this button to get the defined 
+			schemes in the system.
+			<LI>
+				Type in the <STRONG>ISIN</STRONG> for viewing report of single ISIN/Company. A 
+				button is provided on the right side of the field with <STRONG>[...]</STRONG>
+			This is a help list for the ISIN. Click on this button to get the avalibale 
+			isin's.
+			<LI>
+				Select the appropriate item from the <STRONG>PRINT</STRONG>
+			drop down list. Data in the report will be printed as per the selection made 
+			from this option.
+			<LI>
+				Choose the right radio options from the <STRONG>REPORT FOR</STRONG>
+			input. Clients printed in the report will depend on the selection of this 
+			option.
+			<LI>
+				Enter the <STRONG>DATE</STRONG>
+			range. The date should be in the DD/MM/YYYY format. Transactions for the given 
+			period will be displayed in the report.
+			<LI>
+				Specify the <STRONG>CLIENT</STRONG>
+			range for viewing report of clients falling under the specified range. 
+			Transactions for the ranged clients will be displayed in the report.
+			<LI>
+				The <STRONG>GROUP ID</STRONG>
+			field is valiable for the GROUPED report. Enter the Group ID to view report of 
+			clients belonging the the given Group ID.
+			<LI>
+				Check or Uncheck the <STRONG>FREQUENCY, NO DATA TO PRINT and PINCODE-WISE</STRONG>
+			options as per requirements.
+			<LI>
+				Click on <STRONG>ADD NOTES</STRONG>
+			to enter some notes to be printed in the report. A pop up will be displayed 
+			with four notes. Type in the notes to be printed one by one. click on OK to 
+			type in the notes in the report or CANCEL to not print the same.
+			<LI>
+				Click on <STRONG>VIEW REPORT</STRONG>
+			to generate the report. The report will be displayed in the Frame set below the 
+			parameters. If no data is avaliable for the given parameters a statement will 
+			be displayed in the frame as NO RECORDS FOUND.
+			<LI>
+				To print the report <STRONG>SELECT</STRONG> all the content from the Frame, 
+				then right click in the frame and select the <STRONG>COPY</STRONG> option. Open 
+				the notepad application. Right click and select the <STRONG>PASTE</STRONG> option. 
+				Now <STRONG>SAVE</STRONG> the notepad file as a .txt file. Set printer driver 
+				as <STRONG>GENERIC</STRONG> where the printer is attached. Now go to <STRONG>DOS 
+					COMMAND</STRONG> and type in the print command to print the report.
+			</LI>
+		</UL>
+		</A>
+	</body>
+</html>

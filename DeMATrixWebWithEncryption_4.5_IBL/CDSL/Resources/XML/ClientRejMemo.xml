@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="ACCT_ID" dbval="ACCT_ID"></KEY>
+		<KEY name="Client_ID" dbval="Client_ID"></KEY>
+		<KEY name="Client_Name" dbval="CLIENT_NAME"></KEY>
+		<KEY name="ADDRESS_1" dbval="ADDRESS_1"></KEY>
+		<KEY name="ADDRESS_2" dbval="ADDRESS_2"></KEY>
+		<KEY name="ADDRESS_3" dbval="ADDRESS_3"></KEY>
+		<KEY name="ZIP" dbval="ZIP"></KEY>
+		<KEY name="DP_Name" dbval="DP_Name"></KEY>
+		<KEY name="BRANCH_CODE" dbval="BRANCH_CODE"></KEY>
+		<KEY name="BRANCH_NAME" dbval="BRANCH_NAME"></KEY>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+	</KEYS>
+<LETTERBODY>
+<TEXTBLOCK>
+BRANCH :#BRANCH_CODE# / #BRANCH_NAME#                                         Date:#BUSINESS_DATE#
+To,
+#Client_Name#
+#ADDRESS_1#
+#ADDRESS_2#
+#ADDRESS_3#
+#ZIP#
+
+Ref: Rejection of Account Opening Form for ACCT-ID #ACCT_ID#
+		
+Dear Sir/Madam,
+	
+	With reference to the captioned subject we are rejecting the application
+	received by us on #BUSINESS_DATE# for the following reasons.
+
+</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="Rejection Reasons" maxlen="70" datatype="text" dateformat ="" align ="left" decimal="" dbfield="REJECTION_REASON"> </col>
+		</TABLEBLOCK>
+<TEXTBLOCK>	
+
+You are herby advised to rectify the above and submit the new application form.
+	
+Thank You
+For #DP_Name#
+
+Authorised Signatory.
+	
+</TEXTBLOCK>
+</LETTERBODY>
+</HEAD>

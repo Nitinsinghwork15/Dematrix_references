@@ -1,0 +1,80 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<META NAME="GENERATOR" Content="Microsoft Visual Studio 7.0">
+		<TITLE></TITLE>
+	</HEAD>
+	<BODY alink="blue" vlink="blue" link="Blue">
+		<table border="0" width="100%" ID="Table1" cellpadding="3" cellspacing="0">
+			<tr>
+				<td colspan="2" align="center" valign="middle" width="100%">
+					<font face="Verdana" size="1" color="DarkRed">Test Application</font>
+				</td>
+			</tr>
+			<tr>
+				<td width="50%" align="left" valign="middle">
+					<font color="blue" style="cursor:hand" title="Change Password" face="Verdana" size="1" onClick="ShowPopUp()">
+						<u>Change PassWord</u> </font>
+				</td>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1">To change 
+						the password of the user who has logged on.</font>
+				</td>
+			</tr>
+			<tr>
+				<td width="50%" align="left" valign="middle">
+					<font face="Verdana" size="1"><a href="frm_User_Creation.aspx" target="_blank">Create 
+							User</a></font>
+				</td>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1">To create 
+						user for system. UserId, Username, Password and location are mandatory. Will 
+						create database user in background with same username but encrypted password.</font>
+				</td>
+			</tr>
+			<tr>
+				<td width="50%" align="left" valign="middle">
+					<font face="Verdana" size="1"><a href="frm_Show_User.aspx" target="_blank">Edit User</a></font>
+				</td>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1">To edit an 
+						existing user for system. Username, Password and location are mandatory.</font>
+				</td>
+			</tr>
+			<tr>
+				<td width="50%" align="left" valign="middle">
+					<font face="Verdana" size="1"><a href="frm_Location_Creation.aspx" target="_blank">Create 
+							Location</a></font>
+				</td>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1">To create 
+						location for system. Location_Id and location name are mandatory.</font>
+				</td>
+			</tr>
+			<tr>
+				<td width="50%" align="left" valign="middle">
+					<font face="Verdana" size="1"><a href="frm_Location_Edit.aspx" target="_blank">Edit 
+							Location</a></font>
+				</td>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1">To edit an 
+						existing location from system. Location_Id and location name are mandatory.</font>
+				</td>
+			</tr>
+			<tr>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1"> <a href="Layout.htm" target="_self">
+							Layout</a></font></td>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1">To load the 
+						default layout.</font>
+				</td>
+			</tr>
+			<tr>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1"> <a href="LogoffDefault.aspx" target="_self">
+							Signout</a></font></td>
+				<td width="50%" align="left" valign="middle"><font face="Verdana" size="1">Signout from 
+						the application.</font>
+				</td>
+			</tr>
+	</BODY>
+</HTML>
+<script>
+function ShowPopUp(){
+var propStr="width=400,height=225,resizable=yes,toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=no";
+	window.open("frm_ChangePassword.aspx", "ChangePass", propStr);	
+}
+</script>

@@ -1,0 +1,68 @@
+<HEAD>
+	<KEYS>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="FIRST_HOLDER_NAME" dbval="FIRST_HOLDER_NAME"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_1" dbval="FIRST_HOLDER_ADDRESS_1"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_2" dbval="FIRST_HOLDER_ADDRESS_2"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_3" dbval="FIRST_HOLDER_ADDRESS_3"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_4" dbval="FIRST_HOLDER_ADDRESS_4"></KEY>
+		<KEY name="FIRST_HOLDER_PIN" dbval="FIRST_HOLDER_PIN"></KEY>
+		<KEY name="FIRST_HOLDER_PHONE" dbval="FIRST_HOLDER_PHONE"></KEY>
+		<KEY name="FIRST_HOLDER_FAX" dbval="FIRST_HOLDER_FAX"></KEY>		
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+		<KEY name="SR_NO" dbval="SR_NO"></KEY>
+		<KEY name="BRANCH_CODE" dbval="BRANCH_CODE"></KEY>
+		<KEY name="BRANCH_NAME" dbval="BRANCH_NAME"></KEY>
+	</KEYS>
+	<LETTERBODY>
+		<TEXTBLOCK>
+Date: #BUSINESS_DATE#			    INDUSIND BANK LTD.
+Ref No. #SR_NO# 	  		    DEPOSITORY SERVICE CELL
+Branch: #BRANCH_CODE#/#BRANCH_NAME#		    SONAWALLA BUILDING
+					    57,MUMBAI SAMACHAR MARG 
+					    FORT, MUMBAI.
+					    Ph. 022-66366580-83								
+					    Email : nsdl@indusind.com
+To,
+The #CLIENT_ID# / #FIRST_HOLDER_NAME#
+#FIRST_HOLDER_ADDRESS_1#
+#FIRST_HOLDER_ADDRESS_2#
+#FIRST_HOLDER_ADDRESS_3#
+#FIRST_HOLDER_ADDRESS_4#
+#FIRST_HOLDER_PIN#
+
+Subject	: Demat Rejection at DeMATrix
+
+Dear Sir / Madam,
+
+We forward herewith instructions rejected at DeMATrix as per details given below.
+</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="DRN" maxlen="9" datatype="number" dateformat ="" align ="left" decimal="" dbfield="INSTRUCTION_NO"> </col>
+			<col lineno="1" colname="ISIN" maxlen="12" datatype="text" dateformat ="" align ="left" decimal="" dbfield="ISIN"> </col>
+			<col lineno="1" colname="Company Name" maxlen="25" datatype="text" dateformat ="" align ="left" decimal="" dbfield="COMPANY_NAME"> </col>
+			<col lineno="1" colname="Share Qty" maxlen="9" datatype="numer" dateformat ="" align ="right" decimal="" dbfield="REQUEST_QTY"> </col>
+			<col lineno="1" colname="Cert Qty" maxlen="8" datatype="numer" dateformat ="" align ="right" decimal="" dbfield="NO_OF_CERTIFICATES"> </col>
+			<col lineno="1" colname="Rej Qty" maxlen="9" datatype="numer" dateformat ="" align ="right" decimal="" dbfield="REJECTED_QTY"> </col>
+			<col lineno="1" colname="Rejn Date" maxlen="11" datatype="date" dateformat ="DMY" align ="left" decimal="" dbfield="BUSINESS_DATE"> </col>			
+		</TABLEBLOCK>		
+<TEXTBLOCK>	
+
+		
+You are herby advised to rectify the above and submit the new 
+Demat Request Form.
+
+Thanking You,
+
+Yours Faithfully
+
+
+	Sd/-
+Authorised Signatory.
+Depository service cell
+Note:-[This is a computer-generated document hence signature is not required]
+
+
+</TEXTBLOCK>
+	</LETTERBODY>
+</HEAD>

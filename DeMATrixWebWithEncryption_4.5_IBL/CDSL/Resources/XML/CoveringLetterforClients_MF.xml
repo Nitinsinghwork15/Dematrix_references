@@ -1,0 +1,64 @@
+<HEAD>
+	<KEYS>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="FIRST_HLDR_FIRSTNAME" dbval="FIRST_HLDR_FIRSTNAME"></KEY>
+		<KEY name="ADDRESS_1" dbval="ADDRESS_1"></KEY>
+		<KEY name="ADDRESS_2" dbval="ADDRESS_2"></KEY>
+		<KEY name="ADDRESS_3" dbval="ADDRESS_3"></KEY>
+		<KEY name="CITY" dbval="CITY"></KEY>
+		<KEY name="STATE" dbval="STATE"></KEY>
+		<KEY name="COUNTRY" dbval="COUNTRY"></KEY>
+		<KEY name="ZIP" dbval="ZIP"></KEY>		
+	</KEYS>
+	<LETTERBODY>
+		<TEXTBLOCK>
+Date:                                         THE COSMOS CO-OP BANK LTD.,
+						DEPOSITORY SERVICE CELL,
+						269/270, COSMOS HEIGHTS
+						SHANIWAR PETH, PUNE - 411030.
+To,						Ph. 020-24456591/24472432/24461114-8									
+						Email : dematcell@ho.cosmosbank.com
+The 
+#CLIENT_ID# / #FIRST_HLDR_FIRSTNAME#
+#ADDRESS_1#
+#ADDRESS_2#
+#ADDRESS_3#
+#CITY#
+#STATE#
+#COUNTRY#
+#ZIP#
+
+Subject		: Demat Request Rejected at DeMATrix.
+
+Dear Sir / Madam,
+
+We forward herewith instructions rejected at DeMATrix as per details given below.
+</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="DRN" maxlen="9" datatype="number" dateformat ="" align ="left" decimal="" dbfield="INSTRUCTION_NO"> </col>
+			<col lineno="1" colname="ISIN" maxlen="15" datatype="text" dateformat ="" align ="left" decimal="" dbfield="ISIN"> </col>
+			<col lineno="1" colname="Company Name" maxlen="25" datatype="text" dateformat ="" align ="left" decimal="" dbfield="COMPANY_NAME"> </col>
+			<col lineno="1" colname="Quantity" maxlen="9" datatype="numer" dateformat ="" align ="right" decimal="" dbfield="REQUEST_QTY"> </col>
+			<col lineno="1" colname="No of SOA" maxlen="8" datatype="numer" dateformat ="" align ="right" decimal="" dbfield="NO_OF_CERTIFICATES"> </col>
+			<col lineno="1" colname="Rej Qty" maxlen="9" datatype="numer" dateformat ="" align ="right" decimal="" dbfield="REJECTED_QTY"> </col>
+			<col lineno="1" colname="Rejn Date" maxlen="14" datatype="date" dateformat ="DMY" align ="left" decimal="" dbfield="EXECUTION_DATE"> </col>			
+			<col lineno="1" colname="Folio Number" maxlen="20" datatype="text" dateformat="" align="left" decimal="" dbfield="FOLIO_NUMBER"></col>
+		</TABLEBLOCK>		
+<TEXTBLOCK>	
+		
+You are herby advised to rectify the above and submit the new 
+delivery before the NSDL Deadline date.
+Thanking You,
+
+Yours Faithfully
+
+
+	Sd/-
+Authorised Signatory.
+Depository service cell
+Note:-[This is a computer-generated document hence signature is not required]
+
+
+</TEXTBLOCK>
+	</LETTERBODY>
+</HEAD>

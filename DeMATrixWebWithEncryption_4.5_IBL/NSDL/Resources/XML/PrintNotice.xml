@@ -1,0 +1,231 @@
+﻿<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="NOTICE_NO" dbval="NOTICE_NO"></KEY>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="FIRST_HOLDER_NAME" dbval="FIRST_HOLDER_NAME"></KEY>
+		<KEY name="NOTICE_DATE" dbval="NOTICE_DATE"></KEY>
+		<KEY name="NOTICE_AMOUNT" dbval="NOTICE_AMOUNT"></KEY>
+		<KEY name="NOTICE_TYPE" dbval="NOTICE_TYPE"></KEY>
+		<KEY name="DUE_DATE" dbval="DUE_DATE"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_1" dbval="FIRST_HOLDER_ADDRESS_1"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_2" dbval="FIRST_HOLDER_ADDRESS_2"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_3" dbval="FIRST_HOLDER_ADDRESS_3"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_4" dbval="FIRST_HOLDER_ADDRESS_4"></KEY>
+		<KEY name="FIRST_HOLDER_PIN" dbval="FIRST_HOLDER_PIN"></KEY>
+		<KEY name="DP_ID" dbval="DP_ID"></KEY>
+		<KEY name="DP_NAME" dbval="DP_NAME"></KEY>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+		<KEY name="DP_ADDRESS1" dbval="DP_ADDRESS1"></KEY>
+		<KEY name="DP_ADDRESS2" dbval="DP_ADDRESS2"></KEY>
+		<KEY name="DP_ADDRESS3" dbval="DP_ADDRESS3"></KEY>
+		<KEY name="DP_ADDRESS4" dbval="DP_ADDRESS4"></KEY>
+		<KEY name="DP_ADDRESS5" dbval="DP_ADDRESS5"></KEY>
+		<KEY name="HEADER" dbval="HEADER"></KEY>
+		<KEY name="SUBJECT" dbval="SUBJECT"></KEY>
+	</KEYS>
+	<LETTERBODYREMINDER>
+<TEXTBLOCK>
+                       The Cosmos Co-op. Bank Ltd., Pune
+                 Depository Service Cell, HO (DP ID : IN301098)
+            269/270, 'Cosmos Heights', Shaniwar Peth, Pune - 411 030
+        Ph.: 020-24472432, 24456591, 24461114 upto 118 (Extn.: 112-115)
+                       Email-ID : dematcell@cosmosbank.in
+--------------------------------------------------------------------------------
+                                  N O T I C E
+
+Ref.: DP/ #NOTICE_NO# /2008-2009                          Date : #BUSINESS_DATE#
+					    
+To,
+
+#FIRST_HOLDER_NAME#
+#FIRST_HOLDER_ADDRESS_1#
+#FIRST_HOLDER_ADDRESS_2#
+#FIRST_HOLDER_ADDRESS_3#
+#FIRST_HOLDER_ADDRESS_4# #FIRST_HOLDER_PIN#
+
+          Sub: Your Demat A/c No. #CLIENT_ID#  (Payment of charges).
+          Due Date : #DUE_DATE#
+
+Sir/Madam,
+
+Take notice that,  you  have opened  Demat Account  with  us. In  consideration
+of  due  performance  of contractual  obligations  you  have  executed  certain 
+documents and created a legal binding between us.
+
+By virtue of  the  said stipulations contained in the agreement you are legally 
+bound to pay punctually the charges with the taxes applicable from time to time
+for the Demat services/facilities  provided  to you  and  maintaining your said 
+Demat Account.
+
+However, it is observed that, you  have  not paid the said  charges and thereby
+you have committed breach of contract, by keeping the charges pending unpaid.
+
+If  you  are intending to continue the  Demat Account, you  will have to comply 
+with all the legal requirements including payment of arrears, which please note.
+
+Also note that, Cosmos Bank will take the legal action if the dues are not paid
+upto #DUE_DATE#
+</TEXTBLOCK>
+<TABLEBLOCK align="right">
+		<col lineno="1" colname="Narration" maxlen="40" datatype="text" dateformat="" align="left" decimal="" dbfield="NARRATION"></col>
+		<col lineno="1" colname="Outstanding Since Days" maxlen="22" datatype="number" dateformat="" align="right" decimal="" dbfield="OUTSTANDING_SINCE_DAY"></col>
+		<col lineno="1" colname="Amount" maxlen="16" datatype="decimal" dateformat="" align="right" decimal="" dbfield="OUTSTANDING_AMOUNT"></col>			
+	</TABLEBLOCK>
+<TEXTBLOCK>	
+		  Total :						    #NOTICE_AMOUNT#
+--------------------------------------------------------------------------------
+Please contact your concerned branch for payment of charges.
+
+Thanking you,
+Yours faithfully,
+
+sd/-
+Manager
+Depository Service Cell.
+
+Note: If meanwhile you have arranged to pay the charges, pl. ignore this notice.
+</TEXTBLOCK>
+	</LETTERBODYREMINDER>
+	<LETTERBODYFREEZE>
+<TEXTBLOCK>
+                       The Cosmos Co-op. Bank Ltd., Pune
+                 Depository Service Cell, HO (DP ID : IN301098)
+            269/270, 'Cosmos Heights', Shaniwar Peth, Pune - 411 030
+        Ph.: 020-24472432, 24456591, 24461114 upto 118 (Extn.: 112-115)
+                       Email-ID : dematcell@cosmosbank.in
+--------------------------------------------------------------------------------
+                                  N O T I C E
+
+Ref.: DP/ #NOTICE_NO# /2008-2009                          Date : #BUSINESS_DATE#
+					    
+To,
+
+#FIRST_HOLDER_NAME#
+#FIRST_HOLDER_ADDRESS_1#
+#FIRST_HOLDER_ADDRESS_2#
+#FIRST_HOLDER_ADDRESS_3#
+#FIRST_HOLDER_ADDRESS_4# #FIRST_HOLDER_PIN#
+
+          Sub: Your Demat A/c No. #CLIENT_ID#  (Payment of charges).
+          Due Date : #DUE_DATE#
+
+Sir/Madam,
+
+Take notice that,  you  have opened  Demat Account  with  us. In  consideration
+of due  performance  of  contractual  obligations  you  have  executed  certain 
+documents and created a legal binding between us.
+
+By virtue of  the said stipulations  contained in the agreement you are legally
+bound  to pay punctually  the charges  with the  taxes  applicable from time to 
+time  for the  Demat services/facilities provided  to you and  maintaining your 
+said Demat Account.
+
+However, it  is observed that,  you have not paid the  said charges and thereby 
+you have committed breach of contract, by keeping the charges pending unpaid.
+
+By Virtue  of  powers vested  in  Bank by clause No.  9 of agreement,  the Bank
+hereby inform you that after one month from  receipt of this letter, your Demat
+Account will be suspended for debit  resulting  into  the balance of your Demat
+Account  would  stand  frozen.  You  will be  responsible  for the consequences 
+arising therefrom or loss, if any, arising out of the action taken by the Bank.
+
+If you are  intending to continue the  Demat Account, you  will have to  comply 
+with all the legal requirements including payment of arrears, which please note.
+
+Also note that, Cosmos Bank will not be liable for any financial losses occured
+due to freezing of your Demat Account/s.
+</TEXTBLOCK>
+<TABLEBLOCK align="right">
+		<col lineno="1" colname="Narration" maxlen="40" datatype="text" dateformat="" align="left" decimal="" dbfield="NARRATION"></col>
+		<col lineno="1" colname="Outstanding Since Days" maxlen="22" datatype="number" dateformat="" align="right" decimal="" dbfield="OUTSTANDING_SINCE_DAY"></col>
+		<col lineno="1" colname="Amount" maxlen="16" datatype="decimal" dateformat="" align="right" decimal="" dbfield="OUTSTANDING_AMOUNT"></col>			
+	</TABLEBLOCK>
+<TEXTBLOCK>	
+		  Total :						    #NOTICE_AMOUNT#
+--------------------------------------------------------------------------------
+Please contact your concerned branch for payment of charges.
+
+Thanking you,
+Yours faithfully,
+
+
+Manager
+Depository Service Cell.
+
+Note: If you have already arranged to pay the charges, pl. ignore this notice.
+</TEXTBLOCK>
+	</LETTERBODYFREEZE>
+	<LETTERBODYCLOSURE>
+<TEXTBLOCK>
+                       The Cosmos Co-op. Bank Ltd., Pune
+                 Depository Service Cell, HO (DP ID : IN301098)
+            269/270, 'Cosmos Heights', Shaniwar Peth, Pune - 411 030
+        Ph.: 020-24472432, 24456591, 24461114 upto 118 (Extn.: 112-115)
+                       Email-ID : dematcell@cosmosbank.in
+--------------------------------------------------------------------------------
+                                  N O T I C E
+
+Ref.: DP/ #NOTICE_NO# /2008-2009                          Date : #BUSINESS_DATE#
+					    
+To,
+
+#FIRST_HOLDER_NAME#
+#FIRST_HOLDER_ADDRESS_1#
+#FIRST_HOLDER_ADDRESS_2#
+#FIRST_HOLDER_ADDRESS_3#
+#FIRST_HOLDER_ADDRESS_4# #FIRST_HOLDER_PIN#
+
+          Sub: Your Demat A/c No. #CLIENT_ID#  (Payment of charges).
+          Due Date : #DUE_DATE#
+
+Sir/Madam,
+
+
+Take notice that,  you  have opened  Demat Account  with  us. In  consideration
+of  due  performance  of  contractual  obligations  you  have  executed certain 
+documents and created a legal binding between us.
+
+By virtue  of the said  stipulations contained in the agreement you are legally 
+bound  to pay punctually  the charges  with the taxes  applicable  from time to 
+time for the  Demat services/facilities  provided to you and  maintaining  your
+said Demat Account.
+
+However, it is  observed that, you  have not  paid the said charges and thereby
+you have committed breach of contract, by keeping the charges pending unpaid.
+
+We have sent you intimation wide our previous notice/s dt.------- and dt.------
+and given  you opportunity to  comply with the  requirements and  continue with 
+your Demat Account, but you deliberately failed  to respond  the same, hence we 
+have no other alternative but to close your Demat Account and initiate recovery
+action under the law for the time being in force.
+
+You are hereby called upon to pay the outstanding balance  shown at the foot of
+your above mentioned Account, within eight days from the receipt of this notice 
+failing which we will be compelled to take appropriate legal action against you
+for the recovery of the same, entirely at your cost and you will be responsible
+for the consequances arising therefore which please note.
+</TEXTBLOCK>
+<TABLEBLOCK align="right">
+		<col lineno="1" colname="Narration" maxlen="37" datatype="text" dateformat="" align="left" decimal="" dbfield="NARRATION"></col>
+		<col lineno="1" colname="Outstanding Since Days" maxlen="22" datatype="number" dateformat="" align="right" decimal="" dbfield="OUTSTANDING_SINCE_DAY"></col>
+		<col lineno="1" colname="Amount" maxlen="16" datatype="decimal" dateformat="" align="right" decimal="" dbfield="OUTSTANDING_AMOUNT"></col>			
+	</TABLEBLOCK>
+<TEXTBLOCK>	
+		  Total :						#NOTICE_AMOUNT#
+--------------------------------------------------------------------------------
+
+Please contact your concerned branch for payment of charges.
+
+Thanking you,
+Yours faithfully,
+
+
+Manager
+Depository Service Cell.
+
+Note: If meanwhile you have arranged to pay the charges, pl. ignore this notice.
+</TEXTBLOCK>
+	</LETTERBODYCLOSURE>
+
+</HEAD>

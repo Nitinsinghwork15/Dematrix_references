@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?> 
+<CONFIGS>
+	<CONFIG CONF_GROUP_CODE='11' DESCRIPTION='Billing Configurations' CONFIG_VALUE='2'>
+		<CONFIGOPTION QUERY_CODE='2' KEY='ProcessDormantBill' VALUE='YES' DESCRIPTION='Process Dormant billing?' />
+		<CONFIGOPTION QUERY_CODE='4' KEY='' VALUE='' DESCRIPTION='Do you want to club multiple bills?' />
+		<CONFIGOPTION QUERY_CODE='8' KEY='' VALUE='' DESCRIPTION='Link accounting module with billing?' />
+		<CONFIGOPTION QUERY_CODE='16' KEY='' VALUE='' DESCRIPTION='do you want create ad hoc charge events?' />
+ 	</CONFIG> 
+</CONFIGS>
+

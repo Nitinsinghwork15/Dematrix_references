@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eDPBOS", "http://localhost/DeMATrix/eDPBOS.csproj", "{89A273ED-D661-4316-985D-99D84DC4A8DC}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{89A273ED-D661-4316-985D-99D84DC4A8DC}.Debug.ActiveCfg = Debug|.NET
+		{89A273ED-D661-4316-985D-99D84DC4A8DC}.Debug.Build.0 = Debug|.NET
+		{89A273ED-D661-4316-985D-99D84DC4A8DC}.Release.ActiveCfg = Release|.NET
+		{89A273ED-D661-4316-985D-99D84DC4A8DC}.Release.Build.0 = Release|.NET
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal

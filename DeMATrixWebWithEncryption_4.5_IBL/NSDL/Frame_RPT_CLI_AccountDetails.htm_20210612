@@ -1,0 +1,20 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN">
+<html>
+	<head>
+		<TITLE>Header Frameset</TITLE>
+		<meta content="Microsoft Visual Studio.NET 7.0" name="GENERATOR">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="css/eDPBOSS.css" type="text/css" rel="stylesheet">
+		<LINK href="css/menu.css" type="text/css" rel="stylesheet">
+		<LINK href="css/tabsheet.css" type="text/css" rel="stylesheet">
+		<SCRIPT language="Javascript" src="../core/scripts/menu.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/util.js"></SCRIPT>
+	</head>
+	<body onload="InitializeMenuArea();">
+		<DIV style="Z-INDEX: 1; POSITION: absolute; WIDTH: 95%; HEIGHT: 456px; VISIBILITY: visible; TOP: 10px; LEFT: 50px"
+			DESIGNTIMEDRAGDROP="1141"><iframe id="rptInput" style="WIDTH: 98.36%; HEIGHT: 512px" name="rptInput" src="Reports/FRM_RPT_CLI_AccountDetails.aspx"
+				frameBorder="0" width="100%" scrolling="no" height="80"> </iframe><iframe id="RptFrame" style="Z-INDEX: 0; WIDTH: 54.79%; DISPLAY: none; HEIGHT: 62px" name="RptFrame"
+				width="100%" scrolling="yes"></iframe>
+		</DIV>
+	</body>
+</html>

@@ -1,0 +1,52 @@
+.clsContentText {
+	PADDING-LEFT: 11px; 
+	FONT-SIZE: x-small; 
+	FONT-FAMILY: verdana
+}
+.clsTab {
+	/*BORDER-RIGHT: #99ccff 1px solid; */
+	BORDER-RIGHT:gray 1px solid; 
+	CURSOR: hand; COLOR: #ffffff; 
+	/*BORDER-BOTTOM: #99ccff 1px solid; */
+	BORDER-RIGHT:gray 1px solid; 
+	BACKGROUND-COLOR: #003366
+}
+.clsTabDisabled {
+	/*BORDER-RIGHT: #99ccff 1px solid; */
+	BORDER-RIGHT:gray 1px solid; 
+	CURSOR: hand; COLOR: gray; 
+	/*BORDER-BOTTOM: #99ccff 1px solid; */
+	BORDER-RIGHT:gray 1px solid; 
+	BACKGROUND-COLOR: #003366
+}
+
+.clsTabSelected {
+	BORDER-RIGHT: #336699 2px outset; 
+	/*BORDER-TOP: #99ccff 2px outset; */
+	BORDER-TOP: gray 2px outset; 
+	CURSOR: default; 
+	COLOR: #ccffcc; 
+	BACKGROUND-COLOR: darkgray;/*#000000;/*#6699cc*/
+}
+.clsTabSelected1 {
+	BORDER-RIGHT: #336699 2px outset; 
+	/*BORDER-TOP: #99ccff 2px outset; */
+	BORDER-TOP: gray 2px outset; 
+	CURSOR: default; 
+	COLOR: blue; 
+	BACKGROUND-COLOR: darkgray;
+}
+A.clsTabLink {
+	FONT-WEIGHT: normal;
+	 FONT-SIZE: xx-small; 
+	 CURSOR: default; 
+	 COLOR: white; 
+	 TEXT-DECORATION: none
+}
+A.clsTabLinkSelected {
+	 FONT-SIZE: xx-small; 
+	 CURSOR: default;
+	  COLOR: #ccffcc; 
+	  TEXT-DECORATION: none
+}
+

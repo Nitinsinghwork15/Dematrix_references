@@ -1,0 +1,74 @@
+<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="FIRST_HOLDER_NAME" dbval="FIRST_HOLDER_NAME"></KEY>
+		<KEY name="SECOND_HOLDER_NAME" dbval="SECOND_HOLDER_NAME"></KEY>
+		<KEY name="THIRD_HOLDER_NAME" dbval="THIRD_HOLDER_NAME"></KEY>
+		<KEY name="DP_ID"             dbval="DP_ID"></KEY>
+		<KEY name="ACTIVATION_DATE"   dbval="ACTIVATION_DATE"></KEY>
+		<KEY name="FIRST_HOLDER_PAN"  dbval="FIRST_HOLDER_PAN"></KEY>
+		<KEY name="SECOND_HOLDER_PAN" dbval="SECOND_HOLDER_PAN"></KEY>
+		<KEY name="THIRD_HOLDER_PAN"  dbval="THIRD_HOLDER_PAN"></KEY>
+		<KEY name="STATUS"	      dbval="STATUS"></KEY>
+		<KEY name="SUB_STATUS"	      dbval="SUB_STATUS"></KEY>
+		<KEY name="ACCOUNT_STATUS"    dbval="ACCOUNT_STATUS"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_1" dbval="FIRST_HOLDER_ADDRESS_1"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_2" dbval="FIRST_HOLDER_ADDRESS_2"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_3" dbval="FIRST_HOLDER_ADDRESS_3"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_4" dbval="FIRST_HOLDER_ADDRESS_4"></KEY>
+		<KEY name="FIRST_HOLDER_PIN" dbval="FIRST_HOLDER_PIN"></KEY>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+		<KEY name="DP_NAME" dbval="DP_NAME"></KEY>
+	</KEYS>
+	<LETTERBODY>
+		<TEXTBLOCK>
+                                                    Date: #BUSINESS_DATE#
+
+To,
+#FIRST_HOLDER_NAME#
+#FIRST_HOLDER_ADDRESS_1#
+#FIRST_HOLDER_ADDRESS_2#
+#FIRST_HOLDER_ADDRESS_3#
+#FIRST_HOLDER_ADDRESS_4#
+#FIRST_HOLDER_PIN#
+
+
+Sub: Your account opening form
+
+Dear Sir/ Madam,
+
+We welcome you to the Depository Operations of #DP_NAME#
+Your account has been opened and the details of the same are attached
+in the Client Master List attached along with the Mail.
+
+The details of you account are as under.
+
+First Holder Name :  #FIRST_HOLDER_NAME#
+Second Holder Name:  #SECOND_HOLDER_NAME#
+Third Holder Name :  #THIRD_HOLDER_NAME#
+First Holder Pan  :  #FIRST_HOLDER_PAN#
+Second Holder Pan :  #SECOND_HOLDER_PAN#
+Third Holder Pan  :  #THIRD_HOLDER_PAN#
+Account No        :  #CLIENT_ID#	
+DP ID             :  #DP_ID#
+A/C Opening Date  :  #ACTIVATION_DATE#	
+Status		  :  #STATUS#	
+Sub_Status	  :  #SUB_STATUS#
+
+
+Kindly quote the above account no in all further correspondence with us.
+
+Assuring you the best of our services.
+
+
+With warm regards,
+
+For #DP_NAME#
+
+
+Authorised Signatory,
+
+</TEXTBLOCK>
+	</LETTERBODY>
+</HEAD>

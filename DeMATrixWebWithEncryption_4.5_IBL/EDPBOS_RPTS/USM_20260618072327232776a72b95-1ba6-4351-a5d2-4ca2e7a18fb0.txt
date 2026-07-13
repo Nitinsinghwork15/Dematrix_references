@@ -1,0 +1,1014 @@
+Print Date:18 Jun 2026  07:23AM                                                 Page number : 1
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+USER ID  :           winsa                                                         
+USER NAME:           Basavraj s Birajdar                                           
+OPERATE FROM:        000000                                                        
+USER HAS ACCESS TO FOLLOWING FUNCTIONS:
+-----------------------------------------------------------------------------------------------
+Accounts                                  CDSL                                     
+                                          CDSL-Beneficiary Details                 
+                                          CDSL-Beneficiary Details (New)           
+                                          CDSL-Closure Accts                       
+                                          CDSL-Freeze Accts                        
+                                          CDSL-KRA                                 
+                                          CDSL-Modify Accts                        
+                                          CDSL-Modify Accts ()                     
+                                          CDSL-New Accts                           
+                                          CDSL-POA                                 
+                                          CDSL-Services                            
+                                          NSDL                                     
+                                          NSDL-Beneficiary Details                 
+                                          NSDL-Beneficiary Details (New)           
+                                          NSDL-KRA                                 
+                                          NSDL-Link/DeLink UCC                     
+                                          NSDL-Modify Accts                        
+                                          NSDL-Modify Accts ()                     
+                                          NSDL-New Accts                           
+                                          NSDL-POA                                 
+                                          NSDL-POA New Accts                       
+                                          NSDL-Services                            
+                     CDSL                 CDSL-Client Details                      
+Admin                                     Audit Configuration                      
+                                          Audit Log Report                         
+                                          Audit Log View                           
+                                          Bulk Users                               
+                                          CDSL                                     
+                                          Change Admin Password                    
+                                          Manage Email Process                     
+                                          Manage Location                          
+                                          Manage Roles                             
+                                          Manage Users                             
+                                          Manage Zones                             
+                                          NSDL                                     
+                                          Security Report                          
+                                          SMS Details Report                       
+                                          System Configuration                     
+                                          User Detail Report                       
+                                          User Master Report                       
+                                          User Session Mgmt                        
+                                          User Status History                      
+                     CDSL                 Audit Configuration                      
+                                          Audit Log Report                         
+                                          Audit Log View                           
+                                          Default Value Setting                    
+                                          Email Template                           
+                                          Holding Block Cfg                        
+                                          Inst. Auth. Value Cfg.                   
+                                          Location Inst Cfg                        
+                                          Manage Key Value                         
+                                          Release Program Lock                     
+                                          SMS Template Master                      
+                                          User Instruction Cfg.                    
+                     NSDL                 Audit Configuration                      
+                                          Audit Log Report                         
+                                          Audit log view                           
+                                          Default Value Setting                    
+                                          Email Template                           
+
+                                                                                Page number : 2
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Holding Block Cfg                        
+                                          Inst.Auth.Value Cfg.                     
+                                          Location Inst Cfg                        
+                                          Manage Key Value                         
+                                          Release Program Lock                     
+                                          SMS Template Master                      
+                                          User Instruction Cfg.                    
+Bill                                      CDSL                                     
+                                          NSDL                                     
+                     CDSL                 Action On Undelivered Statement Entry    
+                                          Bill Dormancy Criteria                   
+                                          Bill Scheme Autho                        
+                                          Bill Scheme Closure                      
+                                          Bill Scheme Definition                   
+                                          Cheque Details Export                    
+                                          Franchise Ratio                          
+                                          Modify Bill Scheme Definition            
+                                          Non Billable Client Marking              
+                                          Non Billable Client Modification Marking 
+                                          Non Billable ISIN Marking                
+                                          Non Billable Transaction Marking         
+                                          Revenue Sharing Confirmation             
+                                          Scheme Assign Autho                      
+                                          Scheme Assign UnAutho                    
+                                          Scheme Assignment                        
+                                          Skip Statement Clients                   
+                                          Undelivered Statement Tracking           
+                                          View Adhoc Charges                       
+                                          View Dormant Client                      
+                                          View Undelivered Statement Details       
+                     NSDL                 Action On Undelivered Statement Entry    
+                                          Bill Dormancy Criteria                   
+                                          Bill Processing                          
+                                          Bill Scheme Autho                        
+                                          Bill Scheme Authorization(woe)           
+                                          Bill Scheme Closure                      
+                                          Bill Scheme Definition                   
+                                          Bills to Bank                            
+                                          Cheque Details Export                    
+                                          Interest Calculation Config              
+                                          Modify Bill Scheme Definition            
+                                          Non Billable CAS Charges                 
+                                          Non Billable Client Marking              
+                                          Non Billable Client Modification Marking 
+                                          Non Billable ISIN Marking                
+                                          Non Billable Transaction Marking         
+                                          Scheme Assign Autho                      
+                                          Scheme Assign UnAutho                    
+                                          Scheme Assignment                        
+                                          Skip Statement Clients                   
+                                          Undelivered Statement Tracking           
+                                          View Adhoc Charges                       
+                                          View Dormant Clients                     
+                                          View Undelivered Statement Details       
+CDSL Billing                              Billing                                  
+                                          Gateway I/E                              
+                                          Reports                                  
+CDSL-Reports         Fin. A/C Reports     Active Inactive Clients                  
+                                          Aging Analysis                           
+                                          Brwise Print Bill Summary                
+                                          Client Bulk Ledger                       
+                                          Client Ledger Summary                    
+                                          Client Outstanding Details               
+                                          Client Wise Bill                         
+
+                                                                                Page number : 3
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Debit Credit Notes                       
+                                          Ledger Statement                         
+                                          Ledger Statement (History)               
+                                          Off Market Trade Details                 
+                                          Outstanding Cum Valuation                
+                                          Trial Balance(Detailed)                  
+                                          Trial Balance(Summary)                   
+                                          Unprinted Bill                           
+                                          UnPrinted Bills Summary                  
+                                          Voucher Printing                         
+Dematrix Auto                             &File                                    
+  Emailer                                                                          
+                                          &Help                                    
+                                          &Masters                                 
+                                          &Processes                               
+                                          &Report                                  
+DPMINTERFACE                              Downloads                                
+                                          File                                     
+                                          Help                                     
+                                          KYC                                      
+                                          PMLA                                     
+                                          Settings                                 
+                                          Uploads                                  
+                                          View                                     
+                                          WMS Interface                            
+DTS                                       CDSL                                     
+                                          Courier Master                           
+                                          Finacle Outstanding                      
+                                          NSDL                                     
+                     CDSL                 Address Label Print                      
+                                          Demat Rejection Receipt                  
+                                          DTS Inward                               
+                                          DTS Outward                              
+                                          DTS Suspicious Transactions              
+                                          KYC Dispatch                             
+                                          KYC Rejection Receipt                    
+                                          Letter Body Template                     
+                                          POD                                      
+                                          Remat Rejection Receipt                  
+                                          VIEW DTS                                 
+                     NSDL                 Address Label Print                      
+                                          Bulk Inward for Account Closure Requests 
+                                          Demat Rejection Receipt                  
+                                          Dispatch Rejections to Branch            
+                                          Dispatch To HO                           
+                                          DispatchToHO.html                        
+                                          DTS Inward                               
+                                          DTS Inward Report                        
+                                          DTS Inward View                          
+                                          DTS Outward                              
+                                          DTS Outward View                         
+                                          DTS Suspicious Transactions              
+                                          DTS View                                 
+                                          DTSView.html                             
+                                          HO Rejection receipt at Branch           
+                                          Inward Documents                         
+                                          InwardDocument.html                      
+                                          KYC Dispatch                             
+                                          KYC Rejection Receipt                    
+                                          Letter Body Template                     
+                                          POD                                      
+                                          Receipt at HO                            
+                                          ReceiptAtHO.html                         
+Master                                    Bank Branch Master                       
+
+                                                                                Page number : 4
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          BGJob Configuration                      
+                                          CDSL                                     
+                                          Country Master                           
+                                          Details Of PMLA Officer                  
+                                          DP Surveillance Data Genaration and      
+                                          Extraction                               
+                                          e-DIS Reg Auth                           
+                                          e-DIS Registration                       
+                                          Exceptional Clients                      
+                                          Import Suspicious Entity                 
+                                          LAS File Upload Master                   
+                                          Netcore Logs                             
+                                          NSDL                                     
+                                          Omni OutStanding API                     
+                                          PMLA Configure                           
+                                          StateWise GSTIN Master                   
+                                          Suspicious Entity List                   
+                                          Third Party User Creation                
+                                          UN-List Import                           
+                                          UN-LIST Master                           
+                                          Upload CML Request                       
+                                          WMS CustId Mapping                       
+NSDL Billing                              Billing                                  
+                                          DP ID                                    
+                                          Exit                                     
+                                          FA                                       
+                                          Gateway I/E                              
+                                          Master                                   
+                                          Reports                                  
+NSDL-Reports                              Account Reports                          
+                                          Bill Report                              
+                                          Exceptional Reports                      
+                                          Fin. A/C Reports                         
+                                          Finacle Outstanding                      
+                                          Instruction Reports                      
+                                          MIS Report                               
+                                          Misc Report                              
+                                          Trans Reports                            
+                     Account Reports      Acct Status Summary                      
+                                          BO Client Details                        
+                                          BSDA Clients                             
+                                          Client Account List                      
+                                          Client Acct Details                      
+                                          Client Rejection Memo                    
+                                          Clients without Signature                
+                                          Cust.Details (Branch)                    
+                                          Document Scanning Report                 
+                                          Dormant Client                           
+                                          Dormant Client Details                   
+                                          DPM Clients                              
+                                          Exceptional Clients Report               
+                                          In Person Verification Details Report    
+                                          KYC Compliance                           
+                                          Minor Turned Major Details               
+                                          Missing acct docs.                       
+                                          Nominee Letters                          
+                                          Nominee Register                         
+                                          Pan Report                               
+                                          POA Client Mapping Details               
+                                          Track Bounced Emails Report              
+                     Bill Report          AMC Refund report for closed accounts    
+                                          Bill Reconciliation                      
+                                          Bill Summary Report                      
+                                          Bill Verification                        
+
+                                                                                Page number : 5
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Brwise Bill Report                       
+                                          Client Bill Details                      
+                                          Client Scheme                            
+                                          Dormant Control Report                   
+                                          DPPS Bill Recovery Report                
+                                          Estimated Stamp Duty Report              
+                                          Franchise Share Ratio                    
+                                          GST Recovery Report                      
+                                          Headwise Clientwise                      
+                                          Non Billable Transactions Report         
+                                          NSDL Bill                                
+                                          NSDL Waiver                              
+                                          Service Tax Difference                   
+                                          Service Tax Report                       
+                                          Statewise GST Report                     
+                                          Transaction Count                        
+                     Fin. A/C Reports     Active Inactive Clients                  
+                                          Aging Analysis                           
+                                          Amounts debited to Trading Acct          
+                                          Brwise Print Bill Summary                
+                                          Client Bulk Ledger                       
+                                          Client Ledger Summary                    
+                                          Client Outstanding Details               
+                                          Client Wise Bill                         
+                                          Debit Credit Notes                       
+                                          JV Export Errors                         
+                                          Ledger Statement                         
+                                          Ledger Statement (History)               
+                                          Off Market Trade Details                 
+                                          Outstanding Cum Valuation                
+                                          Trial Balance(Detailed)                  
+                                          Trial Balance(Summary)                   
+                                          Unprinted Bill                           
+                                          UnPrinted Bills Summary                  
+                                          Voucher Printing                         
+                     Instruction Reports  Demat Exception Report                   
+                                          Digisign Electronic Instructions Report  
+                                          Dormant Client Details                   
+                                          DPM Import Export Staticstics            
+                                          DPM Instructions ID                      
+                                          DRF Inward Outward                       
+                                          DRF Inward Report                        
+                                          Ele Instructions Batch Details           
+                                          exceptional Transaction Report           
+                                          Gap Report For DIS Scanning              
+                                          High Value Transactions Report           
+                                          Instr Rejection Memo                     
+                                          Instr. Punched At DPM                    
+                                          Instruction Details                      
+                                          Instruction Details (History)            
+                                          Instruction Inward Report                
+                                          Instruction Rejection                    
+                                          Inward against Scan Images Uploaded      
+                                          ISIN Wise Pledge Report                  
+                                          Late Instruction                         
+                                          OverDue                                  
+                                          Pay In Details                           
+                                          Pledge Confirmation Report               
+                                          Pledge Invocation Report                 
+                                          Pledge Master                            
+                                          Pre Upload Inst Details                  
+                     Misc Report          Aadhar Cleanup Report                    
+                                          Accounts Registered for ECS              
+                                          Acct Duplicate Details                   
+
+                                                                                Page number : 6
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Adhoc Data                               
+                                          Amounts Debited Through ECS              
+                                          CC Calender                              
+                                          Client POA Mapping                       
+                                          Courier Dispatch Report                  
+                                          DTS Outward Details                      
+                                          DTS Report                               
+                                          Inward Register Report                   
+                                          ISIN Report                              
+                                          Loan Account Detail Report               
+                                          Loan Request Report                      
+                                          Loan Request Report(New)                 
+                                          Non Compliant Promoter Accounts          
+                                          Proccess Log Report                      
+                                          SEBI Report                              
+                                          Suspicious Transaction Report            
+                                          View applicable loan amount for          
+                                          client(s)                                
+                     Trans Reports        Aging Holding Report                     
+                                          Bill cum Transaction                     
+                                          Bill Cum Transaction(New)                
+                                          Delivery Out Rejection Report            
+                                          Holding Valuation                        
+                                          NRI Transactions Report                  
+                                          Pay In Transaction Report                
+                                          Rejection All                            
+                                          Rejections for Delivery Out              
+                                          Statement Holding                        
+                                          Statement Transaction                    
+                                          Transaction Cum Holding Cum Valuation    
+                                          Transaction Receipt Report for CM        
+                                          Transaction Valuation Report             
+Slip Inv             CDSL                 Block Slips                              
+                                          Block Slips Autho.                       
+                                          Block Unused Slips                       
+                                          Confirm Slip Receipts                    
+                                          Counter Rejection                        
+                                          Create Slipbooks                         
+                                          DIS Image Upload                         
+                                          Issue books to client                    
+                                          Issue books to locs.                     
+                                          Issue Slips For Requisition              
+                                          Reject DIS Image                         
+                                          Release  Created Slipbooks               
+                                          Release Client books                     
+                                          Release DIS Image                        
+                                          Release Loc.books                        
+                                          Slip Book Requests                       
+                                          Slip Inv. Config                         
+                                          Slip Scanning                            
+                                          Slips for New Clients                    
+                                          Transfer Location Slipbooks              
+                                          Unauthorized Slip Book Issuance          
+                                          View Client books                        
+                     NSDL                 Block Slips                              
+                                          Block Slips Autho.                       
+                                          Block Unused Slips                       
+                                          Confirm Slip Receipts                    
+                                          Counter Rejection                        
+                                          Create Slipbooks                         
+                                          DIS Image Upload                         
+                                          Issue books to client                    
+                                          Issue books to Locs.                     
+                                          Issue Slips for Requisition              
+
+                                                                                Page number : 7
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Reject DIS Image                         
+                                          Release  Created Slipbooks               
+                                          Release Client books                     
+                                          Release DIS Image                        
+                                          Release Locs. books                      
+                                          Slip Book Requests                       
+                                          Slip Inv. Config                         
+                                          Slip Scanning                            
+                                          Slips for New Clients                    
+                                          Transfer Location Slipbooks              
+                                          Unauthorized Slip Book Issuance          
+                                          View Client books                        
+System                                    CDSL                                     
+                                          LADS                                     
+                                          LADS Reports                             
+                                          NSDL                                     
+                     CDSL                 Business Date                            
+                                          Rollback Business Date                   
+                     LADS                 Account Management                       
+                                          DP Client Mapping                        
+                                          LADS Account Closure                     
+                                          LADS Account Reactivation                
+                                          LADS Account Renewal                     
+                                          LADS Account Suspension                  
+                                          LADS Parameters                          
+                                          LADS Request Synchronization             
+                                          Loan Liquidation (Forced)                
+                                          Loan Liquidation (Normal)                
+                                          Loan Requests                            
+                                          Manage LADS Requests                     
+                                          Modify LADS Account                      
+                                          NAV Calculator                           
+                                          Scrip Management                         
+                     NSDL                 Business Date                            
+                                          Day End Branch Confirmation              
+                                          Rollback Business Date                   
+View                                      Birthday Report                          
+                                          CDSL                                     
+                                          ISIN Warnings and Errors                 
+                                          Manage Scanned Docs                      
+                                          NSDL                                     
+CDSL                                                                               
+Accounts             CDSL-Beneficiary     Beneficiary Modifications                
+                      Details                                                      
+                                          View Beneficiary                         
+                     CDSL-Beneficiary     Add Beneficiary                          
+                      Details (New)                                                
+                                          Modify Beneficiary                       
+                                          Reject Beneficiary                       
+                                          Release Beneficiary                      
+                                          View Beneficiary                         
+                     CDSL-Closure Accts   Cancel Closure Request                   
+                                          Closure Request Entry                    
+                                          Reject Closure Request                   
+                                          Release Closure Request                  
+                                          View Closure Request                     
+                     CDSL-Freeze Accts    Authorise Freeze Request                 
+                                          Authorise UnFreeze Request               
+                                          Capture Freeze Request                   
+                                          Capture UnFreeze Request                 
+                                          Reject Freeze Request                    
+                                          Reject UnFreeze Request                  
+                                          View Freeze Request                      
+                                          View UnFreeze Request                    
+
+                                                                                Page number : 8
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                     CDSL-KRA             Cancel New KYC Details                   
+                                          KYC Account Opening                      
+                                          KYC Client Mapping                       
+                                          KYC Modifications                        
+                                          Reject New KYC Details                   
+                                          Release New KYC Details                  
+                                          View New KYC Details                     
+                                          View Registered KYC Details              
+                     CDSL-Modify Accts    Branch Code Updation                     
+                                          Fax Indemnity Updation                   
+                                          Update PAN Details                       
+                     CDSL-Modify Accts () Client Modification                      
+                                          Client Modification Authorisation        
+                                          Client Modification Cancel               
+                                          Client Modification Reject               
+                                          Client Modification Search               
+                                          Signatory Aadhar Modification            
+                                          Signatory Aadhar Modification Search     
+                     CDSL-New Accts       Cancel A/c                               
+                                          CM A/c Opening                           
+                                          Corp A/c Opening                         
+                                          Corp A/c Opening MPOA                    
+                                          In-Person Verification                   
+                                          Indiv. A/c Opening                       
+                                          Indiv. A/c Opening MPOA                  
+                                          Modify Accounts                          
+                                          Reject A/c                               
+                                          Release A/c                              
+                                          Release Accounts Pending for Double      
+                                          Autho                                    
+                                          UnRelease Account                        
+                                          View Accounts                            
+                     CDSL-POA             Cancel POA A/c                           
+                                          CDSL-POA Details                         
+                                          Modify POA Accounts                      
+                                          None. Indiv. POA A/c. Opening            
+                                          POA Account Opening                      
+                                          POA Modification                         
+                                          Reject POA A/c                           
+                                          Release Pending POA A/c                  
+                                          Release POA A/c                          
+                                          View POA Accounts                        
+                     CDSL-Services        Bulk Group Creation                      
+                                          Bulk KYC Ref Updation                    
+                                          Charges Bank                             
+                                          Client Franchise Mapping                 
+                                          Digital Statement Email Service          
+                                          Registration                             
+                                          ECS Mandate Registration                 
+                                          Exempt Clients From Group                
+                                          FATCA Modification                       
+                                          Groups                                   
+                                          Mark Speed E Clients                     
+                                          Mark Suspicious Transaction              
+                                          POA Client Mapping                       
+                                          POA Mapping Autho                        
+CDAS INTERFACE                            ACCOUNT                                  
+                                          DIS Module                               
+                                          Dp_Id                                    
+                                          ECS                                      
+                                          File                                     
+                                          Help                                     
+                                          INSTRUCTION                              
+                                          KYC                                      
+
+                                                                                Page number : 9
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Master and Transaction                   
+                                          PMLA                                     
+                                          Reports                                  
+                                          WMS Interface                            
+CDSL-Inst                                 Account Transmission- CDSL To CDSL       
+                                          Account Transmission- CDSL To NSDL       
+                                          Cancel Insts                             
+                                          Counter Rejection                        
+                                          Demat                                    
+                                          Early PayIn                              
+                                          Ele. Inst. Import                        
+                                          Ele. Inst. Search                        
+                                          Inter DP                                 
+                                          Inward Entry                             
+                                          Inward View                              
+                                          Modify Insts                             
+                                          Modify Inward Entry                      
+                                          Off Market                               
+                                          On Market                                
+                                          Pledge Insts                             
+                                          Reject Insts                             
+                                          Release All Instructions                 
+                                          Release Inst Pending for Double Autho    
+                                          Release Insts                            
+                                          Remat                                    
+                                          Repurchase                               
+                                          Unfreeze ISIN                            
+                                          View Insts                               
+                                          View Transmission Instruction            
+                     Pledge Insts         Confirm Pledge                           
+                                          Confiscation Confirmation                
+                                          Initiate Pledge                          
+                                          Pledge Confiscation                      
+                                          UnPledge Confirmation                    
+                                          Unpledge Instruction                     
+CDSL-Reports                              Account Report                           
+                                          Bill Report                              
+                                          Fin. A/C Reports                         
+                                          Instruction Report                       
+                                          MIS Report                               
+                                          Misc Report                              
+                                          Transaction Report                       
+                     Account Report       Acct Rej Memo                            
+                                          Acct Status Summary                      
+                                          BO Client Details                        
+                                          BSDA Clients                             
+                                          CDAS Client                              
+                                          Client Account List                      
+                                          Client Acct Details                      
+                                          Clients Without Signature                
+                                          Cust. Details (Branch)                   
+                                          Dormant Client                           
+                                          Dormant Client Details                   
+                                          In Person Verification Details Report    
+                                          KYC Compliance                           
+                                          Minor Turned Major Details               
+                                          Missing Acct Docs                        
+                                          Nominee Letters                          
+                                          Nominee Register                         
+                                          PAN Report                               
+                                          POA Client Mapping Details               
+                                          POA Register                             
+                     Bill Report          AMC Refund report for closed accounts    
+                                          Bill Discount Summary Report             
+
+                                                                               Page number : 10
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Bill Reconciliation                      
+                                          Bill Summary Report                      
+                                          Bill Verification                        
+                                          Brwise Bill Report                       
+                                          CDSL Bill                                
+                                          Client Bill Details                      
+                                          Client Scheme                            
+                                          DORMANT CONTROL REPORT                   
+                                          DPPS Bill Recovery Report                
+                                          Estimated Stamp Duty Report              
+                                          Franchise Share Ratio                    
+                                          Headwise Clientwise                      
+                                          Non Billable Transactions Report         
+                                          Revenue Sharing Reports                  
+                                          Service Tax Reconciliation               
+                                          Service Tax Report                       
+                                          Statewise GST Report                     
+                                          Transaction Count                        
+                     Instruction Report   CDAS Import/Export Statistics            
+                                          CDAS Instruction                         
+                                          Demat Exception Report                   
+                                          Dormant Client Details                   
+                                          DRF Inward Outward                       
+                                          DRF Inward Report                        
+                                          Ele Instructions Batch Details           
+                                          Gap Report For DIS Scanning              
+                                          High Value Transactions Report           
+                                          Inst Rejection                           
+                                          Instruction Details                      
+                                          Instruction Inward Report                
+                                          Inward against Scan Images Uploaded      
+                                          ISIN Wise Pledge Report                  
+                                          Late Instruction                         
+                                          OverDue                                  
+                                          Pledge Master                            
+                     MIS Report           Account Inward                           
+                                          Block Slip Books                         
+                                          CDAS Upload Details                      
+                                          Client Account Letters                   
+                                          Client Slip Books                        
+                                          Client Valuation Above Limit             
+                                          Clients Without Slip Books               
+                                          Day End Report                           
+                                          Digital Statement Clients Report         
+                                          Dormant Client Statistics                
+                                          DP Status Summary                        
+                                          Inward Slip                              
+                                          KYC Document Processed Report            
+                                          Pending Fax                              
+                                          Pending Fax Memo                         
+                                          Pre-Printed Slip Book Details            
+                                          Scanned Slip Details                     
+                                          Segment Status wise Client Count         
+                                          Slip Books Requsition                    
+                                          Slip Consumption                         
+                                          Stock inventory                          
+                                          Stock Ledger                             
+                                          Undelivered Statement Details            
+                     Misc Report          Aadhar Cleanup Report                    
+                                          Accounts Registered for ECS              
+                                          Acct Duplicate Details                   
+                                          Adhoc Data                               
+                                          Amounts Debited Through ECS              
+                                          Client POA Mapping                       
+
+                                                                               Page number : 11
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Courier Dispatch Report                  
+                                          DTS Outward Details                      
+                                          DTS Report                               
+                                          Inward Register Report                   
+                                          ISIN List                                
+                                          Loan Account Detail Report               
+                                          Loan Request Report                      
+                                          Pledge Unpledge Status Report            
+                                          Process Log Details                      
+                                          SEBI Report                              
+                                          Settlement Calender                      
+                                          Suspicious Transaction Report            
+                     Transaction Report   Bill CUM Transaction                     
+                                          Holding Valuation                        
+                                          NRI Transactions Report                  
+                                          Statement Holding                        
+                                          Statement Transaction                    
+                                          Transaction Valuation                    
+                                          Zonewise Holding Valuation               
+Master               CDSL                 Account Group Master                     
+                                          Account Master                           
+                                          Adhoc Charge Type Master                 
+                                          Branch Master                            
+                                          Branch Zone Mapping                      
+                                          Dp Info                                  
+                                          Financial Year Management                
+                                          Franchise Master                         
+                                          Holiday Master                           
+                                          JV Narration Master                      
+                                          Loan Allowed ISINs                       
+                                          Loan Repayment Entry                     
+                                          Loan Request Entry                       
+                                          Master Misc                              
+                                          Receipt Entry                            
+                                          Trader Clients                           
+                                          Voucher Entry                            
+                                          Voucher Locking                          
+                                          Voucher Rule Type Master                 
+Slip Inv                                  CDSL                                     
+                                          NSDL                                     
+View                 CDSL                 DP Summary Report                        
+                                          Client Details Master                    
+                                          Client Holding(CDSL)                     
+                                          ISIN Master(CDSL)                        
+                                          Settlement Master                        
+                                          View Dashboard                           
+                                          View Signature CDSL                      
+                                          View STP Dashboard                       
+LADS                                                                               
+System               LADS Reports         Account Details                          
+                                          LADS Outstanding                         
+                                          Loan Valuation                           
+                                          MIS Reports                              
+                                          Scrip Exposure                           
+                                          Scrip Report                             
+                                          Scrip Weightage                          
+                                          Statistic Report                         
+NSDL                                                                               
+Accounts             NSDL                 NSDL-Client Details                      
+                     NSDL- BO level Acct  Authorize Freeze Requests                
+                      Freezing                                                     
+                                          Authorize Unfreeze Requests              
+                                          BO LEVEL AC Freeze                       
+                                          Capture freeze request                   
+
+                                                                               Page number : 12
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Capture Unfreeze request                 
+                                          Reject Freeze Request                    
+                                          Reject Unfreeze Request                  
+                                          View freeze requests                     
+                                          View Unfreeze requests                   
+                     NSDL-Beneficiary     Beneficiary Modifications                
+                      Details                                                      
+                                          View Beneficiary                         
+                     NSDL-Beneficiary     Add Beneficiary                          
+                      Details (New)                                                
+                                          Modify Beneficiary                       
+                                          Reject Beneficiary                       
+                                          Release Beneficiary                      
+                                          View Beneficiary                         
+                     NSDL-KRA             Cancel New KYC Details                   
+                                          KYC Account Opening                      
+                                          KYC Client Mapping                       
+                                          KYC Modifications                        
+                                          Reject New KYC Details                   
+                                          Release New KYC Details                  
+                                          View New KYC Details                     
+                                          View Registered KYC Details              
+                     NSDL-Link/DeLink UCC Cancel UCC Link Details                  
+                                          Release UCC Link Details                 
+                                          UCC DeLink                               
+                                          UCC Link                                 
+                                          View/Modify UCC Link Details             
+                     NSDL-Modify Accts    Branch Code Updation                     
+                                          Fax Indemnity Updation                   
+                                          Update PAN Details                       
+                                          Update PAN Proofs                        
+                     NSDL-Modify Accts () Client Modification                      
+                                          Client Modification Authorisation        
+                                          Client Modification Cancel               
+                                          Client Modification Reject               
+                                          Client Modification Search               
+                                          BSDA Bulk Modification                   
+                                          BSDA Eligibility Checking                
+                     NSDL-New Accts       Cancel Account                           
+                                          CM A/c Opening                           
+                                          Corp. A/c Opening                        
+                                          In-Person Verification                   
+                                          Indiv. A/c Opening                       
+                                          Modify Accounts                          
+                                          Reject Accounts                          
+                                          Release Accounts                         
+                                          Release Accounts Pending for Double      
+                                          Autho                                    
+                                          UnRelease Account                        
+                                          View Accounts                            
+                     NSDL-POA             POA Master Details                       
+                     NSDL-POA New Accts   Modify Accounts                          
+                                          POA Modifications                        
+                                          POA/Signatory Acct Opening               
+                                          Release Accounts                         
+                                          View Accounts                            
+                     NSDL-Services        Bulk Group Creation                      
+                                          Bulk KYC Ref Updation                    
+                                          Charges Bank                             
+                                          CKYC Id UCIC Mapping                     
+                                          Debarred PAN/Name                        
+                                          Digital Statement Email Service          
+                                          Registration                             
+                                          ECS Mandate Registration                 
+
+                                                                               Page number : 13
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          Exempt Clients From Group                
+                                          FATCA Modification                       
+                                          Groups                                   
+                                          Mark Client Services                     
+                                          Mark Suspicious Transaction              
+                                          POA Client Mapping                       
+                                          POA Mapping Autho                        
+                                          UCIC/Cust Id Mapping                     
+nsdl                                                                               
+DigiSign Module                           Audit                                    
+                                          Depository                               
+                                          Export                                   
+                                          File                                     
+                                          Help                                     
+                                          Mappings                                 
+                                          Masters                                  
+                                          Process                                  
+                                          Reports                                  
+NSDL                                                                               
+DTS                  Finacle Outstanding  Freeze/Close Accounts                    
+                                          Generate Notice                          
+                                          Notice Closure                           
+                                          Regenerate Notice                        
+                                          View Outstanding                         
+Master               NSDL                 Account Group Master                     
+                                          Account Master                           
+                                          Adhoc Charge Type Master                 
+                                          Branch Master                            
+                                          Business Nature Master                   
+                                          Client Loan Request Process              
+                                          Customer ID Master                       
+                                          Document OnHold Reason Master            
+                                          Document Rejection Reason Master         
+                                          DP Info                                  
+                                          Financial Year Management                
+                                          Holiday Master                           
+                                          IFSC Master                              
+                                          Instruction Purpose Master               
+                                          Loan Allowed ISINs                       
+                                          Loan Allowed ISINs(New)                  
+                                          Loan Repayment Entry                     
+                                          Loan Request Entry                       
+                                          Master Misc                              
+                                          Receipt Entry                            
+                                          Registrar Master                         
+                                          Trader Clients                           
+                                          Voucher Entry                            
+                                          Voucher Locking                          
+                                          Voucher Rule Type Master                 
+NSDL-Inst                                 Account Transfer Delivery                
+                                          Account Transfer Receipt                 
+                                          Account Transmission Instruction         
+                                          Account Transmission- NSDL To CDSL       
+                                          Broker. Inst. Import                     
+                                          Cancel Insts                             
+                                          CMPool Transfer Delivery                 
+                                          CMPool Transfer Receipt                  
+                                          Counter Rejection                        
+                                          Delivery Out                             
+                                          Demat                                    
+                                          Ele. Inst. Import                        
+                                          Freeze Instructions                      
+                                          Inter Stlmnt.Transfer                    
+                                          InterDP Transfer Delivery                
+
+                                                                               Page number : 14
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          InterDP Transfer Receipt                 
+                                          Inward Entry                             
+                                          Inward View                              
+                                          Modify Insts                             
+                                          Modify Inward Entry                      
+                                          Pledge Insts                             
+                                          Reject Insts                             
+                                          Release All Instructions                 
+                                          Release Insts                            
+                                          Release Insts Pending for Double Autho   
+                                          Remat                                    
+                                          Repurchase                               
+                                          Risk Management Approval                 
+                                          Speede Inst. Import                      
+                                          Unfreeze Instruction                     
+                                          Value Free Transfer (VFT)                
+                                          View Instruction                         
+                                          View Transmission Instruction            
+                     Pledge Insts         Close Confirm                            
+                                          Close Pledge                             
+                                          Confirm Pledge                           
+                                          Initiate Pledge                          
+                                          Invoke Confirm                           
+                                          Invoke Pledge                            
+NSDL-Reports         Exceptional Reports  Duplicate Pan Report                     
+                                          Holding Valuation Above Limit            
+                                          Locked in holding Report                 
+                                          Missing/BAD PAN Report                   
+                                          No transaction/No Holding Report         
+                                          Pending Demat Balance                    
+                                          Pledged Holding                          
+                     Finacle Outstanding  Outstanding Details                      
+                                          Outstanding Recovery Report              
+                                          Outstanding Summary                      
+                     MIS Report           Account Inward                           
+                                          Block Slip Books                         
+                                          Branch Audit Report                      
+                                          CKYC Id Details                          
+                                          Client Account Letters                   
+                                          Client Slip Books                        
+                                          Client Valuation Above Limit             
+                                          Client without Slip Books                
+                                          Day End Report                           
+                                          Digital Statement Clients Report         
+                                          Dormant Client Statistics                
+                                          DP Status Summary                        
+                                          DPM Upload Details                       
+                                          Email Generation Report                  
+                                          Exceptional Client accout Data           
+                                          Inward Slip                              
+                                          KYC Complied Report                      
+                                          KYC Document Processed Report            
+                                          Pending Fax                              
+                                          Pending Fax Memo                         
+                                          Pre-Printed Slip Book Details            
+                                          Scanned Slip Details                     
+                                          Segment Status wise Client Count         
+                                          Slip Books Requisition                   
+                                          Slip Consumption                         
+                                          Stock Inventory                          
+                                          Stock Ledger                             
+                                          Undelivered Statement Details            
+View                 NSDL                 DP Summary Report                        
+                                          BP Master                                
+
+                                                                               Page number : 15
+-----------------------------------------------------------------------------------------------
+Business Date: 18 Jun 2026        USER FUNCTION ACCESS REPORT
+-----------------------------------------------------------------------------------------------
+MODULE               SUB MODULE           OPERATION                                
+-----------------------------------------------------------------------------------------------
+                                          CC Calendar                              
+                                          Client Details Master                    
+                                          Client Holding                           
+                                          Corporate Action                         
+                                          File Upload Dashboard                    
+                                          ISIN Master                              
+                                          Miles Off Market                         
+                                          Receipt In                               
+                                          Update ISINs                             
+                                          View Dashboard                           
+                                          View Signature                           
+                                          View STP Dashboard                       
+-----------------------------------------------------------------------------------------------
+                                      ***End OF Report***

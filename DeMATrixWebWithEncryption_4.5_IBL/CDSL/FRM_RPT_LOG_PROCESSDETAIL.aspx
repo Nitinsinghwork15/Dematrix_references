@@ -1,0 +1,153 @@
+<%@ Page language="c#" Codebehind="FRM_RPT_LOG_PROCESSDETAIL.aspx.cs" AutoEventWireup="false" Inherits="eDPBOS.CDSL.Reports.FRM_RPT_LOG_PROCESSDETAIL" %>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<title>FRM_RPT_LOG_PROCESSDETAIL</title>
+		<meta content="Microsoft Visual Studio 7.0" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="css/eDPBOSS.css" type="text/css" rel="stylesheet">
+		<LINK href="css/menu.css" type="text/css" rel="stylesheet">
+		<LINK href="css/tabsheet.css" type="text/css" rel="stylesheet">
+		<SCRIPT language="Javascript" src="scripts/util.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/menu.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/util.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/maskcontrols.js"></SCRIPT>
+		<script language="javascript">
+		function cmdClearOnclick()
+		{
+			document.all("txtFromDate").value  ="dd/mm/yyyy";
+			document.all("txtToDate").value  ="dd/mm/yyyy";
+			document.all("txtProcessName").value  ="";
+			document.all("txtUserId").value  ="";
+		}
+function cmdSearchUsers_onclick()
+{
+	var retVal;
+	retVal = window.showModalDialog("../Core/frameUserList.htm"); 
+	
+	if(retVal == null)
+		return;
+	
+	document.all("txtUserId").value=retVal.UserId;
+}
+
+		function configOnclick() 
+		{
+				var oArg = new Object();		
+			// default values  								
+				oArg.topMargin   = document.all("hdnTopMargin").value ;
+				oArg.leftMargin  = document.all("hdnLeftMargin").value  ;
+				oArg.colPerLine  = document.all("hdnCharsPerRow").value ;
+				oArg.linesPerPage= document.all("hdnLinesPerPage").value  ;																												
+				oArg.bottomMargin = document.all("hdnBottomMargin").value ;				
+				oArg.RightMargin = document.all("hdnRightMargin").value ;
+				oArg.formFeed = document.all("hdnFormFeed").value  ;								
+				oArg.printedStationary = document.all("hdnPrintedStny").value ;						
+
+			  //max value 
+				oArg.colPerLineMax = 90; 
+				oArg.linesPerPageMax = 75;				
+				oArg.topMarginMax  = 15;			
+				
+				oArg.leftMarginMax = 15;													
+				oArg.bottomMarginMax = 11 ;
+				oArg.RightMarginMax = 15;
+			
+			 //min value 
+				oArg.colPerLineMin = 80; 
+				oArg.linesPerPageMin = 50;				
+				oArg.topMarginMin  = 0;					 
+			     //new 
+				oArg.leftMarginMin = 0;													
+				oArg.bottomMarginMin= 0 ;
+				oArg.RightMarginMin = 0;	
+							
+				var oRetValue = window.showModalDialog("../core/POP_RPT_Config.aspx",oArg,"dialogWidth:400px;dialogHeight:300px");		  								
+				SetReportConfig(oRetValue);	
+				document.all("DisplayType").value=oRetValue.DisplayType;
+		}	
+		function addhandlers(f)
+		{
+			for(var i = 0; i < f.length; i++)
+			{
+				var e = f[i];      
+				if (e.name == "txtFromDate" || e.name == "txtToDate") 
+				{   
+					e.onkeydown = new Function("date_onkeydown();");
+				} 
+				if (e.name == "txtUserId") 
+				{
+					e.onkeypress = new Function ("eventHandler('STRING')");	
+				} 
+				if (e.name == "txtProcessName") 
+				{   
+					e.onkeypress = new Function ("eventHandler('FILTER')");	
+				} 
+			}
+			return true;
+		}
+		function submitMe()
+		{
+			return true;
+		}
+		</script>
+	</HEAD>
+	<body language="javascript" onload="InitializeMenuArea();addhandlers(document.all)">
+		<DIV style="Z-INDEX: 1; LEFT: 50px; VISIBILITY: visible; WIDTH: 95%; POSITION: absolute; TOP: 5px">
+			<form id="FRM_RPT_LOG_PROCESSDETAIL" method="post" runat="server">
+				<table style="WIDTH: 373px">
+					<TR>
+						<TD style="HEIGHT: 20px" colSpan="3"><asp:label id="lblTitle" runat="server" Width="264px" CssClass="pagetitle">Process Log Details</asp:label></TD>
+					</TR>
+					<TR>
+						<TD style="HEIGHT: 20px" colSpan="3"><asp:label id="lblMessage" runat="server" Width="131px" CssClass="LabelError"></asp:label><INPUT id="hdnSessionUserId" style="WIDTH: 16px; HEIGHT: 20px" type="hidden" size="1" name="Hidden1"
+								runat="server"></TD>
+					</TR>
+				</table>
+				<TABLE style="BORDER-RIGHT: 1px solid; BORDER-TOP: 1px solid; BORDER-LEFT: 1px solid; WIDTH: 489px; BORDER-BOTTOM: 1px solid; HEIGHT: 136px">
+					<TR>
+						<TD style="WIDTH: 115px"></TD>
+						<td>&nbsp;</td>
+					</TR>
+					<TR>
+						<TD style="WIDTH: 115px">Process Description</TD>
+						<TD><INPUT class="InputText" id="txtProcessName" style="WIDTH: 282px; HEIGHT: 20px" maxLength="8"
+								size="41" name="txtUserId" runat="server"></TD>
+					</TR>
+					<TR>
+						<TD style="WIDTH: 115px">User Id</TD>
+						<TD><INPUT class="InputText" id="txtUserId" style="WIDTH: 108px; HEIGHT: 20px" maxLength="8"
+								size="12" name="txtUserId" runat="server">&nbsp;<BUTTON class="InputButton" id="txtSearchUser" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdSearchUsers_onclick();"
+								name="cmdSaveBtn" type="button" runat="server">...</BUTTON></TD>
+					</TR>
+					<TR>
+						<TD style="WIDTH: 115px">Date&nbsp;From&nbsp;&nbsp;</TD>
+						<TD><INPUT class="inputtext" id="txtFromDate" style="WIDTH: 78px; HEIGHT: 20px" type="text"
+								maxLength="10" size="7" value="dd/mm/yyyy" name="Text1" runat="server">&nbsp; 
+							To <INPUT class="InputText" id="txtToDate" style="WIDTH: 78px; HEIGHT: 20px" type="text" maxLength="10"
+								size="7" value="dd/mm/yyyy" name="Text2" runat="server"></TD>
+					</TR>
+					<TR>
+						<TD align="right" colSpan="2">&nbsp;&nbsp;&nbsp;<INPUT id="DisplayType" style="WIDTH: 24px; HEIGHT: 19px" type="hidden" maxLength="2" size="1"
+								value="VIEW" name="DisplayType" runat="server"> <INPUT id="hdnLeftMargin" style="WIDTH: 21px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="0" name="hdnLeftMargin" runat="server"> <INPUT id="hdnLinesPerPage" style="WIDTH: 29px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="75" name="hdnLinesPerPage" runat="server"> <INPUT id="hdnPrintedStny" style="WIDTH: 24px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="N" name="hdnPrintedStny" runat="server"> <INPUT id="hdnCharsPerRow" style="WIDTH: 27px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="80" name="hdnCharsPerRow" runat="server"> <INPUT id="hdnTopMargin" style="WIDTH: 25px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="0" name="hdnTopMargin" runat="server">&nbsp; <INPUT id="hdnBottomMargin" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="0" name="hdnBottomMargin" runat="server"> <INPUT id="hdnRightMargin" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="0" name="hdnRightMargin" runat="server"> <INPUT id="hdnFormFeed" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2" size="1"
+								value="Y" name="hdnFormFeed" runat="server">
+							<asp:checkbox id="chkTextFile" runat="server" Width="68px" Enabled="False" Checked="True" Text="Text File"></asp:checkbox>&nbsp;
+							<asp:button id="cmdView" accessKey="v" runat="server" Width="80px" CssClass="inputbutton" Text="View Report"
+								Height="20px"></asp:button><INPUT class="inputButton" id="cmdConfig" style="WIDTH: 80px; HEIGHT: 20px" accessKey="f"
+								onclick="configOnclick()" type="button" value="Configure" name="cmdConfig"><INPUT class="inputButton" id="cmdClear" style="WIDTH: 80px; HEIGHT: 20px" accessKey="C"
+								onclick="cmdClearOnclick()" type="button" value="Clear" name="cmdClear"></TD>
+					</TR>
+				</TABLE>
+			</form>
+		</DIV>
+	</body>
+</HTML>

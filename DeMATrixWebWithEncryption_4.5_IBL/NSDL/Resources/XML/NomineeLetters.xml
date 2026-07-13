@@ -1,0 +1,161 @@
+<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="CLIENT_NAME" dbval="CLIENT_NAME"></KEY>
+		<KEY name="CLIENT_ADDRESS_1" dbval="CLIENT_ADDRESS_1"></KEY>
+		<KEY name="CLIENT_ADDRESS_2" dbval="CLIENT_ADDRESS_2"></KEY>
+		<KEY name="CLIENT_ADDRESS_3" dbval="CLIENT_ADDRESS_3"></KEY>
+		<KEY name="CLIENT_ADDRESS_4" dbval="CLIENT_ADDRESS_4"></KEY> 				
+		<KEY name="CLIENT_PIN" dbval="CLIENT_PIN"></KEY>
+		<KEY name="NOMINEE_REG_NO" dbval="NOMINEE_REG_NO"></KEY>
+		<KEY name="REGISTRATION_DATE" dbval="REGISTRATION_DATE"></KEY>
+		<KEY name="CANCELATION_DATE" dbval="CANCELATION_DATE"></KEY>
+		<KEY name="NOMINEE_NAME" dbval="NOMINEE_NAME"></KEY>
+		<KEY name="ADDRESS1" dbval="ADDRESS1"></KEY>
+		<KEY name="ADDRESS2" dbval="ADDRESS2"></KEY>
+		<KEY name="ADDRESS3" dbval="ADDRESS3"></KEY>
+		<KEY name="ADDRESS4" dbval="ADDRESS4"></KEY>
+		<KEY name="PIN" dbval="PIN"></KEY>
+		<KEY name="RELATIONSHIP_CODE" dbval="RELATIONSHIP_CODE"></KEY>
+		<KEY name="DATE_OF_BIRTH" dbval="DATE_OF_BIRTH"></KEY>		
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>		
+		<KEY name="RELATION_DESC" dbval="RELATION_DESC"></KEY>		
+		<KEY name="DP_NAME" dbval="DP_NAME"></KEY>		
+	   </KEYS>
+	<LETTERBODY_CANCELLATION>
+	<TEXTBLOCK_CANCELLATION>
+                                                       Date: #BUSINESS_DATE#
+
+To,
+#CLIENT_NAME#
+#CLIENT_ADDRESS_1#
+#CLIENT_ADDRESS_2#
+#CLIENT_ADDRESS_3#
+#CLIENT_ADDRESS_4#
+#CLIENT_PIN#
+
+Client Id : #CLIENT_ID# 
+
+
+Sub: Cancellation of Nominee in your Demat account
+
+Dear Sir/ Madam,
+
+This is to inform you that the Nominee details have been cancelled in the 
+account as per your instruction. The changed details are as follows:
+
+Nominee No : #NOMINEE_REG_NO#
+Registered On : #REGISTRATION_DATE#
+Name : #NOMINEE_NAME#	
+Address : #ADDRESS1#
+#ADDRESS2#
+#ADDRESS3#
+#ADDRESS4# 		          
+#PIN#
+Relationship : #RELATION_DESC#
+Date of Birth : #DATE_OF_BIRTH#
+(if minor)
+
+Kindly contact us if there is any discrepancy in the information.
+
+
+Thanking you,
+For #DP_NAME#
+
+
+Authorised Signatory,
+
+</TEXTBLOCK_CANCELLATION>
+</LETTERBODY_CANCELLATION>
+
+<LETTERBODY_REGISTRATION>
+<TEXTBLOCK_REGISTRATION>
+                                                       Date: #BUSINESS_DATE#
+
+To,
+#CLIENT_NAME#
+#CLIENT_ADDRESS_1#
+#CLIENT_ADDRESS_2#
+#CLIENT_ADDRESS_3#
+#CLIENT_ADDRESS_4#
+#CLIENT_PIN#
+
+
+Client Id : #CLIENT_ID# 
+
+
+Sub: Registration of Nominee in your Demat account
+
+Dear Sir/ Madam,
+
+This is to inform you that the Nominee details have been added in the account
+ as per your instruction. The changed details are as follows:
+
+Nominee No : #NOMINEE_REG_NO#
+Registered On : #REGISTRATION_DATE#
+Name : #NOMINEE_NAME#
+Address : #ADDRESS1#
+#ADDRESS2#
+#ADDRESS3# 		          
+#ADDRESS4#
+#PIN#
+Relationship : #RELATION_DESC#
+Date of Birth: #DATE_OF_BIRTH#
+(if minor)
+
+Kindly contact us if there is any discrepancy in the information.
+
+
+Thanking you,
+For #DP_NAME#
+
+
+Authorised Signatory,
+
+</TEXTBLOCK_REGISTRATION>
+</LETTERBODY_REGISTRATION>
+<LETTERBODY_NEGATIVE>
+<TEXTBLOCK_NEGATIVE>
+                                         Date: #BUSINESS_DATE#
+
+To,
+#CLIENT_NAME#
+#CLIENT_ADDRESS_1#
+#CLIENT_ADDRESS_2#
+#CLIENT_ADDRESS_3#
+#CLIENT_ADDRESS_4#
+#CLIENT_PIN#
+
+
+Client Id : #CLIENT_ID# 
+
+
+Sub: Registration of Nominee in your Demat account
+
+Dear Sir/ Madam,
+
+This is to inform you that the Nominee details have been added in the account
+ as per your instruction. The changed details are as follows:
+
+Name : Client do not wish to nominate anyone to this Demat account.
+Remark : #ADDRESS1##ADDRESS2##ADDRESS3# 		          
+#ADDRESS4#
+#PIN#
+Relationship : #RELATION_DESC#
+Date of Birth: #DATE_OF_BIRTH#
+(if minor)
+
+Kindly contact us if there is any discrepancy in the information.
+
+
+Thanking you,
+For #DP_NAME#
+
+
+Authorised Signatory,
+
+</TEXTBLOCK_NEGATIVE>
+</LETTERBODY_NEGATIVE>
+	
+</HEAD>

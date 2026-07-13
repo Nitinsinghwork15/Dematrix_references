@@ -1,0 +1,381 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"> <!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<title>DPM Instruction Report</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252">
+		<link rel="stylesheet" href="MSPC.css" type="text/css">
+		<LINK href="../../css/eDPBOSS.CSS" type="text/css" rel="stylesheet">
+			<script language="JScript" src="MSPC.js"></script>
+	</head>
+	<body>
+		<P>&nbsp;</P>
+		<P class="MsoNormal"><a name="#top">SLIP INVENTORY:</a></P>
+		<P class="MsoNormal">Slip inventory consists of following Modules</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">a)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>
+			<a href="#SlipInventoryConfiguration">Slip Inventory Configuration </a>
+		</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 1in; TEXT-INDENT: -0.25in; mso-list: l1 level2 lfo1; tab-stops: list 1.0in">a.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>New Slip No. Format.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 1in; TEXT-INDENT: -0.25in; mso-list: l1 level2 lfo1; tab-stops: list 1.0in">b.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>Modify 
+			Existing Slip No. Format.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 1in; TEXT-INDENT: -0.25in; mso-list: l1 level2 lfo1; tab-stops: list 1.0in">c.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Slip Book Level (Reorder and Safety) Configurations.&nbsp;<o:p></o:p></P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">b)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN><a href="#createSlipBooks"> Create, Modify/ Delete Slip Books.</a>
+		</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">c)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN><a href="#createSlipBooks"> Release Newly Created Slip Books.</a></P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">d)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>
+			<a href="#issuelocbooks">Issue Slip Books to locations.</a></P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">e)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>
+			<a href="#rlslocbooks">Release Location Slip Books. </a>
+		</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">f)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>
+			<a href="#issclibooks">Issues Slip Books To client.</a></P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">g)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>
+			<a href="#rlsclibooks">Release Client Slip Books.</a></P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">h)&nbsp;&nbsp;
+			<a href="#translocbooks">Transfer Location Slip books.</a></P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">h)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>Make 
+			Inward entry for Slips.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.5in; TEXT-INDENT: -0.25in; mso-list: l1 level1 lfo1; tab-stops: list .5in">i)<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Mark Lost Slips.</P>
+		<P class="MsoNormal">Note: Access to these options depends upon User 
+			authorization.&nbsp;
+			<o:p></o:p></P>
+		<H2><U><a name="#SlipInventoryConfiguration">Slip Inventory Configuration</a>
+				<o:p></o:p></U></H2>
+		<P class="MsoNormal">This form will allow you to:</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 1in; TEXT-INDENT: -0.25in; mso-list: l1 level2 lfo1; tab-stops: list 1.0in">a.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Create New Slip No. Format.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 1in; TEXT-INDENT: -0.25in; mso-list: l1 level2 lfo1; tab-stops: list 1.0in">b.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>Modify 
+			/ Delete Existing Slip No. Format.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 1in; TEXT-INDENT: -0.25in; mso-list: l1 level2 lfo1; tab-stops: list 1.0in">c.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Slip Book Level (Reorder and Safety) Configurations.</P>
+		<P class="MsoNormal"><B>&nbsp;
+				<o:p></o:p></B></P>
+		<P class="MsoNormal"><B>To Create New Slip No Formats:
+				<o:p></o:p></B></P>
+		<OL style="MARGIN-TOP: 0in" type="a" start="1">
+			<LI class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in">
+				Click <B style="mso-bidi-font-weight: normal">New Slip No Format</B> Button on 
+				the Screen, it will display a tabular</LI></OL>
+		<P class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in">&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;format with Text Fields for data entry.</P>
+		<OL style="MARGIN-TOP: 0in" type="a" start="1">
+			<LI class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in">
+				Enter Length of the Series Part and Number part against the</LI></OL>
+		<P class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in">&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;respective Instructions.</P>
+		<OL style="MARGIN-TOP: 0in" type="a" start="3">
+			<LI class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in">
+				Now Click on <B>Create</B> button at the Bottom.</LI></OL>
+		<P class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in">Note:<SPAN style="mso-spacerun: yes">&nbsp; </SPAN>Series 
+			part Length must be in between 0 to 8.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.25in"><SPAN style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp; </SPAN>Number 
+			part length must be in between 1 to 20</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.25in"><SPAN style="mso-spacerun: yes">&nbsp;&nbsp;&nbsp;&nbsp;</SPAN>Total 
+			Length (Series + Number) must be in between 1 to 20.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 0.25in">&nbsp;
+			<o:p></o:p></P>
+		<P class="MsoNormal"><B><U>To Modify / Delete Existing Slip No. Format:
+					<o:p></o:p></U></B></P>
+		<P class="MsoNormal"><SPAN style="mso-tab-count: 1"></SPAN></P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 33pt; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo3; tab-stops: list 33.0pt">a.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Click <B>Modify/View Slip No Format </B>button.
+		</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 33pt; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo3; tab-stops: list 33.0pt">b.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>It 
+			will show you list of available slip number formats for all instruction
+		</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 15pt; TEXT-INDENT: 0.25in">types one page 
+			at a time.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 33pt; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo3; tab-stops: list 33.0pt">c.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>You can also view the instruction wise slip number formats. To do this:</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 69pt; TEXT-INDENT: -0.25in; mso-list: l5 level1 lfo4; tab-stops: list 69.0pt">i.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Select an instruction type for this drop down list and click Search.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 33pt; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo3; tab-stops: list 33.0pt">d.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>The 
+			screen will show you the details like Instruction Series, Number Part Lengths, 
+			created by and weather it is used in slip book creation or not.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 33pt; TEXT-INDENT: -0.25in; mso-list: l0 level1 lfo3; tab-stops: list 33.0pt">e.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>You Can Update / Delete the slip no format which is not yet used. To do this</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 51pt; TEXT-INDENT: -0.25in; mso-list: l2 level1 lfo5; tab-stops: list 51.0pt">i.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Click on the entry it will display the details in the side pane.
+		</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 105pt; TEXT-INDENT: -0.5in; mso-list: l2 level2 lfo5; tab-stops: list 105.0pt">ii.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Update the necessary details and click on <B>Update</B>.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 105pt; TEXT-INDENT: -0.5in; mso-list: l2 level2 lfo5; tab-stops: list 105.0pt">iii.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>If you want to delete the entry click on <B>Delete</B> button</P>
+		<P class="MsoNormal"><B><U></U></B>&nbsp;</P>
+		<P class="MsoNormal"><B><U>Slip Book Level (Reorder and Safety) Configurations:
+					<o:p></o:p></U></B></P>
+		<P class="MsoNormal">To configure the slip book levels:
+		</P>
+		<P class="MsoNormal">click on <B>Safety Level Configuration </B>button.</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 69pt; TEXT-INDENT: -0.25in; mso-list: l0 level2 lfo3; tab-stops: list 69.0pt">a.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>By default it will display the configurations for your location (if any).</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 69pt; TEXT-INDENT: -0.25in; mso-list: l0 level2 lfo3; tab-stops: list 69.0pt">b.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>Click 
+			on the entry it will display the details in the side pane</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 69pt; TEXT-INDENT: -0.25in; mso-list: l0 level2 lfo3; tab-stops: list 69.0pt">c.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>Fill / Update<SPAN style="mso-spacerun: yes">&nbsp; </SPAN>the necessary details
+		</P>
+		<P class="MsoNormal" style="MARGIN-LEFT: 69pt; TEXT-INDENT: -0.25in; mso-list: l0 level2 lfo3; tab-stops: list 69.0pt">d.<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </SPAN>Click
+			<B>Save </B>button if it is a new entry otherwise click Update.</P>
+		<P class="MsoNormal"><STRONG>Note</STRONG>: Reorder Level must be greater than or 
+			equal to the safety level.</P>
+		<P class="MsoNormal">&nbsp;</P>
+		<P class="MsoNormal">This option will enable you to Create new slip books or modify 
+			/ delete existing
+		</P>
+		<P class="MsoNormal"><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 'Times New Roman'; mso-fareast-font-family: 'Times New Roman'; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">Slip 
+books. </SPAN></P>
+		<o:p>
+			<P class="MsoNormal"><B><U></U></B>&nbsp;</P>
+			<P class="MsoNormal"><B><U> <a href="#top">Top </a>
+						<br>
+						<br>
+						<br>
+						<a name="#createSlipBooks">Create / Modify Slip Books:</a>
+						<o:p></o:p></U></B></P>
+			<P class="MsoNormal"><B><SPAN style="mso-tab-count: 1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></B>This option will enable you to Create new slip books or modify / delete existing 
+				Slip books.
+			</P>
+			<img src="../images/createslipbooks.jpg" width="516" height="317">
+			<P class="MsoNormal"><B>To Create New Slip Books</B> :
+			</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;</SPAN><SPAN style="FONT-SIZE: 7pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal">&nbsp;&nbsp;&nbsp;&nbsp;
+</SPAN></SPAN>Select Slip Book Inventory option from top Menu.
+			</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select Create Slip books option from the left side menu.</P>
+			<P class="MsoNormal">Now the screen will show you different panels such as Entry 
+				Panel, Slip book details panel, if any errors are there in the entry the error 
+				panel also.</P>
+			<P class="MsoNormal">Step To create New Slip Book:</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select Instruction type for which you want create slip book from Inst Code Combo 
+				box in entry panel.
+			</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select Slip No format for the chosen instruction from Format Id Help list.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Enter remaining details such as No. of<SPAN style="mso-spacerun: yes">&nbsp; </SPAN>books, 
+				No. of<SPAN style="mso-spacerun: yes">&nbsp; </SPAN>pages (slips) per book, 
+				Series Part, Number From. (To Number is optional, will be calculated by system 
+				it self.)</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Click on Create Button.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>On successful entry. You will get your record inserted in book details panel with 
+				a check box for release.</P>
+			<P class="MsoNormal">Note: In case of a wrong entry, errors will get displayed on 
+				the screen as shown in the above figure.<SPAN style="mso-spacerun: yes">&nbsp; 
+</SPAN>Correct the respective details with the help of error panel information and again click 
+				on Create Button.</P>
+			<P class="MsoNormal">System will not allow the entry with <B>Overlapping slip number 
+					range</B>. (i.e. if any other Slip book with From Book No. and To Book No. 
+				exists in the range specified by you.)</P>
+			<P class="MsoNormal"><B><U></U></B>&nbsp;</P>
+			<P class="MsoNormal"><B><U>To Modify or Delete existing slip books:</U></B></P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select record from book details panel. This selection will convert <B>Create</B> button 
+				as <B>Update</B> and activates the Delete button.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Along with this it will also fill these record details in entry panel.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Make the necessary changes and then click on Update or Delete button (if you want 
+				to delete the Record).</P>
+			<P class="MsoNormal"><STRONG>Note</STRONG>: You can modify only those records, 
+				which are not yet released.</P>
+			<P class="MsoNormal">&nbsp;</P>
+			<P class="MsoNormal">&nbsp;</P>
+			<a href="#top">Top </a>
+			<br>
+			<br>
+			<P class="MsoNormal"><B><a name="#issuelocbooks">Issue Slip Books to locations:</a><SPAN style="mso-spacerun: yes">&nbsp; </SPAN>
+					<o:p></o:p></B></P>
+			<P class="MsoNormal">This option will allow you to Issue the slip books to 
+				location.</P>
+			<P class="MsoNormal">You can issue slip books to only those locations to which you 
+				have access right.</P>
+			<img src="../images/IssueSlipBookstoLocations_1.jpg" width="468" height="257">
+			<P class="MsoNormal"><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 'Times New Roman'; mso-fareast-font-family: 'Times New Roman'; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">
+					<v:shapetype stroked="f" filled="f" path="m@4@5l@4@11@9@11@9@5xe" o:preferrelative="t" o:spt="75" coordsize="21600,21600"></v:shapetype>
+				</SPAN></P>
+			<P class="MsoNormal"><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 'Times New Roman'; mso-fareast-font-family: 'Times New Roman'; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">
+					<v:shapetype stroked="f" filled="f" path="m@4@5l@4@11@9@11@9@5xe" o:preferrelative="t" o:spt="75" coordsize="21600,21600"></v:shapetype>
+				</SPAN></P>
+			<SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 'Times New Roman'; mso-fareast-font-family: 'Times New Roman'; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">
+				<v:shapetype stroked="f" filled="f" path="m@4@5l@4@11@9@11@9@5xe" o:preferrelative="t" o:spt="75" coordsize="21600,21600">
+					<P class="MsoNormal"><B>To Issue Slip books to location:
+							<o:p></o:p></B></P>
+					<P class="MsoNormal">&nbsp;<SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select Slip book Inventory option from the top menu. Then select Issue slip books to 
+						locations from the left menu.</P>
+					<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Screen will show you Books details panel. In this panel you will get only those books, 
+						which are released.</P>
+					<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select the Record from the panel and click on <B>Get Details </B>button as shown in the 
+						figure 1. to view issue details. Now you will get screen as shown in Figure 2.</P>
+					<img src="../images/IssueSlipBookstoLocations_2.jpg" width="468" height="216">
+					<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>This screen will show you issue details such as No. Of<SPAN style="mso-spacerun: yes">&nbsp; </SPAN>books<SPAN style="mso-spacerun: yes">&nbsp; </SPAN>Issued 
+						to specific locations and Released books and pending book for that particular 
+						inventory id select in previous screen. You can issue only those books, which 
+						are pending.</p>
+					<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>select the record. Now you will get the details in Entry panel at right hand side, as 
+						shown in figure 2.</p>
+					<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Fill the Remaining details and click S<B>ave</B>.</p>
+					<p><B>To Update / Delete Books Issued:
+							<o:p></o:p></B></p>
+					<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select the record from left panel with status issued.</p>
+					<p><SPAN style="FONT-FAMILY: Symbol; mso-bidi-font-weight: bold">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Change the necessary details and click on <B>Update
+							<o:p></o:p></B></p>
+					<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>If you want delete the record then click <B>Delete</B></p>
+					<P class="MsoNormal"><B>&nbsp;</B><B>Note:</B> you can’t delete or update the 
+						records, which are released.</P>
+					<P class="MsoNormal"><B></B>&nbsp;</P>
+					<P class="MsoNormal"><B> <a href="#top">Top </a>
+							<br>
+							<br>
+							<br>
+							<a name="rlslocbooks">Release Location Slip books:</a>
+							<o:p></o:p></B></P>
+					<P class="MsoNormal"><SPAN style="FONT-SIZE: 12pt; FONT-FAMILY: 'Times New Roman'; mso-fareast-font-family: 'Times New Roman'; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">This 
+option will allow you to Release the Slip books, issued for a particular 
+location. </SPAN></P>
+					<img src="../images/ReleaseLocationSlipbooks.jpg" width="492" height="204">
+					<p><B style="mso-bidi-font-weight: normal">To Release / Authorize Location Slip books:
+							<o:p></o:p></B></p>
+					<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select the records from panel by selecting checkboxes.</P>
+					<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Click On <B>Release </B>button.</P>
+					<P class="MsoNormal">Note : You can also filter the search result with the help of 
+						Search Filter Panel at the top</P>
+					<P class="MsoNormal">&nbsp;</P>
+					<a href="#top">Top </a>
+					<br>
+					<br>
+					<br>
+					<a name="issclibooks"></a>
+					<P class="MsoNormal"><B>Issue Slip books to client:
+							<o:p></o:p></B></P>
+					<P class="MsoNormal"><SPAN style="mso-spacerun: yes">&nbsp;</SPAN><SPAN style="mso-tab-count: 1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>This option will allow you to issue slip books to client. You can issue only those slip books, 
+						which are released, for your location.</P>
+				</v:shapetype>
+			</SPAN>
+			<P class="MsoNormal"><B> To Issue Slip books to client:
+					<o:p></o:p></B></P>
+			<img src="../images/IssueClientSlipbooks_1.jpg" width="516" height="222">
+			<P><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;</SPAN></SPAN><span style="FONT-SIZE: 12pt; FONT-FAMILY: Times New Roman; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">&nbsp;&nbsp;</span><span style="FONT-WEIGHT: normal; FONT-SIZE: 12pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">&nbsp;
+</span><span style="FONT-SIZE: 12pt; FONT-FAMILY: Times New Roman; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">Select
+Slip book Inventory option from the top menu.</span></P>
+			<P><span style="FONT-SIZE: 12pt; FONT-FAMILY: Times New Roman; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Select Issues Slip books to client from the left side 
+menu.</span></P>
+			<P><span style="FONT-SIZE: 12pt; FONT-FAMILY: Times New Roman; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Select the Record from which you want issue books to client.</span></P>
+			<P><span style="FONT-SIZE: 12pt; FONT-FAMILY: Times New Roman; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Click on Get Details button to view issue details</span></P>
+			<P><span style="FONT-SIZE: 12pt; FONT-FAMILY: Times New Roman; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+Now you will get a screen as shown in FIG. 2.</span></P>
+			<P class="MsoNormal"><span style="FONT-WEIGHT: normal; FONT-SIZE: 12pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">
+					<img src="../images/IssueClientSlipbooks_2.jpg" width="540" height="269">
+				</span></P>
+			<P class="MsoNormal"><span style="FONT-WEIGHT: normal; FONT-SIZE: 12pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        On this screen there are two panels, one which display books 
+details and other for new entry / update</span></P>
+			<P class="MsoNormal"><span style="FONT-WEIGHT: normal; FONT-SIZE: 12pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        You can issue only those books where status is pending.</span></P>
+			<P class="MsoNormal"><span style="FONT-WEIGHT: normal; FONT-SIZE: 12pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        Select the record, which will display the details is entry 
+panel.</span></P>
+			<P class="MsoNormal"><span style="FONT-WEIGHT: normal; FONT-SIZE: 12pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        Fill up the remaining details such as no. of .books and client 
+id.</span></P>
+			<P class="MsoNormal"><span style="FONT-WEIGHT: normal; FONT-SIZE: 12pt; FONT-STYLE: normal; FONT-FAMILY: Times New Roman; FONT-VARIANT: normal; mso-fareast-font-family: Times New Roman; mso-ansi-language: EN-US; mso-fareast-language: EN-US; mso-bidi-language: AR-SA">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        Click on Save.</span></P>
+			<P class="MsoNormal">This screen also shows the information about the Reorder, 
+				Safety levels and available stock for particular Instruction for your location.</P>
+			<P class="MsoNormal"><B>Note: </B>The transaction by which the available stock goes 
+				below safety level is not allowed and if available stock goes below Reorder 
+				level then system will warn you about the same.</P>
+			<a href="#top">Top</a>
+			<br>
+			<br>
+			<br>
+			<br>
+			<a name="rlsclibooks">Release Client Slip Books:</a>
+			<o:p></o:p>
+			<P class="MsoNormal"><B><SPAN style="mso-tab-count: 1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></B>This option will allow you to Release (Authorize) the slip books, which are issued 
+				to clients.</P>
+			<img src="../images/ReleaseClientSlipbooks.jpg" width="575" height="258">
+			<P class="MsoNormal"><B style="mso-bidi-font-weight: normal">To Release / Authorize 
+					Client Slip books:
+					<o:p></o:p></B></P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select the records from panel by selecting checkboxes.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Click On <B>Release </B>button.</P>
+			<P class="MsoNormal">&nbsp;
+				<o:p></o:p></P>
+			<P class="MsoNormal">Note: You can also filter the search result with the help of 
+				Search Filter Panel at the top</P>
+			<a href="#top">Top</a>
+			<br>
+			<br>
+			<a name="#translocbooks">Transfer Location Slip books:</a>
+			<o:p></o:p>
+			<P class="MsoNormal"><SPAN style="mso-tab-count: 1">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN>This option will enable you to transfer the books from one location to another.</P>
+			<P class="MsoNormal">You can transfer only those books, which are issued and 
+				released for the locations to which you have access rights.</P>
+			<img src="../images/TrasferLocationBooks_1.jpg" width="576" height="214">
+			<P class="MsoNormal"><B>To Transfer Slip books to Location:
+					<o:p></o:p></B></P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select <B>Slip book Inventory</B> option from the top menu.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select <B>Transfer location Slip books </B>from the left side menu.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select the Record from which you want to transfer the books.</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Click on <B>Get Details </B>button to view Transfer details</P>
+			<P class="MsoNormal"><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Now you will get a screen as shown in figure below.</P>
+			<P class="MsoNormal">&nbsp;
+				<o:p></o:p></P>
+			<img src="../images/TrasferLocationBooks_2.jpg" width="576" height="284">
+			<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>On this screen there are two panels, one that, displays books details and other 
+				for new Transfer entry.</p>
+			<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>You can transfer only those books Released for location but not issued to client.</p>
+			<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Select the record, which will display the details is entry panel.</p>
+			<p><SPAN style="FONT-FAMILY: Symbol">·<SPAN style="FONT: 7pt 'Times New Roman'">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+</SPAN></SPAN>Fill up the remaining details such as no. of .books, To Location id and Click on <B>Save.</B></p>
+			<P class="MsoNormal">This screen also shows the information about the Reorder, 
+				Safety levels and available stock for particular Instruction for your location.</P>
+			<P class="MsoNormal"><B>&nbsp;
+					<o:p></o:p></B></P>
+			<P class="MsoNormal"><B>Note: </B>The transaction by which the available stock goes 
+				below safety level is not allowed and if available stock goes below Reorder 
+				level then system will warn you about the same.</P>
+			<br>
+			<br>
+			<a href="#top">Top </a>
+	</body>
+</html>

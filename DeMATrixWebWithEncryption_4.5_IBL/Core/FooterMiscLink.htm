@@ -1,0 +1,697 @@
+<html>
+<head>
+    <LINK rel="stylesheet" type="text/css" href="css/eDPBOSS.css">
+    <meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+    <meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+    <meta name="ProgId" content="FrontPage.Editor.Document">
+    <script language="javascript">
+        var flag = "false";
+        function showNSDLCCCalendarDetails() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var CurrentDate;
+            var FromDate;
+            var ToDate;
+            try {
+                CurrentDate = new Date();
+
+                var vDate = CurrentDate.getDate();
+                var vMonth = CurrentDate.getMonth() + 1;
+                var vYear = CurrentDate.getYear();
+
+                if (vDate.toString().length == 1)
+                    vDate = "0" + vDate.toString();
+
+                if (vMonth.toString().length == 1)
+                    vMonth = "0" + vMonth.toString();
+
+                FromDate = vYear.toString() + "-" + vMonth.toString() + "-" + vDate.toString();
+
+                CurrentDate = new Date(CurrentDate.getYear(), CurrentDate.getMonth(), CurrentDate.getDate() + 3);
+
+                var vDate = CurrentDate.getDate();
+                var vMonth = CurrentDate.getMonth() + 1;
+                var vYear = CurrentDate.getYear();
+
+                if (vDate.toString().length == 1)
+                    vDate = "0" + vDate.toString();
+
+                if (vMonth.toString().length == 1)
+                    vMonth = "0" + vMonth.toString();
+
+                ToDate = vYear.toString() + "-" + vMonth.toString() + "-" + vDate.toString();
+
+
+
+
+
+            }
+            catch (ex) {
+                alert("Error occurred while initializing settlement date.");
+                return;
+            }
+            if (FromDate != "" && ToDate != "") {                
+                window.open("../NSDL/View_CC_calendar.aspx?FromDate=" + FromDate + "&ToDate=" + ToDate, "CCCalendar", "scrollbars=yes,status=no,toolbar=no,menubar=no,location=no,width=750px,left=100px,top=100px");                
+            }
+        }
+
+        function showCDSLCCCalendarDetails() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var CurrentDate;
+            var FromDate;
+            var ToDate;
+            try {
+                CurrentDate = new Date();
+
+                var vDate = CurrentDate.getDate();
+                var vMonth = CurrentDate.getMonth() + 1;
+                var vYear = CurrentDate.getYear();
+
+                if (vDate.toString().length == 1)
+                    vDate = "0" + vDate.toString();
+
+                if (vMonth.toString().length == 1)
+                    vMonth = "0" + vMonth.toString();
+
+                FromDate = vYear.toString() + "-" + vMonth.toString() + "-" + vDate.toString();
+
+                CurrentDate = new Date(CurrentDate.getYear(), CurrentDate.getMonth(), CurrentDate.getDate() + 3);
+
+                var vDate = CurrentDate.getDate();
+                var vMonth = CurrentDate.getMonth() + 1;
+                var vYear = CurrentDate.getYear();
+
+                if (vDate.toString().length == 1)
+                    vDate = "0" + vDate.toString();
+
+                if (vMonth.toString().length == 1)
+                    vMonth = "0" + vMonth.toString();
+
+                ToDate = vYear.toString() + "-" + vMonth.toString() + "-" + vDate.toString();
+
+            }
+            catch (ex) {
+                alert("Error occurred while initializing settlement date.");
+                return;
+            }
+            if (FromDate != "" && ToDate != "") {                
+                window.open("../CDSL/View_CC_calendar.aspx?FromDate=" + FromDate + "&ToDate=" + ToDate, "CCCalendar", "scrollbars=yes,status=no,toolbar=no,menubar=no,location=no,width=750px,left=100px,top=100px");                
+            }
+        }
+
+        function showScannedSlipDetails() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var InstCode;
+            var SlipSeries;
+            var SlipNo;
+
+            try {
+
+                var ArySlipDtls = new Array();
+                var tmpAry;
+                var module;
+
+                tmpAry = parent.frames.item('Main').window.getScannedSlipInputs();
+
+                var temp1 = "";
+                temp1 = tmpAry;
+
+                var splitAry = new Array();
+                splitAry = temp1.split('~');
+                InstCode = splitAry[0];
+                SlipSeries = splitAry[1];
+                SlipNo = splitAry[2];
+                module = splitAry[4];
+
+            }
+            catch (ex) {
+
+                InstCode = '';
+                SlipSeries = '';
+                SlipNo = '';
+                ExecDate = '';
+            }
+
+            if (InstCode == '' || SlipNo == '') {
+                alert('Either InstCode or SlipNo Missing.');
+                return;
+            }
+
+            var oVal = new Object();            
+            oVal.SlipNo = SlipNo;
+            oVal.SlipSeries = SlipSeries;
+            oVal.InstCode = InstCode;
+            oVal.Mode = "VIEW";
+
+            if (module == "CDSL") {
+                oVal.Module = "CDSL";                
+                var retVal = window.showModalDialog('../CDSL/FrameViewDISImage.htm', oVal, "dialogHeight:600px;dialogWidth:900px");
+            }
+            else {
+                oVal.Module = "NSDL";                
+                var retVal = window.showModalDialog('../nsdl/FrameViewDISImage.htm', oVal, "dialogHeight:600px;dialogWidth:900px");
+            }
+        }
+
+        function showNSDLSlipRecounciliationDetails() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var oArg = new Object();
+            oArg.LocationId = window.parent.frames("Header").document.all("lblBranch").innerText;
+            window.showModalDialog("../NSDL/frmSlipReconciliation.html", oArg, "dialogHeight:1000px;dialogWidth:1200px");
+        }
+        function showCDSLSlipRecounciliationDetails() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var oArg = new Object();
+            oArg.LocationId = window.parent.frames("Header").document.all("lblBranch").innerText;
+            window.showModalDialog("../CDSL/frmSlipReconciliation.html", oArg, "dialogHeight:1000px;dialogWidth:1200px");
+        }
+
+        function showShortKeys() {            
+            window.open("ShortCutKeys.htm", "ShortcutKeys", "width=400,height=340,location=0,menubar=0,resizable=0,scrollbars=1,status=1,titlebar=1,toolbar=0");
+
+        }
+
+        function showScannedSign() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            
+            var InstCode;
+            var SlipSeries;
+            var SlipNo;
+
+
+            try {
+                var ArySlipDtls = new Array();
+                var tmpAry;
+                
+                tmpAry = parent.frames.item('Main').window.getScannedSlipInputs();
+                var temp1 = "";
+                temp1 = tmpAry;
+
+                var splitAry = new Array();
+                splitAry = temp1.split('~');
+                InstCode = splitAry[0];
+                SlipSeries = splitAry[1];
+                SlipNo = splitAry[2];
+                
+
+            }
+            catch (ex) {
+                InstCode = '';
+                SlipSeries = '';
+                SlipNo = '';
+                ExecDate = '';
+            }
+            
+            if (InstCode == '' && SlipSeries == '' && SlipNo == '') {
+                alert('Either InstCode, SlipSeries or SlipNo Missing.');
+                return;
+
+            }
+            var retVal = window.showModalDialog("../CDSL/ViewScannedSlip.aspx?reqId=VIEW_SLIP&INST_CODE=" + InstCode + "&SLIP_SERIES=" + SlipSeries + "&SLIP_NO=" + SlipNo);
+
+        }
+
+
+        function showScannedSlip() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var InstCode;
+            var SlipSeries;
+            var SlipNo;
+            var ExecDate;
+            var module = "";
+            var flag = "false";
+            
+            try {
+            
+                var ArySlipDtls = new Array();
+                var tmpAry;
+            
+                tmpAry = parent.frames.item('Main').window.getScannedSlipInputs();                
+                var temp1 = "";
+                temp1 = tmpAry;
+                
+                var splitAry = new Array();
+                splitAry = temp1.split('~');
+                InstCode = splitAry[0];
+                SlipSeries = splitAry[1];
+                SlipNo = splitAry[2];
+                ExecDate = splitAry[3];
+                module = splitAry[4];
+              
+            }
+            catch (ex) {                
+                InstCode = '';
+                SlipSeries = '';
+                SlipNo = '';
+            }
+            
+            try {
+                if (InstCode.length != 0) {
+
+                    if (SlipSeries.length != 0) {
+
+                        if (SlipSeries.length != 0) {
+                            try {
+                                flag = "true";
+                            }
+                            catch (e) {
+                            }
+                        }
+                    }
+                }
+                else {
+                    flag = "false";
+
+                }
+            }
+            catch (e) {               
+            }
+            
+            if (flag == "false") {
+                alert('Either InstCode, SlipSeries or SlipNo Missing.');
+                return;
+            }
+
+            
+
+            if (module == "CDSL") {
+                window.open("../CDSL/INST_Search.aspx?OP_ID=Slip&INST_CODE=" + InstCode + "&SLIP_SERIES=" + SlipSeries + "&SLIP_NO=" + SlipNo + "&EXEC_DATE=" + ExecDate, "SlipDetails", "resizable=yes,scrollbars=yes,titlebar=yes,height=525,width=800,left=0");
+            }
+            if (module == "NSDL") {
+                if (InstCode == 'A') {
+                
+                    window.open("../NSDL/ViewScannedSlip.aspx?reqId=VIEW_SLIP&INST_CODE=" + InstCode + "&SLIP_SERIES=" + SlipSeries + "&SLIP_NO=" + SlipNo, "SlipDetails", "resizable=yes,scrollbars=yes,titlebar=yes,height=525,width=800,left=0");
+                }
+                else {
+                
+                    window.open("../NSDL/INST_Search.aspx?OP_ID=Slip&INST_CODE=" + InstCode + "&SLIP_SERIES=" + SlipSeries + "&SLIP_NO=" + SlipNo + "&EXEC_DATE=" + ExecDate, "SlipDetails", "resizable=yes,scrollbars=yes,titlebar=yes,height=525,width=800,left=0");
+                }                
+            }
+        }
+        function SuspiciousTransaction_OnClick() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var ClientId
+            var InstId;
+            var InstCode;
+            try {
+                ClientId = parent.frames.item('Main').window.getSignatureClientId();
+            }
+            catch (ex)
+            { ClientId = ''; }
+
+            try {
+                InstId = parent.frames.item('Main').window.getInstId();
+            }
+            catch (ex) { InstId = ''; }
+
+            try {
+                InstCode = parent.frames.item('Main').window.getInstCode();
+            }
+            catch (ex) { InstCode = ''; }
+
+
+            if (InstId == '' && ClientId == '') {
+                alert('Either Inst Id or client id is missing');
+                return;
+            }
+            else {
+                var retVal;
+                var oArg = new Object();
+                oArg.ClientId = ClientId;
+                oArg.InstId = InstId;
+                oArg.InstCode = InstCode;
+                var retVal = window.showModalDialog("../nsdl/frmSuspiciousTransConfirmation.aspx?INST_ID=" + oArg.InstId + "&CLIENT_ID=" + oArg.ClientId + "&INST_CODE=" + oArg.InstCode, oArg, "dialogWidth:750px;dialogHeight:500px");
+            }
+        }
+
+        function showSig() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            
+            var sMnuString;
+            sMnuString = parent.frames.item('Header').window.document.forms.item("Header").XmlMenu.value;
+            var mNSDLSignMenuExists = sMnuString.search('<OP_ID>168</OP_ID>');
+            var mCDSLSignMenuExists = sMnuString.search('<OP_ID>182</OP_ID>');
+
+            var ClientId
+            var AcctId;
+            try {
+                ClientId = parent.frames.item('Main').window.getSignatureClientId();
+            }
+            catch (ex) {
+                ClientId = '';
+            }
+            try {
+                AcctId = '';
+            }
+            catch (ex) {
+                AcctId = '';
+            }
+
+            if (AcctId == '' && ClientId == '') {
+                alert('Client id is missing');
+                return;
+            }
+
+            if (ClientId.length == 8) {
+                var CdslDpId = window.parent.parent.frames("Header").document.all('lblCDSLDpId').innerText;
+                if (ClientId == CdslDpId) {
+                    alert('Client id is missing');
+                    return;
+                }
+                if (mNSDLSignMenuExists == '-1') {
+                    alert('You do not have permissions to view Signatures');
+                    return;
+                }
+
+                var oArg = new Object();
+                oArg.AcctId = '';
+                oArg.ClientId = ClientId;
+                var retVal = window.showModalDialog("../NSDL/frmSignPopUp.htm", oArg, "dialogWidth:915px; dialogHeight:620px; resizable=no; scrollbars=no;");                
+
+                return;
+                var oArg = new Object();
+                oArg.AcctId = '';
+                oArg.ClientId = ClientId;
+
+
+
+                var optSignClient = document.all("optSignClient");
+                var optSignPoa = document.all("optSignPoa");
+                oArg.SigType = "CLIENT";
+                oArg.Command = "VIEW";
+                
+            }
+            else {
+                if (mCDSLSignMenuExists == '-1') {
+                    alert('You do not have permissions to view Signatures');
+                    return;
+                }
+                var oArg = new Object();
+                oArg.AcctId = '';
+                oArg.ClientId = ClientId;
+                var retVal = window.showModalDialog("../CDSL/frmSignPopUp.htm", oArg, "dialogHeight:800px;dialogWidth:800px");
+            }
+        }
+
+
+        function showPOASig() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            var sMnuString;
+            sMnuString = parent.frames.item('Header').window.document.forms.item("Header").XmlMenu.value;
+            var mNSDLSignMenuExists = sMnuString.search('<OP_ID>168</OP_ID>');
+            var mCDSLSignMenuExists = sMnuString.search('<OP_ID>182</OP_ID>');
+
+        
+            var ClientId
+            var AcctId;
+            try {
+                ClientId = parent.frames.item('Main').window.getSignatureClientId();
+            }
+            catch (ex) {
+                ClientId = '';
+            }
+            try {
+                AcctId = '';
+            }
+            catch (ex) {
+                AcctId = '';
+            }
+
+            if (ClientId == '') {
+                alert('Client id is missing');
+                return;
+            }
+
+            if (ClientId.length == 8) {
+                if (mNSDLSignMenuExists == '-1') {
+                    alert('You do not have permissions to view Signatures');
+                    return;
+                }
+
+                var oArg = new Object();
+                oArg.AcctId = '';
+                oArg.ClientId = ClientId;
+                var retVal = window.showModalDialog("../NSDL/FRM_ViewPOASignDetails.aspx?MODE=GETPOA&ClientId=" + ClientId, null, "dialogHeight:620px;dialogWidth:915px");
+                
+                return;
+                var oArg = new Object();
+                oArg.AcctId = '';
+                oArg.ClientId = ClientId;
+
+
+
+                var optSignClient = document.all("optSignClient");
+                var optSignPoa = document.all("optSignPoa");
+                oArg.SigType = "CLIENT";
+                oArg.Command = "VIEW";
+
+        
+
+            }
+            else {
+                if (mCDSLSignMenuExists == '-1') {
+                    alert('You do not have permissions to view Signatures');
+                    return;
+                }
+                var oArg = new Object();
+                oArg.AcctId = '';
+                oArg.ClientId = ClientId;                
+                var retVal = window.showModalDialog("../CDSL/frmSignPopUp.htm", oArg, "dialogWidth:765px; dialogHeight:570px; resizable=no; scrollbars=no;");
+                
+            }
+        }
+        function fnEnableDisalbeFotterMenuItmes() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+
+            var KRAKeyValue = window.parent.frames("Footer").window.getKeyValueSetting('KRA_SUPPORT', 'SYS');
+            var sMnuString;
+            sMnuString = parent.frames.item('Header').window.document.forms.item("Header").XmlMenu.value;
+            var mNSDLSignMenuExists = sMnuString.search('<OP_ID>820</OP_ID>');
+            var mNSDLSignMenuExists1 = sMnuString.search('<OP_ID>821</OP_ID>');
+            var mCDSLSignMenuExists = sMnuString.search('<OP_ID>808</OP_ID>');
+            var mCDSLSignMenuExists1 = sMnuString.search('<OP_ID>809</OP_ID>');
+
+            if (KRAKeyValue == 'True' || KRAKeyValue == 'TRUE' || KRAKeyValue == 'true') {                
+                if ((mNSDLSignMenuExists == '-1' && mNSDLSignMenuExists1 == '-1') && (mCDSLSignMenuExists == '-1' && mCDSLSignMenuExists1 == '-1')) {                    
+                    return false;
+                }
+                else {
+                    KYCAccountOpening_OnClick();
+                    return true;
+                }
+            }
+            else {                
+                alert('KRA Module is not supported, Please contact to Winsoft Team');
+                return false;
+            }
+        }
+    </script>
+</head>
+<body tabindex="-1" class="BodyColoured" topmargin="0" leftmargin="0">    
+    <table class="BodyColoured" border="0" cellpadding="0" cellspacing="0" width="70%" align="left"
+           id="Table1">
+        <tr>
+            <td width="101">
+                <font class="FooterText">
+                    <!--<u><IMG height="18" src="images/client.gif" width="24" title="Client Info"></u>
+                    -->
+                </font>
+            </td>
+            <TD width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="22" id="imgKYCAccountOpening" src="images/KYC.gif" width="26" onClick="return fnEnableDisalbeFotterMenuItmes();"
+                             title="KYC Account Opening">
+                    </u>
+                </font>
+            </TD>
+            <TD width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u><IMG height="22" src="images/shortcuts.gif" width="26" onClick="showShortKeys()" title="ShortCutKeys"></u>
+                </font>
+            </TD>
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u><IMG height="22" src="images/signit.gif" width="26" onClick="showSig()" title="Client Signature"></u>
+                </font>
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u><IMG height="22" src="images/signit_P.gif" width="26" onClick="showPOASig()" title="POA Signature"></u>
+                </font>
+            </td>
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="26" src="images/DISImage.gif" width="32" onclick="showScannedSlipDetails();"
+                             title="DIS Image">
+                    </u>
+                </font>
+            </td>
+            <TD width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="26" width="32" src="images/ScannedSlip.gif" onclick="DIS_INSTRUCTION_CLICK('NSDL/ASPX/InstructionaManager.aspx');" title="NSDL Slip Reconciliation"/>
+                    </u>
+                </font>
+            </TD>
+            <TD width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="26" width="32" src="images/ScannedSlipCDSL.gif" onclick="DIS_INSTRUCTION_CLICK('CDSL/ASPX/InstructionaManager.aspx');"  title="CDSL Slip Reconciliation"/>
+                    </u>
+                </font>
+            </TD>            
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="16" src="images/CCcalender.gif" width="22" onclick="showNSDLCCCalendarDetails();"
+                             title="NSDL CC Calendar">
+                    </u>
+                </font>
+            </td>
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="16" src="images/CCcalender.gif" width="22" onclick="showCDSLCCCalendarDetails();"
+                             title="CDSL CC Calendar">
+                    </u>
+                </font>
+            </td>
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText"><u><IMG height="18" src="images/help.gif" width="22" onclick="Help_OnClick();" title="Help"></u></font>
+            </td>
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="16" src="images/nsdl_holding.gif" width="22" onclick="Holding_OnClick();"
+                             title="NSDL Holding">
+                    </u>
+                </font>
+            </td>
+            <td width="30">
+                <font style="CURSOR:hand" class="FooterText">
+                    <u>
+                        <IMG height="16" src="images/cdsl_holding.gif" width="22" onclick="HoldingCDSL_OnClick();"
+                             title="CDSL Holding">
+                    </u>
+                </font>
+            </td>
+            <td width="50">
+                &nbsp;<font style="CURSOR:hand" class="FooterText"><IMG height="16" src="images/logoff.gif" width="22" onclick="Signout_OnClick();" title="Signout"></font>
+            </td>
+            <td>
+                &nbsp;
+            </td>
+        </tr>
+    </table>
+    <SCRIPT language="Javascript" src="NSDL/scripts/util.js"></SCRIPT>
+    <script>
+        function Help_OnClick() {
+            var HelpFileName;
+            if (parent.frames.item('Main').window.document.all('hdnHelpFileName')) {
+                HelpFileName = parent.frames.item('Main').window.document.all('hdnHelpFileName').value;
+                window.open(HelpFileName, "helpWindow", "scrollbars=yes,status=no,toolbar=no,menubar=no,location=no");
+            }
+        }
+        function Holding_OnClick() {
+            if (window.parent.frames("Header").document.all("lblFinYear").innerText == '')
+                return;
+            var oArg = new Object();
+            oArg.Year = window.parent.frames("Header").document.all("lblFinYear").innerText;
+
+            var wnd = window.open("../NSDL/View_Client_Holding.aspx", "HoldingWindow", "scrollbars=yes,status=no,toolbar=no,menubar=no,location=no,width=750px,left=0px");
+            wnd.dialogArguments = oArg;
+
+        }
+        function HoldingCDSL_OnClick() {
+            if (window.parent.frames("Header").document.all("lblBranch").innerText == '')
+                return;
+            window.open("../CDSL/View_Client_Holding.aspx", "HoldingWindow", "scrollbars=yes,status=no,toolbar=no,menubar=no,location=no,width=750px,left=0px");
+        }
+        function KYCAccountOpening_OnClick() {
+            try {
+                AcctId = parent.frames.item('Main').window.getAccountId();
+
+            }
+            catch (ex) {
+                AcctId = '';
+            }
+
+            if (AcctId == '') {
+                alert('Account id is missing');
+                return;
+            }
+
+            var arrAcctID = AcctId.split("~");
+            if (arrAcctID[1] == 'NDML')
+                window.parent.frames["main"].location.href = "../NSDL/frmKYCAccountOpening.aspx?KRA_DB=NDML&OP_ID=VIEW&AcctID=" + arrAcctID[0], "KYCAccountOpeningWindow";
+            else
+                window.parent.frames["main"].location.href = "../NSDL/frmKYCAccountOpening.aspx?KRA_DB=CVLKRA&OP_ID=VIEW&AcctID=" + arrAcctID[0], "KYCAccountOpeningWindow";
+        }
+        function Signout_OnClick() {
+            var SSOUserId = parent.window.document.all("hdnSSOUserId").value;
+            var SSOURL = parent.window.document.all("hdnSSOUrl").value;
+
+            if (SSOUserId == "" || SSOUserId == "-1") {
+                parent.location.reload();
+            }
+            else {
+                window.parent.location = SSOURL;
+            }
+        }
+        
+
+        function DIS_INSTRUCTION_CLICK(URLPage)
+        {   
+            var objHTTP = new ActiveXObject("Microsoft.XMLHTTP")                        
+            var sURL = "../NSDL/FRM_DescriptionByCode.aspx?MODE=GETINFO&CODE=GENERATETOKEN&CODE_VALUE=" + URLPage;
+            objHTTP.Open('POST', sURL, false)
+            objHTTP.Send()
+
+            var szReply = objHTTP.ResponseText;		
+            if (objHTTP.status != 200) {
+                alert("Error in Processing Request. Status Code " + objHTTP.status);
+                return null;
+            }
+            var objXmlDom = new ActiveXObject("Microsoft.XMLDOM");
+
+            if (!objXmlDom.loadXML(szReply)) {
+                var sErr = "Response String is not valid";
+                alert("NSDL : Execption in Get Description by Code Module : [" + sErr + "]  ");
+                return null;
+            }
+            var URL = "";
+            var Token = "";
+            var nodes = objXmlDom.getElementsByTagName("RESPONSE/REQUEST/INFO");	
+            for (var i = 0; i < nodes.length; i++) {
+                if (nodes.item(i).attributes.item(0).text == "TOKEN") {
+                    Token=nodes.item(0).attributes.item(1).text;
+                }
+                if (nodes.item(i).attributes.item(0).text == "USER") {
+                    //alert(nodes.item(1).attributes.item(1).text);
+                }
+                if (nodes.item(i).attributes.item(0).text == "URL") {
+                    URL = nodes.item(i).attributes.item(1).text;                    
+                }
+            }
+            if (URL !== "" && Token !== "") {
+                URL = URL+"?Token=" + Token;                
+                window.showModalDialog(URL, "DIS Integration", "dialogHeight:" + screen.height + "px;dialogWidth:" + screen.width+"px");
+            }
+            else {
+                alert("Token not generated");
+            }
+         }
+    </script>
+</body>
+</html>

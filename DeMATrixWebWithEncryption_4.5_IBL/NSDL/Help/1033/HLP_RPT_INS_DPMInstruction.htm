@@ -1,0 +1,108 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"> <!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<title>DPM Instruction Report</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252">
+		<link rel="stylesheet" href="MSPC.css" type="text/css">
+		<LINK href="../../css/eDPBOSS.CSS" type="text/css" rel="stylesheet">
+			<script language="JScript" src="MSPC.js"></script>
+	</head>
+	<body>
+		<a name="top">
+			<h4>Statement Holding Report</h4>
+		</a>
+		<p>
+			This&nbsp;page&nbsp;facilitates&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+		<UL>
+			<LI>
+				<P><A href="#Overview"> Overview</A></P>
+			<LI>
+				<P><A href="#InpParams"> Input Parameters</A></P>
+			<LI>
+				<P><A href="#ViewRpt"> Generating the Report </A>
+				</P>
+			</LI>
+		</UL>
+		<P>&nbsp;</P>
+		<P>
+			<a name="Overview"><b><u>Overview</u></b> </a>
+		</P>
+		<P>
+		</P>
+		<P>&nbsp;</P>
+		<P><A name="InpParams"><b><u>Input Parameters</u></b></A></P>
+		<P>Following are various options provided for viewing the report:</P>
+		<table ID="Table3" style="WIDTH: 556px; HEIGHT: 209px" border="1">
+			<tr>
+				<td width="15%">Instruction
+				</td>
+				<td width="45%">This is a drop down list with the options ALL and the list of all 
+					Instruction names. In order to view the report for all instructions select the 
+					ALL option and for a specific instruction select the appropriate instruction.
+				</td>
+			</tr>
+			<tr>
+				<td>Date</td>
+				<td>Specifiy the date range in order to view all the instruction reponses uploaded 
+					in the given period.
+				</td>
+			</tr>
+			<tr>
+				<td>Instr No</td>
+				<td>The Instr No range entered will display the instruction details falling under 
+					the DPM generated Instruction No.
+				</td>
+			</tr>
+			<tr>
+				<td>Instr ID</td>
+				<td>Instr ID is the BackOffice ID generated for each instruction. Specifying this 
+					param will display all instruction records falling under the given Instr ID.
+				</td>
+			</tr>
+			<tr>
+				<td>Batch No</td>
+				<td>Enter the Batch No to view the responses received from DPM for the specified 
+					Batch No(s).
+				</td>
+			</tr>
+		</table>
+		<P>&nbsp;</P>
+		<P><A name="ViewRpt"><b><u>Generating the Report</u></b></P>
+		<P>Following are steps to be followed for displaying the report:</P>
+		<UL>
+			<LI>
+				Choose the <STRONG>INSTRUCTION</STRONG> from the drop down list. Select <STRONG>ALL</STRONG>
+			for viewing all instructions else the respective instruction names.
+			<LI>
+				Enter the <STRONG>DATE</STRONG>
+			to view instruction no downloaded over a period of time.
+			<LI>
+				Specifiy the <STRONG>INSTR NO</STRONG> to view report of clients belonging to a 
+				single scheme. A button is provided on the right side of the field with <STRONG>[...]</STRONG>
+			This is a help list for the Scheme. Click on this button to get the defined 
+			schemes in the system.
+			<LI>
+				Choose the right radio options from the <STRONG>INSTR ID</STRONG>
+			input. Clients printed in the report will depend on the selection of this 
+			option.
+			<LI>
+				The <STRONG>BATCH NO</STRONG>
+			field is valiable for the GROUPED report. Enter the Group ID to view report of 
+			clients belonging the the given Group ID.
+			<LI>
+				Click on <STRONG>VIEW REPORT</STRONG>
+			to generate the report. The report will be displayed in the Frame set below the 
+			parameters. If no data is avaliable for the given parameters a statement will 
+			be displayed in the frame as NO RECORDS FOUND.
+			<LI>
+				To print the report <STRONG>SELECT</STRONG> all the content from the Frame, 
+				then right click in the frame and select the <STRONG>COPY</STRONG> option. Open 
+				the notepad application. Right click and select the <STRONG>PASTE</STRONG> option. 
+				Now <STRONG>SAVE</STRONG> the notepad file as a .txt file. Set printer driver 
+				as <STRONG>GENERIC</STRONG> where the printer is attached. Now go to <STRONG>DOS 
+					COMMAND</STRONG> and type in the print command to print the report.
+			</LI>
+		</UL>
+		</A>
+	</body>
+</html>

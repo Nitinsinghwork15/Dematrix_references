@@ -1,0 +1,289 @@
+<!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+<link rel="stylesheet" href="../MSPC.css" type="text/css" />
+<script language="JScript" src="../MSPC.js"></script>
+<title>Understanding Microsoft Project Web Access permissions</title>
+</head>
+<body>
+<table class="ButtonBar" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td>
+<table class="ButtonBarTable" border="0" cellspacing="0">
+<tr>
+<td class="ButtonBarHyperLinkFirstCell">
+<a id="idContentsBtn" class="ButtonBarHyperLink" href="ps_p10_A_AdminTOC.htm" title="Table of Contents">Contents</a>
+</td>
+<td class="ButtonBarHyperLinkCell">
+<a id="idBackBtn" class="ButtonBarHyperLink" href="*" onclick="GoBack();" title="Go back to the last page">Back</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h4>Understanding Microsoft Project Web Access permissions</h4><p></p><p> You can allow or deny permissions to individuals or <a href="ps_p10_H_Glossary.htm#defGroup">groups</a> of <a href="ps_p10_H_Glossary.htm#defMicrosoftProjectWebAccess">Microsoft Project Web Access</a> users. You create <a href="ps_p10_H_Glossary.htm#defSecurityTemplate">security templates</a> that define sets of permissions, and then assign permissions to users and groups based on the templates. You use <a href="ps_p10_H_Glossary.htm#defCategory">categories</a> to define which specific projects and resources the various users and groups are allowed to view. You can also set permissions for Microsoft Project Web Access features to make them available or unavailable to the <a href="ps_p10_H_Glossary.htm#defOrganization">organization</a> as a whole.</p><p>Microsoft Project Web Access permissions work similarly to permissions in Microsoft Windows 2000 and Microsoft Windows NT. Users and groups are the security principals. Categories and organizations are the security objects. Use permissions to allow or deny security principals access to security objects.</p><p><b>Users</b></p><p> Each individual user must be granted permission to view or access the data in a particular area of Microsoft Project Web Access. You can grant permissions at the user level or you can assign users to groups (recommended) and grant permission at the group level. A single user can be a member of any number of groups.</p><p><b>Groups</b></p><p>A group of users is simply a collection of individual users who are assigned the same permissions. You can combine individual users who have common security requirements into a single group to reduce the number of security principals that you need to manage. Create custom groups when you need to provide new ways to access data within your organization, for example if your company employs contractors, you may want the contractors to have a different set of permissions than regular team members.</p><p>Use security templates in combination with groups to make it easier to set permissions. First create a new security template (ideally with the same name as the group), and then grant all users in the group permissions based on the new security template.</p><p>Microsoft Project Web Access includes the following default groups:</p><ul>
+<li>Administrator</li><li>Executive</li><li>Portfolio Manager</li><li>Project Manager</li><li>Resource Manager</li><li>Team Lead</li><li>Resource</li></ul>
+<p><b>Note</b>  A group may not be part of another group.</p><p></p><p>A security template is simply a predefined set of permissions. Use security templates to simplify granting permissions to groups of users who need access to the same data. You can associate any number of individual users and groups with a single security template.</p><p>Microsoft Project Web Access includes the following default templates:</p><ul>
+<li>Administrator</li><li>Executive</li><li>Portfolio Manager</li><li>Project Manager</li><li>Resource Manager</li><li>Team Lead</li><li>Resource</li></ul>
+<p></p><p> A category is a collection of projects and/or resources that a user or group is granted permission to see. See <b>Add a category</b> in Microsoft Project Web Access help for more information about creating categories. Create custom categories when you have a need for providing new ways to access project and resource data. Microsoft Project Web Access includes the following default categories:</p><ul>
+<li>My Organization</li><li>My Projects</li><li>My Tasks</li></ul>
+<p></p><p> An organization is a collection of projects, users, and data that exists in a single installation of Microsoft Project Server. Setting permissions at the organization level allows you to make features available or unavailable to all users of Microsoft Project Web Access or Microsoft Project Server, depending on the permission. If you allow or deny permissions at the organization level, all users within the organization are affected regardless of the permissions set elsewhere.</p><p><b>Note</b>  Only one organization can exist for each Microsoft Project Server.</p><p></p><p>Each permission can be allowed, denied, or not allowed in Microsoft Project Web Access:</p><ul>
+<li>Allow must be selected in order for any user or member of a group to be able to perform the actions associated with the permission.<p><b>Note</b>  Default group permissions in Microsoft Project Web Access are set to Allow in most cases, depending on the default group. All permissions are set to Allow at the organization level.</p></li><li>Deny should be used carefully. If a user is denied a specific permission anywhere in Microsoft Project Web Access, that user will be denied access everywhere in Microsoft Project Web Access for that for that permission, regardless of group, template, or category.<p><b>Note</b>  No permissions are set to Deny as a default.</p></li><li>Don't Allow, while not strictly a permission, is a state that exists when neither Allow or Deny are selected for the same permission in the same group. If a user belongs to more than one group that has the same permission set to Allow (but not Deny) in at least one of the groups, then the user will be allowed to perform the actions associated with the permission for all groups. In other words, if a user is allowed a permission in one group or category, that user will be allowed that permission in all groups and categories that user belongs to or is associated with.</li></ul>
+<p></p><p> In the following examples, a permission is set to Allow if column A is set to 1 and a permission is set to Deny if column D is set to 1; if both columns are set to 0 then the permission is neither allowed nor denied (Don't Allow):</p><ul>
+<li>A user belongs to three groups: Group 1 and Group 2 and Resource. Both Group 1 and Group 2 are custom groups that you have created, but you have set the permission Assign Tasks To Users to Deny for the custom groups:<pre><code>Name A D
+-------- --- ---
+Group 1 0 1
+Group 2 0 1
+Resource 1 0</code></pre>In this case the user is explicitly denied permission to assign tasks to users in the custom groups; this overrides the Allow permission set in the Res group. This user cannot assign tasks to users.</li><li>A user belongs to two groups, Group 1, and Group 2. These are both custom groups that you have created, but you forgot to allow the Allow the View Timesheet permission:<pre><code>Name A D
+-------- --- ---
+Group 1 0 0
+Group 2 0 0</code></pre>In this case, the user is neither allowed nor denied permission to view his or her timesheet. Since the user has not been explicitly allowed to view the timesheet, he or she doesn't have access to the timesheet.</li><li>A user belongs to three groups, Resource, Group 1, and Group 2. Both Group 1 and Group 2 are custom groups that you have created, but you did not specify whether users belonging to the custom groups should be able to log on:<pre><code>Name A D
+-------- --- ---
+Resource 1 0
+Group 1 0 0
+Group 2 0 0</code></pre>In this case, your users will still be able to log on because you didn't deny them permission to do so in any group and they are allowed in one group.</li></ul>
+<p>One thing to consider when setting permissions is that Deny can be very limiting because it can override allowed permissions in other areas. You may find that using Deny as little as possible will make it easier to manage large groups of users.</p><p></p><p>The following table lists all permissions used in Microsoft Project Web Access, including a description of the permission itself and the names of the ASP pages that are affected by the permission.<table>
+<tr><th width="100">Permission</th>
+<th width="200">Description</th>
+<th width="200">ASP Pages</th>
+</tr>
+<tr><td>Assign To-Do List Tasks</td>
+<td>Allows a user to assign to-do list tasks to any user.</td>
+<td></td>
+</tr>
+<tr><td>Backup Global</td>
+<td>Allows a user to backup the enterprise global.</td>
+<td></td>
+</tr>
+<tr><td>Change Password</td>
+<td>Allows a user to change their Microsoft Project Server password.</td>
+<td>Home/Password.asp</td>
+</tr>
+<tr><td>Change Work Days</td>
+<td>Allows a user to send working time updates to their manager.
+</td>
+<td>WebCalendar/outlook1.asp?GetFromUI=1</td>
+</tr>
+<tr><td>Clean up Microsoft Project Server database</td>
+<td>Allows a user to delete tasks, status reports, projects, and updates from the Microsoft Project Server database.
+</td>
+<td>Admin/DBCleanup.asp</td>
+</tr>
+<tr><td>Create Accounts from Microsoft Project</td>
+<td>Allows a user to create new resource accounts when publishing from Microsoft Project. <p><b>Note</b>  This permission can also be set by checking (<b>Allow</b>) or unchecking (<b>Deny</b>) the <b>Allow managers to create accounts for themselves</b> checkbox on the <b>Specify how user accounts should be created</b> page in <b>Manage Security</b>.</p></td>
+<td></td>
+</tr>
+<tr><td>Create Accounts when Delegating Tasks</td>
+<td>Allows a user to create new resource accounts while delegating tasks.<p><b>Note</b>  This permission can also be set by checking (<b>Allow</b>) or unchecking (<b>Deny</b>) the <b>Allow resources to create accounts for other resources</b> checkbox on the <b>Specify how user accounts should be created</b> page in <b>Manage Security</b>.</p></td>
+<td></td>
+</tr>
+<tr><td>Create Accounts when Requesting Status Reports</td>
+<td>Allows a user to create new resource accounts when requesting status reports.<p><b>Note</b>  This permission can also be set by checking (<b>Allow</b>) or unchecking (<b>Deny</b>) the <b>Allow managers to create accounts for themselves</b> checkbox on the <b>Specify how user accounts should be created</b> page in <b>Manage Security</b>.</p></td>
+<td></td>
+</tr>
+<tr><td>Create and Manage To-Do List</td>
+<td> Allows a user to create, modify, delete, or transfer ownership of a to-do list.
+</td>
+<td>Tasks/NewTaskList.asp  Tasks/TaskListPage.asp  Tasks/TaskListOptions.asp </td>
+</tr>
+<tr><td>Create Manager Accounts from Microsoft Project</td>
+<td>Allows a user to create new manager accounts from Microsoft Project.<p><b>Note</b>  This permission can also be set by checking (<b>Allow</b>) or unchecking (<b>Deny</b>) the <b>Allow managers to create accounts for themselves</b> checkbox on the <b>Specify how user accounts should be created</b> page in <b>Manage Security</b>.</p></td>
+<td></td>
+</tr>
+<tr><td>Customize Microsoft Project Web Access</td>
+<td>Allows a user to add, modify, or delete links and content sections on the Microsoft Project Web Access Home page.</td>
+<td>Admin/Timeperiod.asp  Admin/DefineGantt.asp  Admin/DefineGroups.asp  Admin/Calendar.asp  Admin/theme.asp  Admin/notification.asp</td>
+</tr>
+<tr><td>Delegate Task</td>
+<td>Allows a user to delegate an assigned task to another (existing) user.</td>
+<td>Tasks/TasksPage.asp?Delegation=1  Tasks/DelegatePage.asp  Tasks/RequestUpdate.asp</td>
+</tr>
+<tr><td>Go Offline</td>
+<td>Allows a user work offline.</td>
+<td></td>
+</tr>
+<tr><td>Hide Task from Timesheet</td>
+<td>Allows a user to hit "X" to hide (delete) a task from their timesheet.
+</td>
+<td></td>
+</tr>
+<tr><td>Log On</td>
+<td>Allows a user to enter their user name and password (or Windows NT Authentication) to determine whether or not they can log on to Microsoft Project Web Access.</td>
+<td></td>
+</tr>
+<tr><td>Manage Calendar Changes</td>
+<td>Allows a manager to accept or reject a resource's calendar transactions.
+</td>
+<td>Transactions/CalendarTransactions.asp</td>
+</tr>
+<tr><td>Manage enterprise features</td>
+<td>Allows a user to enable enterprise features, specify OLAP and resource cube settings, add and edit project versions, and check-in resources and projects.
+</td>
+<td> Admin/Ent_Mode.asp  Admin/cube_settings.asp  Admin/Ent_CheckIn.asp  Admin/Ent_Versions.asp</td>
+</tr>
+<tr><td>Manage licenses</td>
+<td>Allows a user to enter the current number of licensed copies available for Microsoft Project Web Access.</td>
+<td>Admin/License.asp</td>
+</tr>
+<tr><td>Manage organization</td>
+<td>Allows a user to create custom centers and activities in Microsoft Project Web Access or hide default
+centers and activities.</td>
+<td>Admin/sec_organization.asp  Admin/sec_editmenu.asp</td>
+</tr>
+<tr><td>Manage Rules</td>
+<td>Allows a manager to set rules on how update transactions will be automatically processed.</td>
+<td>Home/Rules.asp</td>
+</tr>
+<tr><td>Manage security</td>
+<td>Allows a user to change Microsoft Project Server security settings, create security categories and security templates, plus specify how accounts should be created and the methods used for Microsoft Project Web Access log on.</td>
+<td> Admin/Sec_DefineCategory.asp  Admin/Sec_EditCategory.asp  Admin/Sec_Templates.asp  Admin/EditTemplate.asp  Admin/security.asp  Admin/authenticate.asp</td>
+</tr>
+<tr><td>Manage SharePoint Team Services</td>
+<td>Allows a user to create and delete SharePoint Team Services subwebs, update the list of authorized users, and maintain the servers running SharePoint Team Services.
+</td>
+<td> Admin/DefaultSTSSettings.asp  Admin/ManageSTS.asp</td>
+</tr>
+<tr><td>Manage Status Report Request</td>
+<td>Allows a user to create a status report request and view a team report.
+</td>
+<td> StatusReports/TeamStatusReports.asp  StatusReports/StatusReportWizard1.asp  StatusReports/MergedStatusReport.asp StatusReports/MultipleStatusReport.asp </td>
+</tr>
+<tr><td>Manage Task Changes</td>
+<td>Allows a manager to accept or reject a resource's task transactions.
+</td>
+<td>Transactions/TaskTransactions.asp  Transactions/TaskTransHistory.asp </td>
+</tr>
+<tr><td>Manage users and groups</td>
+<td>Allows a user to add new users and create groups of users, plus modify existing users and groups.
+</td>
+<td> Admin/Sec_Users.asp Admin/Sec_Users_AddModify.asp Admin/Sec_Groups.asp  Admin/Sec_Groups_AddModify.asp</td>
+</tr>
+<tr><td>Manage views</td>
+<td>Allows a user to create new views or modify existing views.
+</td>
+<td> Admin/views_specify.asp Admin/views_addmodify.asp  Admin/defineviewsdsn.asp</td>
+</tr>
+<tr><td>New Project</td>
+<td>Allows a user to add a new project to the database.</td>
+<td></td>
+</tr>
+<tr><td>New Project Task</td>
+<td>Allows a user to create a new task to insert into an existing project.</td>
+<td>Tasks/NewTaskPage.asp?_ID=-1</td>
+</tr>
+<tr><td>New Resource</td>
+<td>Allows a user to add a new resource to the database without importing the resource from Microsoft Project.</td>
+<td></td>
+</tr>
+<tr><td>Open Project Template</td>
+<td>Allows a user open a project template.</td>
+<td></td>
+</tr>
+<tr><td>Publish To-Do List to All Users</td>
+<td>Allows a user to make a to-do list available to all users.
+</td>
+<td></td>
+</tr>
+<tr><td>Publish / update / status</td>
+<td>Allows a manager to assign tasks, change tasks, and request a task's status.
+</td>
+<td></td>
+</tr>
+<tr><td>Read Enterprise Global</td>
+<td>Allows a user to read the enterprise global.</td>
+<td></td>
+</tr>
+<tr><td>Read Summary Assignments</td>
+<td>Allows you to view a resource's assignments across all projects; assignments not in projects currently checked out to the user will appear as a summary.</td>
+<td></td>
+</tr>
+<tr><td>Save Enterprise Global</td>
+<td>Allows a user to save the enterprise global.</td>
+<td></td>
+</tr>
+<tr><td>Save Project Template</td>
+<td>Allows a user to create and save an enterprise template to the Microsoft Project Server database.
+</td>
+<td></td>
+</tr>
+<tr><td>Set Personal Notifications</td>
+<td>Allows any user to subscribe to a notification or reminder.
+</td>
+<td>Notifications/Self_Notifications.asp</td>
+</tr>
+<tr><td>Set Resource Notifications</td>
+<td>Allows a manager to set a resource's notification or reminder subscription.
+</td>
+<td>Notifications/Mgr_Notifications.asp</td>
+</tr>
+<tr><td>Submit Status Report</td>
+<td>Allows a user to respond to a status report request from their manager.
+</td>
+<td> StatusReports/EnterStatusReport.asp  StatusReports/InsertTask.asp</td>
+</tr>
+<tr><td>Submit Unrequested Status Report</td>
+<td>Allows a user to submit unrequested status reports to another (existing) user.
+</td>
+<td>StatusReports/EnterStatusReport.asp  StatusReports/InsertTask.asp</td>
+</tr>
+<tr><td>Transfer Calendar Entries</td>
+<td>Allows a user to transfer calendar entries from Microsoft Outlook to Microsoft Project Server.
+</td>
+<td>WebCalendar/outlook1.asp</td>
+</tr>
+<tr><td>View Assignments View</td>
+<td>Allows a user to view assignment data displayed in Microsoft Project Web Access in a similar format to how it is displayed in Microsoft Project 2002.</td>
+<td>Views/WebclientView.asp</td>
+</tr>
+<tr><td>View Documents</td>
+<td>Allows a user to view the Documents center in Microsoft Project Web Access. Users with this permission will be able to add, update, and delete documents, plus link to tasks, in all subwebs for all projects the user has permission for.</td>
+<td> DocLib/DocLibProjView.asp  DocLib/DocLibProjView.asp  DocLib/DocLibProjView.asp  DocLib/DocLibMain.asp?ProjID=-1 DocLib/SearchDocs.asp</td>
+</tr>
+<tr><td>View Home</td>
+<td>Allows a user to view the home page in Microsoft Project Web Access.</td>
+<td>Home/HomePage.asp</td>
+</tr>
+<tr><td>View Issues</td>
+<td>Allows a user to view the Issues center in Microsoft Project Web Access. Users with this permission will be able to add and update issues, plus link to tasks and documents.</td>
+<td>Issues/IssueMain.asp  Issues/IssueShell.asp Issues/IssueMain.asp</td>
+</tr>
+<tr><td>View Models</td>
+<td>Allows a user to create, modify, open, analyze, delete, and unlock Microsoft Project Web Access models. This user must also have permission to Manage Enterprise Features.</td>
+<td>Modeling/*.asp
+</td>
+</tr>
+<tr><td>View Portfolio Analyzer</td>
+<td>Allows a user to view the Portfolio Analyzer (the results of online analytical processing [OLAP] and resource cube generation) in Microsoft Project Server.</td>
+<td> Views/VisionView.asp  Views/VisionView.asp?resource=1</td>
+</tr>
+<tr><td>View Project Center</td>
+<td>Allows a user to view the Project Center in Microsoft Project Web Access.</td>
+<td>Views/PortfolioView.asp</td>
+</tr>
+<tr><td>View Project View</td>
+<td>Allows a user to view project data displayed in Microsoft Project Web Access in a similar format to how it is displayed in Microsoft Project 2002.</td>
+<td>Views/ProjectReport.asp</td>
+</tr>
+<tr><td>View Resource Allocation</td>
+<td>Allows a user to view resource allocation data in Microsoft Project Web Access.</td>
+<td>Views/ResGraph.asp</td>
+</tr>
+<tr><td>View Resource Center</td>
+<td>Allows a user to view the Resource Center in Microsoft Project Web Access.</td>
+<td>Views/ResourcesRegisterView.asp</td>
+</tr>
+<tr><td>View Status Report List</td>
+<td>Allows a user to view sent status reports stored in the Status Reports Archive, plus view Miscellaneous Reports to view all messages that were either forwarded to the user, were unrequested, or cc:'d to the user.</td>
+<td> StatusReports/MyStatusReports.asp  StatusReports/MiscStatusReports.asp StatusReports/PastStatusReport.asp </td>
+</tr>
+<tr><td>View Timesheet</td>
+<td>Allows a user to view their Timesheet or Gantt Chart. 
+</td>
+<td>Tasks/TasksPage.asp</td>
+</tr>
+</table>
+</p></body>
+</html>

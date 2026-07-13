@@ -1,0 +1,224 @@
+<%@ Page language="c#" Codebehind="FRM_RPT_FA_OutstandingCumValuation.aspx.cs" AutoEventWireup="false" Inherits="eDPBOS.NSDL.FRM_RPT_FA_OutstandingCumValuation" %>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<title>FRM_RPT_FA_OutstandingCumValuation</title>
+		<meta content="Microsoft Visual Studio .NET 7.1" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="css/eDPBOSS.css" type="text/css" rel="stylesheet">
+		<LINK href="css/menu.css" type="text/css" rel="stylesheet">
+		<LINK href="css/tabsheet.css" type="text/css" rel="stylesheet">
+		<SCRIPT language="Javascript" src="../core/scripts/maskcontrols.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/util.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/menu.js"></SCRIPT>
+		<script language="javascript">
+		function configOnclick() 
+  		{
+			var oArg = new Object();		
+			// default values  		
+			var oArgType= new Object();	
+				
+			if(document.all("chkTextFile").checked)
+			{						
+				oArg.topMargin   = document.all("hdnTopMargin").value ;
+				oArg.leftMargin  = document.all("hdnLeftMargin").value  ;
+				oArg.colPerLine  = document.all("hdnCharsPerRow").value ;
+				oArg.linesPerPage= document.all("hdnLinesPerPage").value  ;																												
+				oArg.bottomMargin = document.all("hdnBottomMargin").value ;				
+				oArg.RightMargin = document.all("hdnRightMargin").value ;
+				oArg.formFeed = document.all("hdnFormFeed").value  ;								
+				oArg.printedStationary = document.all("hdnPrintedStny").value ;						
+					
+			  //max value 
+				oArg.charsPerRow = 90; 
+				oArg.linesPerPageMax = 75;				
+				oArg.topMarginMax  = 15;			
+			
+				
+				oArg.leftMarginMax = 15;													
+				oArg.bottomMarginMax = 11 ;
+				oArg.RightMarginMax = 15;
+				
+			 //min value 
+				oArg.charsPerRow = 1; 
+				oArg.linesPerPageMin = 75;				
+				oArg.topMarginMin  = 5;					 
+			     //new 
+				oArg.leftMarginMin = 5;													
+				oArg.bottomMarginMin= 0 ;
+				oArg.RightMarginMin = 0;				
+				var oRetValue = window.showModalDialog("../core/POP_RPT_Config.aspx",oArg,"dialogWidth:400px;dialogHeight:300px");
+				SetReportConfig(oRetValue);
+				}
+			else
+			{
+				oArgType.ExportType=document.all("ExportType").value;
+				var oReturnValue= window.showModalDialog("../nsdl/RPT_ExportType.aspx",oArgType,"dialogWidth:400px;dialogHeight:300px");
+				SetReportConfig(oRetValue);
+				//SetReportTypeConfig(oReturnValue);
+				document.all("ExportType").value= oReturnValue.ExportType;
+				document.all("DisplayType").value= oReturnValue.Download;
+			}
+		}
+		function cmdClear_Onclick()
+		{
+			document.all("txtFromClientId").value="";
+			document.all("txtToClientId").value="";
+			document.all("txtBussinessDate").value="dd/mm/yyyy";
+			document.all("txtAsonDate").value="dd/mm/yyyy";
+			document.all("txtBranch").value=""; 
+		}
+		
+		function cmdBranchSearch_onClick()
+		{
+		var oArg = null;
+		var retVal = window.showModalDialog("FrameBranchHelpList.htm",oArg);			
+		if (retVal != null)
+			{				
+				document.all("txtBranch").value =retVal.BranchCode;
+			}
+		}
+
+
+ function submitMe()
+	{
+	 var FClient_id;
+	 var TClient_id;
+	 var sError="";
+	 
+		FClient_id=document.all("txtFromClientId").value
+		TClient_id=document.all("txtToClientId").value
+		 
+		if(FClient_id=="" && TClient_id=="")
+			sError=sError+"Enter Client ID Range";
+		else
+		{
+		 
+			if(FClient_id!="" && TClient_id=="")
+			sError+="Enter Valid To Client ID";
+			   
+			if(FClient_id=="" && TClient_id!="")
+			sError+="Enter Valid From Client ID";
+			   
+			if(FClient_id > TClient_id)
+				sError+="To Client ID Should Be Greater Than From Client ID";
+		}
+			if(sError=="")
+				return true;
+			else
+			{
+			alert(sError);
+			return false;
+			}
+	 
+	}
+		function addhandlers(f)
+		{
+		for(var i = 0; i < f.length; i++){
+         var e = f[i];      
+         
+        // Dates      
+               if (e.name == "txtBussinessDate" ||  
+				 e.name == "txtAsonDate") 
+			{        
+				//old event e.onkeypress = new Function ("eventHandler('DATE')") ;		
+				e.onkeydown = new Function("date_onkeydown();");								
+			}        
+ 		 else if (e.name == "txtFromClientId" ||
+		 e.name == "txtToClientId" )
+			{        
+				e.onkeypress = new Function ("eventHandler('NUMBER')") ;
+			} 
+			
+			else 
+			{
+				e.onkeypress = new Function ("eventHandler('STRING')") ;			
+			}
+		}  
+		 return true ;
+	}
+		
+	function body_onload()
+	{
+		var businessdate = window.parent.frames("Header").document.all('lblNSDLBusinessDate').innerText;
+		if(document.all("txtAsonDate").value=="dd/mm/yyyy")
+		{
+			document.all("txtAsonDate").value =businessdate ;
+		}
+	}
+	function cmdSearchClient_OnClick(Dest,Type)
+		{ 
+			var retVal; 
+			retVal = window.showModalDialog("FrameBOClientHelpList.htm"); 
+			if (retVal != null && Dest == "FROM")
+				document.all("txtFromClientId").value=retVal.ClientId;
+			else if (retVal != null && Dest == "TO")
+				document.all("txtToClientId").value=retVal.ClientId;
+			return;
+		}	
+		</script>
+	</HEAD>
+	<body language="javascript" onload="InitializeMenuArea();body_onload();addhandlers(document.all);">
+		<DIV style="POSITION: absolute; WIDTH: 95%; HEIGHT: 179px; VISIBILITY: visible; TOP: 5px; LEFT: 50px">
+			<form id="Form1" method="post" runat="server">
+				<table>
+					<TR>
+						<TD><asp:label id="lblTitle" runat="server" CssClass="pagetitle" Width="264px" BackColor="Transparent"> Outstanding cum Valuation</asp:label></TD>
+					</TR>
+					<TR>
+						<TD><asp:label id="lblMessage" runat="server" CssClass="LabelError" Width="131px"></asp:label></TD>
+					</TR>
+				</table>
+				<TABLE id="Table1" style="BORDER-BOTTOM: 1px solid; BORDER-LEFT: 1px solid; WIDTH: 428px; HEIGHT: 119px; BORDER-TOP: 1px solid; BORDER-RIGHT: 1px solid"
+					cellSpacing="0" cellPadding="1" border="0">
+					<TR>
+						<TD>Branch Code</TD>
+						<TD><INPUT class="inputText" id="txtBranch" style="WIDTH: 80px; HEIGHT: 20px" maxLength="6"
+								size="8" name="txtBranch" runat="server">&nbsp;<INPUT class="inputbutton" id="cmdSearchBranchCode" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdBranchSearch_onClick();"
+								type="button" value="..." name="cmdSearchBranchCode"></TD>
+					</TR>
+					<TR>
+						<TD>Financial Date</TD>
+						<TD>
+							<P><INPUT class="InputText" id="txtBussinessDate" style="WIDTH: 80px; HEIGHT: 20px" maxLength="10"
+									size="8" value="dd/mm/yyyy" name="txtBussinessDate" runat="server">&nbsp; 
+								As on Date <INPUT class="InputText" id="txtAsonDate" style="HEIGHT: 20px" maxLength="10" size="12"
+									value="dd/mm/yyyy" name="txtAsonDate" runat="server">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</P>
+						</TD>
+					<TR>
+						<TD>From Client ID
+						</TD>
+						<TD>
+							<P><INPUT class="inputText" id="txtFromClientId" style="WIDTH: 81px; HEIGHT: 20px" maxLength="8"
+									onchange="CopyTo(this.value,'txtToClientId')" size="8" name="txtFromClientId" runat="server">&nbsp;<INPUT style="Z-INDEX: 0; WIDTH: 20px; HEIGHT: 20px" id="cmdFromSearchClient" class="InputButton"
+									onclick="cmdSearchClient_OnClick('FROM');" value="..." type="button" name="Button1"><FONT color="#ff6666">*</FONT>
+								&nbsp;To&nbsp; <INPUT class="inputText" id="txtToClientId" style="WIDTH: 85px; HEIGHT: 20px" maxLength="8"
+									size="8" name="txtToClientId" runat="server">&nbsp;<INPUT style="Z-INDEX: 0; WIDTH: 20px; HEIGHT: 20px" id="cmdToSearchClient" class="InputButton"
+									onclick="cmdSearchClient_OnClick('TO');" value="..." type="button" name="Button2"><FONT color="#ff6666">*</FONT>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</P>
+						</TD>
+					</TR>
+					<TR>
+						<TD align="right" colSpan="2">
+							<INPUT id="ExportType" style="WIDTH: 15px; HEIGHT: 19px" type="hidden" maxLength="2" size="1"
+								value="PDF" name="ExportType" runat="server"><INPUT id="DisplayType" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2" size="1"
+								value="Y" name="DisplayType" runat="server"> <INPUT id="hdnLeftMargin" style="WIDTH: 14px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="0" name="hdnLeftMargin" runat="server"> <INPUT id="hdnLinesPerPage" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="75" name="hdnLinesPerPage" runat="server"> <INPUT id="hdnPrintedStny" style="WIDTH: 16px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="N" name="hdnPrintedStny" runat="server"> <INPUT id="hdnCharsPerRow" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="90" name="hdnCharsPerRow" runat="server"> <INPUT id="hdnTopMargin" style="WIDTH: 15px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="2" name="hdnTopMargin" runat="server"> <INPUT id="hdnBottomMargin" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="0" name="hdnBottomMargin" runat="server"> <INPUT id="hdnRightMargin" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2"
+								size="1" value="0" name="hdnRightMargin" runat="server"> <INPUT id="hdnFormFeed" style="WIDTH: 20px; HEIGHT: 19px" type="hidden" maxLength="2" size="1"
+								value="Y" name="hdnFormFeed" runat="server">
+							<asp:checkbox id="chkTextFile" runat="server" Width="68px" Enabled="False" Text="Text File"></asp:checkbox><asp:button id="cmdView" accessKey="V" runat="server" CssClass="inputbutton" Width="80px" Text="View Report"
+								Height="20px"></asp:button>&nbsp;<INPUT class="inputButton" id="cmdConfig" style="WIDTH: 80px; HEIGHT: 20px" accessKey="F"
+								onclick="configOnclick()" type="button" value="Configure" name="cmdConfig"> <INPUT class="inputButton" id="cmdClear" style="WIDTH: 80px; HEIGHT: 20px" accessKey="C"
+								onclick="cmdClear_Onclick()" type="button" value="Clear" name="cmdClear"></TD>
+					</TR>
+				</TABLE>
+			</form>
+		</DIV>
+	</body>
+</HTML>

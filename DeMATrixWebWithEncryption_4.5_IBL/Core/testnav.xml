@@ -1,0 +1,14 @@
+<b>
+   <a id="main1" parent="root">
+      <NAME>main1</NAME>
+      <ID>main1</ID>
+      <a id="mainchild1" parent="main1">
+         <NAME>mainchild1</NAME>
+         <ID>mainchild1</ID>
+      </a>
+   </a>
+   <a parent="root" id="main2">
+      <ID>main2</ID>
+      <NAME>main2</NAME>
+   </a>
+</b>

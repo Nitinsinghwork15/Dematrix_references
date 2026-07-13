@@ -1,0 +1,2763 @@
+<%@ Page language="c#" Codebehind="NsdlCMAcct.aspx.cs" AutoEventWireup="false" Inherits="eDPBOS.NSDL.NsdlCMAcct" EnableEventValidation="false"%>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<title>Default</title>
+		<meta content="Microsoft Visual Studio 7.0" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="css/eDPBOSS.css" type="text/css" rel="stylesheet">
+		<LINK href="css/menu.css" type="text/css" rel="stylesheet">
+		<LINK href="css/tabsheet.css" type="text/css" rel="stylesheet">
+		<SCRIPT language="Javascript" src="../core/scripts/menu.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/DefaultValues.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="scripts/util.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="scripts/tabsheet.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="scripts/CMAccnt.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../Core/scripts/util.js"></SCRIPT>
+		<!--SCRIPT language="Javascript" src="../core/scripts/maskcontrols.js"></SCRIPT-->
+		<SCRIPT language="Javascript" src="scripts/validations.js"></SCRIPT>
+		<SCRIPT language="Javascript"> 	
+		var accntType = "";  
+		var accntSubType = "";  
+		var XMLAccountTypes = "";
+		var selectedCategoryTextBox; 
+		var selectedCategoryHidden ;  
+		var bServerError=false;
+		var bLoadDefaults;
+		var XMLControlDetails="";
+		var SigrefNo = "" ;
+		
+		function imposeMaxLength(Object, MaxLen)
+		{
+		 return (Object.value.length <= MaxLen);
+		}
+		
+		function cmdSearchFranchise_onclick() 
+		{
+		var oArg = new Object();
+		var retVal; 
+		retVal = window.showModalDialog("../CORE/FrameFranchiseHelpList.htm",oArg); 
+			if(retVal != null)
+			{
+			document.all("txtFranchiseCode").value=retVal.FranchiseCode;
+			//document.all("txtSrchFranchiseCode").value=retVal.FirstHolderName;
+			}
+		}
+		
+		function cmdPOAHelpList_OnClick(sRefNo)
+		{			
+			var retVal; 
+			var oArg = new Object();
+			retVal = window.showModalDialog("FramePOAHelpList.htm",oArg); 
+			//var RefNo = document.all("hdnRefNo").value;			
+		
+			if (retVal != null)
+			{
+				try{
+				document.all("txtPoaId").value=retVal.SchemeCode;	
+				document.all("txtPoaId"+sRefNo).value=retVal.SchemeCode;	
+				}
+				catch(e) {}			
+							
+			}			
+			return;
+		}
+	
+		function getSignatureClientId()
+		{
+			var SigClientId = document.all("lblClient").innerText;
+			if(SigClientId.length > 16)
+				return SigClientId.substring(8,16);
+			else
+				return "";
+		}
+		
+		function cmdSignatoryHelpList_onClick(sRefNo)
+        {
+			var oArg = null;
+			var retVal = window.showModalDialog("../NSDL/FrameSignatoryHelpList.htm",oArg);			
+			if (retVal != null)
+			{	
+				document.all("txtReference"+sRefNo).value =retVal.SignatoryId;
+				document.all("txtSignatoryName"+sRefNo).value =retVal.SignatoryName
+			}
+		}
+		
+		function lstReportFormatOnClick()
+        {
+			if(document.all("lstReportFormat").value != "P")
+			{
+				document.all("chkSignPDFDigitally").checked  = false;
+				document.all("chkSignPDFDigitally").disabled = true;
+				document.all("chkEncPDFWithPWD").checked  = false;
+				document.all("chkEncPDFWithPWD").disabled = true;
+			}
+			else
+			{				
+				document.all("chkSignPDFDigitally").disabled = false;
+				document.all("chkEncPDFWithPWD").disabled	 = false;
+			}	
+        }
+		// View IPV Details
+		function ViewIPVDetails()
+		{
+			var AcctId = document.all("hdnSelectedItem").value;						
+			ViewIPV_Details(AcctId);	
+		}	
+		function EnableIPVDetails()
+		{
+			if(document.all("chkIPVPerformed").checked)
+			{ 
+				document.all("optActualIPV").disabled = false;
+				document.all("optWebCamIPV").disabled = false;
+			}
+			else
+			{
+				document.all("optActualIPV").disabled = true;
+				document.all("optWebCamIPV").disabled = true;
+			}
+		}
+
+        // Enable verify button for PAN verification
+        function txtPAN_onChange(mCtrl)
+        {
+			var PANCtrl = "";				
+			//SBI CAP
+			if(mCtrl.name == "txtITPANo")
+				PANCtrl = "cmdVerifyPANFst";
+			else if(mCtrl.name == "txtITPANo1")
+				PANCtrl = "cmdVerifyPANFst1";
+			else if(mCtrl.name == "txtSecPAN")
+				PANCtrl = "cmdVerifyPANSec";
+			else if(mCtrl.name == "txtTrdPAN")
+				PANCtrl = "cmdVerifyPANTrd";
+			
+			document.getElementById(PANCtrl).disabled = false;
+        }
+        
+		// Verify PAN
+		function cmdVerifyPAN_onclick(mCtrl)
+		{	
+			var PANCtrl = "";
+			var PANHlderName = "";				
+			//SBI CAP
+			if(mCtrl.name == "cmdVerifyPANFst")
+			{
+				PANCtrl = "txtITPANo";
+				PANHlderName = "txtName";
+			}
+			else if(mCtrl.name == "cmdVerifyPANFst1")
+			{
+				PANCtrl = "txtITPANo1";
+				PANHlderName = "txtName";
+			}
+			else if(mCtrl.name == "cmdVerifyPANSec")
+			{
+				PANCtrl = "txtSecPAN";
+				PANHlderName = "txtSecHolderName";
+			}
+			else if(mCtrl.name == "cmdVerifyPANTrd")
+			{
+				PANCtrl = "txtTrdPAN";
+				PANHlderName = "txtTrdHolderName";
+			}
+			
+			var PANNo = document.getElementById(PANCtrl).value;
+			var PANHldrName = document.getElementById(PANHlderName).value;
+			if(PANNo != "" && PANNo.length == 10)				
+				ValidatePANOnline(PANNo,'NSDL',PANHldrName);
+			else
+			{
+				alert("Invalid PAN Number, Enter valid PAN Number.");
+				document.getElementById(PANCtrl).value = "";
+				if(!document.getElementById(PANCtrl).disabled)
+					document.getElementById(PANCtrl).focus();
+			}
+			//alert("Unable to verify PAN online due to Digital Certificate details are not configured.");	
+			
+			mCtrl.disabled = true;
+		}
+		
+		function cmdKYCCompliance_click()
+		{
+		var OArg = new Object();
+		
+			if(document.all("hdnSelectedItem").value == 0)
+			{
+				alert("KYC Compliance is allowed only for registered accounts.");
+				return;
+			} 
+		
+		var strClientId = document.all("lblClient").innerText;
+		var obj = new String();
+		 
+		strClientId = strClientId.substring(8,16);
+		
+		
+		OArg.ClientId = strClientId;
+		OArg.AcctId = document.all("hdnSelectedItem").value;
+		OArg.FirstHolderName = document.all("txtName").value;
+		OArg.SecondHolderName = "";
+		OArg.ThirdHolderName = "";
+		OArg.AcctType = "CM";
+		
+		window.showModalDialog("FrameKYCComplianceDetails.htm",OArg);
+		
+     }
+     
+		function SignatureFile_onclick(sSigType)
+	{ 
+	var sAcctId = document.all("hdnSelectedItem").value;
+	var sAcctIdLen = sAcctId.length;
+	if(sAcctIdLen == 0)
+	{
+	alert("Signature scanning is allowed only after registration of Account.\nPlease Register your account. ");
+	return;
+	}
+		var oArg = new Object();
+		oArg.AcctId=document.all("hdnSelectedItem").value;
+		oArg.Command=document.all("hdnCommand").value;
+		oArg.SigType=sSigType;
+		oArg.Command=""
+		var retVal ;
+		//var bReturn = confirm("Do you want to attach a scanned signature file or scan a new one, \nPress OK to attach file or cancel to scan signature.");
+		//if(bReturn == true)
+		//retVal = window.showModalDialog("SignatureFileUpload.aspx",oArg);
+		//else
+		//	retVal = window.showModalDialog("Signature.aspx",oArg);
+		
+		//retVal = window.showModalDialog("SignatureFileUpload.aspx",oArg);
+		var retVal = window.showModalDialog("frameSignFileUpload.htm",oArg);
+		//window.open("SignatureUploadtoIIS.aspx?AcctId="+oArg.AcctId+"&Command="+oArg.Command+"&SigType="+oArg.SigType); // Test
+		
+		if (retVal != null)
+		{
+		var sImgLink;
+		
+		if(sSigType == 'CLIENT')
+		{
+			//alert(sSigType);
+			sImgLink = document.all("imgClientSign").src;
+			document.all("imgClientSign").src=sImgLink;	
+		}
+		else if(sSigType == 'POA')
+		{
+			//alert(sSigType);
+			sImgLink = document.all("imgPoaSign").src;
+			document.all("imgPoaSign").src=sImgLink;	
+		}
+		}
+	}
+	
+	
+		function OnSMSFlagChange(MobileNo,chkSMSflag)
+		{
+			if(chkSMSflag.checked == true)
+			{
+				if(document.all(MobileNo).value.length != 10)
+				{
+					alert("Invalid Mobile No. Please Enter 10 digit mobile no. starting with 8/9 . \nSMS is allowed only on valid mobile number.");
+					chkSMSflag.checked = false;			
+				}
+				else
+				{
+					var sMobNo="";
+					sMobNo=document.all(MobileNo).value;
+					/*if(sMobNo.substring(0,1)!="9" && sMobNo.substring(0,1)!="8")
+					{
+						alert("Invalid Mobile No. Please Enter 10 digit mobile no. starting with 8/9 . \nSMS is allowed only on valid mobile number.");
+						chkSMSflag.checked = false;			
+					}*/
+					
+					var sMobNumbers=getKeyValueSetting('MOBILE_NO_START_DIGIT','NSDL') ;
+					var arr = new Array();
+					var iCnt=0;
+					if(sMobNumbers != "")
+					{
+						arr = sMobNumbers.split(",");
+						var j=0;
+						for(j=0;j < arr.length; j++)
+						{
+							if(arr[j] == sMobNo.substring(0,1))
+							{
+								iCnt=1;
+							}
+						}
+						if(iCnt == 0)
+						{
+							alert("Invalid Mobile No. \nSMS is allowed only on valid mobile number.");
+						}
+					}
+				}
+			}
+		}
+
+		
+		function  chkCopyDivBankOnclick()
+		{
+			if (document.all("chkCopyDivBank").checked)
+			{
+				document.all("txtCBankAcctNumber").value  = document.all("txtBnkAccntNo").value ;					
+				document.all("lstCBankAccntType").value  = document.all("lstBnkAccntType").value ;		
+				
+				var txtCBankCode = document.all("txtCBankCode");
+				var hdnBnkBranchCode = document.all("hdnBnkBranchCode");
+				if(trim(txtCBankCode.value) != "" && hdnBnkBranchCode.value == "")
+				{// do not overwrite
+					
+				}
+				else
+				{// overwrite
+					document.all("txtCBankName").value   = document.all("txtBnkName").value ;					
+					document.all("txtCBankCode").value  =  document.all("hdnBnkBranchCode").value ;									
+					document.all("txtCMICR").value  = document.all("txtBnkMICR").value ;					
+					document.all("txtCBranchName").value = document.all("txtBnkAddress").value ;					
+				}
+			}
+		}
+		
+	function cmdAddNew_onClick()
+	{
+		var bConfirm;
+		var sMessage;
+		sMessage = "Do you want to clear the form for new entry.\n Changes will be lost?";
+		bConfirm = confirm(sMessage);
+		return bConfirm;		
+	}
+		
+		function validateDates()
+		{
+		sDateErrors="";
+		if (document.all("txtRBIApprovalDate").value != "dd/mm/yyyy")
+		{
+			
+			var BusinessDate = window.parent.frames("Header").document.all('lblNSDLBusinessDate').innerText;
+			var ExecutionDate = document.all("txtRBIApprovalDate").value;
+
+			if((isDate(ExecutionDate,"dd-MM-yyyy")) || (isDate(ExecutionDate,"dd/MM/yyyy")))
+			{
+			
+			var retValCompare = compareDates(ExecutionDate,BusinessDate);
+				if(!retValCompare)
+				{ 
+				
+                    sDateErrors = "Financial : RBI/IRDA Approval Date must be less or equal to Business Date.";
+					populateErrorTable(sDateErrors);
+				}
+			}	
+		}	
+		if (document.all("txtSIExecDate").value != "dd/mm/yyyy")
+		{
+			var BusinessDate = window.parent.frames("Header").document.all('lblNSDLBusinessDate').innerText;
+			var ExecutionDate = document.all("txtSIExecDate").value;
+
+			if((isDate(ExecutionDate,"dd-MM-yyyy")) || (isDate(ExecutionDate,"dd/MM/yyyy")))
+			{
+			var retValCompare = compareDates(BusinessDate,ExecutionDate);
+			if(!retValCompare)
+				{ 
+					sDateErrors = "Other Details : SI Execution Date must be greater than Business Date.";
+					populateErrorTable(sDateErrors);
+				}
+			}	
+		}	
+		if (sDateErrors!="")		
+			return false;		
+		else		
+			return true;
+	}
+	
+	
+		function cmdPaymentBankBtn_onClick()
+		{
+			var oArg = null;
+			var retVal = window.showModalDialog("../core/frameBankSearch.htm",oArg);			
+			if (retVal != null)
+			{
+				document.getElementById("txtCBankCode").value = retVal.BranchCode;
+				document.getElementById("txtCBankName").value = retVal.BankName 
+				document.getElementById("txtCBranchName").value = retVal.BranchName  ;
+//				document.getElementById("txtCBankName").title = retVal.BankName 
+//					+ "(" +retVal.BranchName  + ")";
+				document.getElementById("txtCMICR").value = retVal.MICR;
+					
+			}			
+		}
+	function cmdShowPayment_Click(val)
+	{
+	var x = document.getElementById("cmdShowPaymentDetails");
+	var elem = document.getElementsByName("paydet");
+	var i;
+	for(i=0;i<elem.length;i++)
+	{
+		if(val=="-")
+		{
+			x.value="+";
+			elem(i).style.display="none";			
+		}
+		else
+		{
+			x.value="-";
+			elem(i).style.display="inline";
+		}	
+	}
+	}
+	
+		function cmdBillScheme_onclick()
+		{
+			var oArg = null;
+			var retVal = window.showModalDialog("../nsdl/frameBillSchemeHelpList.htm",oArg,"dialogHeight:400px");			
+			if (retVal != null)
+			{
+				document.getElementById("txtBillScheme").value = retVal.SchemeCode;
+				document.getElementById("txtBillSchemeDesc").value = retVal.SchemeDesc;
+				 
+			
+			}			
+		}
+		function txtBillScheme_onChange()
+		{			
+			document.getElementById("txtBillSchemeDesc").value = "";
+		}
+		function cmdCMSearch_onClick()
+		{		
+			//var oArg = null;
+			var oArg = new Object();
+			var DpId = "";
+			DpId = window.parent.frames("Header").document.all('lblNSDLDpId').innerText;
+			//alert("DpId: "+DpId );
+			oArg.DPId= DpId;
+			var retVal = window.showModalDialog("CMBPIdHelpList.htm",oArg);			
+			if (retVal != null)
+			{				
+			document.getElementById("txtCMBPID").value = retVal.CMBPId;
+			document.getElementById("txtName").value = retVal.CMName;
+			document.getElementById("txtCCCMID").value = retVal.CCCMId;
+			document.getElementById("txtCCID").value = retVal.CCId
+			
+			
+	var objXmlDom = new ActiveXObject("Microsoft.XMLDOM");
+	var objHTTP = new ActiveXObject("Microsoft.XMLHTTP");
+	var szURL = "GetCMBPIDDetails.aspx?BP_ID=" + retVal.CMBPId ;
+	var szHttpMethod = "POST";
+	var szRequest = "";
+	objHTTP.Open(szHttpMethod, szURL, false);
+	objHTTP.SetRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+	objHTTP.Send(szRequest);
+	var szReply = objHTTP.ResponseText;		
+	
+	if (objHTTP.status != 200)
+	{
+		//failure
+		szReply = "";
+		alert("status " + objHTTP.status);
+		return;
+	}	
+	if (!objXmlDom.loadXML(szReply))
+	{
+	    var sErr = "Response XML String is messed up or valuation not available \n" ;
+		alert(sErr);
+		document.write(szReply); 
+		return;
+	}
+	//if (objXmlDom.getElementsByTagName("RES/STATUS") != 'SUCCESS')
+	//{
+	//var err = objXmlDom.getElementsByTagName("RES/STATUS_DESCRIPTION");
+	//alert ("Error " + err );
+	//return	
+	//}
+	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS1");
+	document.all("txtLAddress1").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS2");		
+	document.all("txtLAddress2").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS3");
+	document.all("txtLAddress3").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS4");
+	document.all("txtLAddress4").value = node.item(0).text;	
+	
+	//SBI CAP
+    if (node.item(0).text !== "" && node.item(0).text != null) {
+        SetValueForDropDown("ddlLAddress4", node.item(0).text);
+    }	
+	var node = objXmlDom.getElementsByTagName("RES/PIN");	
+	document.all("txtLPIN").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/PHONE");
+	document.all("txtLPhone").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/FAX");
+	document.all("txtLFax").value = node.item(0).text;				
+	
+	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS1");
+	document.all("txtCAddress1").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS2");		
+	document.all("txtCAddress2").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS3");
+	document.all("txtCAddress3").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/ADDRESS4");
+	document.all("ddlCState").value = node.item(0).text;
+	//SBI CAP	
+    //if (node.item(0).text !== "" && node.item(0).text != null) {
+    //    SetValueForDropDown("ddlCAddress4", node.item(0).text);
+    //}
+	var node = objXmlDom.getElementsByTagName("RES/PIN");	
+	document.all("txtCPIN").value = node.item(0).text;	
+	var node = objXmlDom.getElementsByTagName("RES/PHONE");
+	document.all("txtCPhone").value = node.item(0).text;	
+	}	
+		return;				
+	}
+		
+
+		function cmdDivBankSearch_onClick()
+		{
+			var oArg = null;
+			var retVal = window.showModalDialog("../core/frameBankSearch.htm",oArg);			
+			if (retVal != null)
+			{				
+				document.getElementById("txtBnkName").value = retVal.BankName; 
+				//	+ "(" +retVal.BranchName  + ")";
+				document.getElementById("txtBnkName").title = retVal.BankName 
+					+ "(" +retVal.BranchName  + ")";
+				//document.getElementById("txtBnkAddress0").value = retVal.BranchName;
+				//alert(retVal.Add1);	
+				document.getElementById("txtBnkMICR").value = retVal.MICR;	
+				document.getElementById("txtBnkAddress").value = retVal.BranchName;	
+				document.getElementById("txtBnkAddress2").value = retVal.Add1;	
+				document.getElementById("txtBnkAddress3").value = retVal.Add2;	
+				document.getElementById("txtBnkAddress4").value = retVal.Add3;	
+				
+				//SBI CAP
+				SetValueForDropDown("ddlBnkAddress4",retVal.Add3);
+				
+				document.getElementById("txtBnkPIN").value = retVal.Pin;	
+				document.getElementById("hdnBnkBranchCode").value = retVal.BranchCode ; 
+				document.getElementById("txtifSC").value = retVal.IFSC ;
+			}		
+		}
+		function cmdDivIFSCSearch_onClick()
+		{
+			var oArg = null;
+			var retVal = window.showModalDialog("frameIFSCSearch.htm",oArg);			
+			if (retVal != null)
+			{
+				document.all("lstBnkAccntType").focus();	
+				document.getElementById("txtIFSC").value = retVal.IFSC;
+				document.getElementById("txtBnkName").value = retVal.BankName;
+				document.getElementById("txtBnkAddress").value = retVal.BranchName;
+				document.getElementById("txtBnkAddress2").value = retVal.Add1;
+				document.getElementById("txtBnkAddress3").value = (retVal.Add2 + retVal.Add3).substring(0,36);
+				document.getElementById("txtBnkAddress4").value = retVal.Add4;
+				//SBI CAP
+				SetValueForDropDown("ddlBnkAddress4",retVal.Add4);
+				
+				document.getElementById("txtBnkMICR").value = retVal.MICR;
+				document.getElementById("txtBnkPIN").value = retVal.Pin;
+			}
+		}
+		function Validate_IFSC()
+		{
+			if(document.all("txtIFSC") == null)
+				return true;
+			document.all("txtIFSC").value = document.all("txtIFSC").value.trim();
+			if(document.all("txtIFSC").value == "")
+				return true;
+			if(document.all("txtIFSC").value.length != 11)
+			{
+				populateErrorTable("Financial : Please enter IFSC code 11 characters long");
+				return false;
+			}
+			return true;
+		}
+		function lstAccntType_onchange()
+		{
+		document.all("hdnAcType").value = document.all("lstAccntType").value  ;
+		var lstElement = document.getElementById("lstAccntType")
+		var selectedItem = lstElement.value;			
+		var objTypesXMLDOM = new ActiveXObject("Microsoft.XMLDOM");	
+		var OptionSize = document.getElementById("lstAcctSubType").options.length-1 ;
+		// remove all items 
+		for (var i= OptionSize; i>=0; i--)		  
+		document.getElementById("lstAcctSubType").remove(i);			
+		
+		if(!objTypesXMLDOM.loadXML(XMLAccntTypesDetails.xml ))
+		{		
+		var Err = "XML string incorrect " ;
+		alert(Err);		
+		}
+		else
+		{
+		var nodes = objTypesXMLDOM.getElementsByTagName("beneficiary_type_master/beneficiary_subType_master");						
+		var listsize = document.getElementById("lstAcctSubType").options.length-1
+				
+		for(var i=0 ; i < nodes.length ; i++)
+		{			
+		if (nodes.item(i).childNodes.item(0).text == selectedItem )
+		{
+			//alert(nodes.item(i).childNodes.item(0).text +":"+nodes.item(i).childNodes.item(2).text +":"+ nodes.item(i).childNodes.item(1).text );						
+			newoption = document.createElement("OPTION");			
+			newoption.text = nodes.item(i).childNodes.item(2).text  ;			
+			newoption.value = nodes.item(i).childNodes.item(1).text ;										
+			if (accntSubType != null &&  newoption.value == accntSubType)	
+				{								
+				newoption.selected = true ;	
+				}
+			document.getElementById("lstAcctSubType").add(newoption);				
+			}			
+		  }
+		 }	
+		
+		}	
+		
+		function populatelstAccntType()
+		{			
+		
+			var objTypesXMLDOM = new ActiveXObject("Microsoft.XMLDOM");		
+			if(!objTypesXMLDOM.loadXML(XMLAccntTypesDetails.xml))
+			{		
+			var Err = "XML string incorrect " ;
+			alert(Err);		
+			}
+			else
+			{
+				var nodes = objTypesXMLDOM.getElementsByTagName("beneficiary_type_master");						
+				for(var i=0 ; i < nodes.length ; i++)
+				{					
+				newoption = document.createElement("OPTION");
+				newoption.text = nodes.item(i).childNodes.item(1).text  ;
+				newoption.value = nodes.item(i).childNodes.item(0).text ;
+				if (accntType != null &&   newoption.value == accntType )	
+				{								
+					newoption.selected = true ;		
+				}
+				document.getElementById("lstAccntType").add(newoption);											
+				}				
+				lstAccntType_onchange();
+			}	
+		}		
+				
+		function CheckFor_Changes(f)
+		{
+			for(var i = 0; i < f.length; i++)
+			{
+				var e = f[i];    
+				
+				if (e.type == "text" || 
+					e.type == "checkbox" ||
+					e.type == "radio")
+				{
+					var retval=isChanged(e);
+					if(retval==true)
+					 return true;
+				}
+					
+				if(
+					e.name == "lstAddressPref" ||
+					e.name == "lstBnkAccntType" ||
+					e.name == "lstCBankAccntType" ||
+					e.name == "lstStatementFrequency")
+				{
+					var retval1=isChanged(e);
+					if(retval1==true)
+					 return true;
+				}
+			}   
+			   
+			return false;
+		}
+		function validate_OtherDetailTab_BankDetails()
+		{
+			if(document.all("txtCBankAcctNumber").value!="" && (document.all("txtCBankName").value=="" || document.all("lstCBankAccntType").value=="-1"))
+			{
+				alert("Other Detail: select bank name and account type, if account number is available");
+				return false;
+			}
+			return true;
+		}
+		function validate_FinancialTab_BankDetails()
+		{ 
+			if(document.all("txtBnkAccntNo").value!="" && (document.all("txtBnkName").value=="" || document.all("lstBnkAccntType").value=="-1"))
+			{
+				alert("Financial Detail: select bank name and account type, if account number is available");
+				return false;
+			}
+			return true;
+		}
+		function cmdSave_onClick()
+		{
+			var retval=true;
+			document.all("cmdSave").style.display="None";
+			//Changes Start for SBI CAP
+			if(window.parent.frames("Header").document.all("lblNSDLDpId").innerText=='IN306114')
+			{
+                document.getElementById("ddlCState").value = document.getElementById("ddlCState").value;
+				document.getElementById("txtBnkAddress4").value = document.getElementById("ddlBnkAddress4").value;
+				document.getElementById("txtLAddress4").value = document.getElementById("ddlLAddress4").value;
+			}
+			//Changes End for SBI CAP
+			
+			if(document.all("lstAccntType").disabled!=false )
+				retval=CheckFor_Changes(document.forms[0].all);
+				
+			if(retval==false)
+			{
+			 alert("No Details modified on the form,\nPlease update any of the allowed data before proceeding.");
+			 document.all("cmdSave").style.display="inline";
+			 return false;
+			}
+			
+			var isValid ;
+			var isOtherBankValid;
+			var isFinancialBankValid; 			
+			isValid  = validateEntryForm();				
+			isDateValid = validateDates();
+			isOtherBankValid = validate_OtherDetailTab_BankDetails();
+			isFinancialBankValid = validate_FinancialTab_BankDetails();
+			var isIFSCValid = Validate_IFSC();
+			if (isValid && isDateValid && isIFSCValid && isOtherBankValid && isFinancialBankValid)
+			{						
+				return true ;
+			}
+			else 		
+			{
+				document.getElementById("errorDialog").style.visibility = "visible" ;	   	
+				//cmd_DisplayErrDialog_onclick();
+				var errDlg = parent.frames("main").Tblerror ;	
+				if (errDlg.style.display == "none")
+				errDlg.style.display = "inline";			
+				document.all("cmdSave").style.display="inline";
+				return false ;		
+			}
+		}
+	
+	function cmdRelease_OnClick()
+	{
+		var strValidatePAN = getKeyValueSetting('VALIDATE_PAN_ONLINE','NSDL');
+		if(strValidatePAN == "Y")
+		{
+			var msgPAN = "";
+			
+			if(document.getElementById("txtITPANo").value != "" && !document.getElementById("cmdVerifyPANFst").disabled)
+				msgPAN += "Financial Details: First holder PAN No\r\n";
+			/*if(document.getElementById("txtSecPAN").value != "" && !document.getElementById("cmdVerifyPANSec").disabled)
+				msgPAN += "Holder/Nominee Details: Second holder PAN No\r\n";
+			if(document.getElementById("txtTrdPAN").value != "" && !document.getElementById("cmdVerifyPANTrd").disabled)
+				msgPAN += "Holder/Nominee Details: Third holder PAN No\r\n";*/
+			
+			if(msgPAN != "")
+			{
+				msgPAN = "Please verify following PAN Nos:\r\n\n" + msgPAN;
+				alert(msgPAN);
+				document.all("cmdSave").style.display = "inline";
+				return false;
+			}
+		}
+
+		var sKRASupport = getKeyValueSetting('KRA_SUPPORT','SYS');
+		if(sKRASupport.toUpperCase() == "TRUE")
+		{
+			var acct_id = document.all("hdnSelectedItem").value;
+            var msgValidate = GET_DECRIPTION_FOR_CODE('', 'VALIDATEKYCSTATUS', acct_id, 'null,null,null') + "\n";
+            if (window.parent.frames("Header").document.all("lblNSDLDpId").innerText != 'IN301098' && window.parent.frames("Header").document.all("lblNSDLDpId").innerText != 'IN300280') {
+                if (msgValidate.trim() != "") {
+                    alert("Please register KYC for below PAN Numbers before authorization.\n\n" + msgValidate);
+                    return false;
+                }
+            } else {
+                if (msgValidate != "") {
+                    var Confirm = confirm("Please register KYC for below PAN Numbers before authorization.\n\n" + msgValidate + "\n Do you want to continue ?")
+                    if (Confirm == false) {
+                        return false;
+                    }
+                }
+            }
+		}
+		
+		return true;	
+	}
+	
+	//-----------------------------------	
+	function populateErrorTable(sErrMsg) 	
+	{   
+		var newErrorRow ;
+		var newErrorCell ;	
+		var oTable;		
+		oTable = document.all("Tblerror");
+		var innrHtml = "";
+		innrHtml = "<font color=red size=1>"+ sErrMsg + "</font>" ;		 
+		if (isNewValidation(innrHtml))
+				{
+					newErrorRow = oTable.insertRow();	
+					newErrorCell =  newErrorRow.insertCell();
+					newErrorCell.innerHTML = innrHtml;						
+				}
+		return ;				
+	}
+	
+	//---------------------
+	function isNewValidation(strValidationMsg)
+		{		
+			oTable = document.all("Tblerror");
+			var nrows = oTable.rows.length ;
+			var i = 0 ;			
+			var strTmpMsg ;
+			for (i=0 ;i<nrows ;i++)
+			{
+			  strTmpMsg =  oTable.rows(i).cells(0).innerHTML.trim();
+			  ///alert(strTmpMsg.toUpperCase() +":::::"+strValidationMsg.toUpperCase());
+			  if(strTmpMsg.toUpperCase().trim() == strValidationMsg.toUpperCase().trim())
+				{
+			
+					return false; 			 
+				}
+			}
+			return true;				
+		}
+	//----------------
+	function clearErrorTable()
+	{
+		var oTable;
+		oTable = document.all("Tblerror");	
+		for (curr_row = oTable.rows.length -1 ; curr_row >= 0  ; curr_row--)
+		{	 
+		oTable.deleteRow(curr_row);  	 
+		}	
+	}		
+	function  cmdRemoveSignatory_onClick(targetRow)
+	{		
+		oTable = document.all("tblSignatories")	;				
+		var rowIndex = 	targetRow.rowIndex ;
+		oTable.deleteRow(rowIndex);		
+	}
+	
+	function cmdAddPOADetails_onClick(PoaId,category)
+	{		
+			
+		
+		/*var sSecName = document.all("txtSecHolderName").value.trim()
+		var sTrdName = document.all("txtTrdHolderName").value.trim()
+		
+		var SecHldrFlag = false;
+		var TrdHldrFlag = false;
+		
+		if(sSecName == "")
+		{
+			 SecHldrFlag = true;
+		}
+		if(sTrdName == "")
+		{
+			 TrdHldrFlag = true;
+		}*/
+		//alert("inside cmdAddSignatory_onClick");
+		var oTable;
+		var newRow;
+		var newCell;
+		var refNo = 0;//document.all("hdnRefNo").value  ;
+		
+		refNo = document.all("hdnRefNoPOA").value  ;
+		refNo = (refNo*1) + 1 ;
+		document.all("hdnRefNoPOA").value = refNo ;						
+			
+		oTable = document.all("tblPOADetails");				
+		newRow = oTable.insertRow();
+		var id = newRow.uniqueID ;
+		newRow.id = id		
+		newCell =  newRow.insertCell();		
+	
+		/*if(SecHldrFlag == false && TrdHldrFlag== false )					
+			newCell.innerHTML = "<select name='lstHolderNo' id='lstHolderNo'><option value='0' selected>--Select--</option><option value='1' >1st Holder</option><option value='2' >2nd Holder</option><option value='3'>3rd Holder</option></select>"		
+		
+		if(SecHldrFlag == false && TrdHldrFlag== true )
+			newCell.innerHTML = "<select name='lstH8olderNo' id='lstHolderNo'><option value='0' selected>--Select--</option><option value='1' >1st Holder</option><option value='2' >2nd Holder</option></select>"		
+			
+		if(SecHldrFlag == true && TrdHldrFlag== true )*/
+			newCell.innerHTML = "<select name='lstHolderNo' id='lstHolderNo'><option value='0' selected>--Select--</option><option value='1' >1st Holder</option></select>"		
+		
+		newCell =  newRow.insertCell();	
+								
+		newCell.innerHTML = "<select name='lstPoaType' id='lstPoaType' > <option value='0' selected>--Select--</option><option value='H' >Individual POA</option><option value='C' >Corporate POA</option></select>"		
+		newCell =  newRow.insertCell();			
+		newCell.innerHTML = "<INPUT MaxLength='8' onkeypress='eventHandler(\"NUMBER\",\"!*@{}.[]:-#$%^\")' class = 'inputText' id='txtPoaId"+ refNo+"' name = 'txtPoaId' style='WIDTH: 115px; HEIGHT: 20px' type='text' size='19' value = '"+ PoaId +"'>&nbsp;<INPUT  onclick='cmdPOAHelpList_OnClick("+ refNo+");' class = 'InputButton' id='cmdPOAHelpList' name = 'cmdPOAHelpList' style='WIDTH: 20px; HEIGHT: 20px' type='button' value = '...'>"		
+		newCell =  newRow.insertCell();	
+
+		newCell.innerHTML = "<INPUT  MaxLength='10' onkeydown='date_onkeydown()' class = 'inputText' id='txtEffectiveFrom' name = 'txtEffectiveFrom' style='WIDTH: 80px; HEIGHT: 20px' type='text' size='10' value = 'dd/mm/yyyy'>"		
+		newCell =  newRow.insertCell();	
+		newCell.innerHTML = "<INPUT  MaxLength='10' onkeydown='date_onkeydown()' class = 'inputText' id='txtEffectiveTo' name = 'txtEffectiveTo' style='WIDTH: 80px; HEIGHT: 20px' type='text' size='10' value = 'dd/mm/yyyy' >"		
+		newCell =  newRow.insertCell();	
+		newCell.innerHTML = "<INPUT  MaxLength='255' onkeypress='eventHandler(\"STRING\",\"!*@{}[]:-#$%^\")' class = 'inputText' id='txtRemarks' name = 'txtRemarks' style='WIDTH: 200px; HEIGHT: 20px' type='text' size='19' >"		
+		newCell =  newRow.insertCell();	
+		
+		newCell.innerHTML = "<INPUT class='inputButton' id='cmdRemovePOADetails' style='WIDTH: 15px; HEIGHT: 18px' onclick='cmdRemovePOADetails_onClick("+id+")' type='button' value='-' name='cmdRemovePOADetails'>" 	;	
+	 			
+	}
+	
+	function  cmdRemovePOADetails_onClick(targetRow)
+	{		
+		oTable = document.all("tblPOADetails")	;	
+				
+		var rowIndex = 	targetRow.rowIndex ;
+		oTable.deleteRow(rowIndex);		
+		
+		/*	
+		if((oTable.rows.length) == rowIndex )
+			document.all("hdnRefNo").value = rowIndex - 1 ;
+			*/
+		//		
+		//document.all("hdnRefPOAId").value = parseInt(document.all("hdnRefPOAId").value) - 1;		
+	}		
+		
+	function cmdAddSignatory_onClick()
+	{
+		var oTable;
+		var newRow;
+		var newCell;
+		refNo = document.all("hdnRefNo").value  ;
+		refNo = (refNo*1) + 1 ;
+		document.all("hdnRefNo").value = refNo ;
+		
+		oTable = document.all("tblSignatories");				
+		newRow = oTable.insertRow();
+		var id = newRow.uniqueID ;
+		newRow.id = id
+		newCell =  newRow.insertCell();	
+		
+		if(document.all("hdnDPMVersion").value == "12.0")
+			newCell.innerHTML = "<INPUT  MaxLength='9' onkeypress='eventHandler(\"NUMBER\",\"!*@{}.[]:-#$%^\")' ReadOnly='True' class = 'inputText'  id='txtReference"+ refNo+"' name= 'txtReference' style='WIDTH: 145px; HEIGHT: 20px' type='text' size='18' value = ''>"
+								+ "&nbsp; <INPUT class='inputButton' id='cmdSignatoryHelpList' style='WIDTH: 15px; HEIGHT: 18px' onclick='cmdSignatoryHelpList_onClick("+ refNo+")' type='button' value='S' name='cmdSignatoryHelpList'>" 	;			
+		else
+			newCell.innerHTML = "<INPUT  MaxLength='15' onkeypress='eventHandler(\"STRING\",\"!*@[]-:{}#$%^\")' class = 'inputText'  id='txtReference' name= 'txtReference' style='WIDTH: 145px; HEIGHT: 20px' type='text' size='18'>"		
+			
+		
+		newCell =  newRow.insertCell();	
+		newCell.innerHTML = "<INPUT  MaxLength='255' onkeypress='eventHandler(\"STRING\",\"!*@[]-:{}#$%^\")' class = 'inputText' id='txtSignatoryName"+ refNo+"' name = 'txtSignatoryName' style='WIDTH: 148px; HEIGHT: 20px' type='text' size='19'>"		
+		newCell =  newRow.insertCell();	
+		newCell.innerHTML = "<INPUT class = 'inputText'  id='txtCategoryText' readonly  style='WIDTH: 200px; HEIGHT: 20px' onclick='txtCategoryText_onclick()' type='text' size='19' name='txtCategoryText'>"
+		+ "<INPUT  type = hidden id='txtCategoryValue' style='WIDTH: 148px; HEIGHT: 20px' type='text' size='19' name='txtCategoryValue'>"	;				
+		newCell =  newRow.insertCell();	
+		newCell.innerHTML = "<INPUT  MaxLength='15' onkeypress='eventHandler(\"STRING\",\"!*@{}[]:-#$%^\")' class = 'inputText'  id='txtSigReference' name= 'txtSigReference' style='WIDTH: 145px; HEIGHT: 20px' type='text' size='18' value = '" + SigrefNo + "'>"
+		newCell =  newRow.insertCell();		
+		newCell.innerHTML = "<INPUT class='inputButton' id='cmdRemoveSignatory' style='WIDTH: 15px; HEIGHT: 18px' onclick='cmdRemoveSignatory_onClick("+id+")' type='button' value='-' name='cmdRemoveSignatory'>" 	;	
+	}
+	//-------------------------------			
+	function txtCategoryText_onclick()
+	{
+		var oDialog ; 
+		var oTable ;
+		var oSourceButton;
+		var newRow ;
+		var newCell ;	
+		document.getElementById("categoryDialog").style.visibility = "visible"  ;	
+		oTable = document.all("tblCategory");
+		oDialog = document.all("categoryDialog");	
+		oDialog.style.visibility = "visible";						
+		oDialog.style.left = event.clientX;		
+		oDialog.style.top =  event.clientY ;			
+		selectedCategoryTextBox = window.event.srcElement ;		
+		selectedCategoryHidden = window.event.srcElement.parentElement.children.item(1) ;
+				
+		// clear table 
+		
+		for (curr_row = oTable.rows.length -1 ; curr_row >= 1  ; curr_row--)
+		{	 
+		oTable.deleteRow(curr_row);  	 
+		}			
+		if(document.all("txtName").value.toString() != "")
+			{
+			//1st Holder Authorised signaroty 		
+			newRow = oTable.insertRow();				
+			newRow.attachEvent("onclick", selectCategory);
+			newRow.style.cursor = "HAND";
+			newCell =  newRow.insertCell();	
+			newCell.innerHTML = "1st Holder Authorised signaroty";		
+			newCell =  newRow.insertCell();	
+			newCell.innerHTML = "11";	
+			}
+			
+			document.all("categoryDialog").style.visibility = "visible";
+	}
+	
+	function selectCategory()
+	{					
+		selectedCategoryTextBox.value  = window.event.srcElement.parentElement.children.item(0).innerHTML ;	
+		selectedCategoryHidden.value =  window.event.srcElement.parentElement.children.item(1).innerHTML ;		
+	}	
+	
+	function categoryDialog_onmouseleave()
+	{	
+	 document.all("categoryDialog").style.visibility = "hidden";	 
+	}
+	
+	//----------- Toggle, display for error message table	
+	function cmd_DisplayErrDialog_onclick()
+	{	
+	var errDlg = parent.frames("main").Tblerror ;	
+	if (errDlg.style.display == "none")
+		errDlg.style.display = "block";
+	else		
+		errDlg.style.display = "none";
+	}
+	
+	function cmdBranchSearch_onclick()
+	{
+	var oArg = null;
+	var retVal = window.showModalDialog("FrameBranchHelpList.htm",oArg);			
+		if (retVal != null)
+			{	
+			document.all("txtShortName").focus();		
+				document.getElementById("txtBranch").value =retVal.BranchName;
+				document.getElementById("txtBranch").title =retVal.BranchName;
+				document.getElementById("txtBranchCode").value = retVal.BranchCode;					
+				var bOverwriteDefaultDivBank;
+				var bOverwriteDefaultChargeBank;
+				bOverwriteDefaultDivBank = document.getElementById("chkGetDivBankDetails").checked;
+				bOverwriteDefaultChargeBank = document.getElementById("chkGetChargeBankDetails").checked;
+				if(bOverwriteDefaultDivBank	|| bOverwriteDefaultChargeBank)
+				{
+					var objXmlDom = new ActiveXObject("Microsoft.XMLDOM");
+					var objHTTP = new ActiveXObject("Microsoft.XMLHTTP");
+					var szURL = "BranchHelpList.aspx?reqId=DEF_BNK_DETAILS&BranchCode=" + retVal.BranchCode;
+					var szHttpMethod = "POST";
+					var szRequest = "";
+					
+					objHTTP.Open(szHttpMethod, szURL, false);
+					objHTTP.SetRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+					objHTTP.Send(szRequest);
+					
+					var szReply = objHTTP.ResponseText;			
+					if (objHTTP.status != 200)
+					{
+						//failure
+						szReply = "";
+						alert("status " + objHTTP.status);
+						return;
+					}	
+					if (!objXmlDom.loadXML(szReply))
+					{
+						var sErr = "Response XML String is messed up or valuation not available \n" ;
+						alert(sErr);
+						document.write(szReply); 
+						return;
+					}
+					var nodeDefBank = objXmlDom.getElementsByTagName("RES/DEFAULT_BANK").item(0);
+					
+					var sBankBranchCode = nodeDefBank.getElementsByTagName("BANK_BR_CODE").item(0).text;					
+					var sBranchName = nodeDefBank.getElementsByTagName("BRANCH_NAME").item(0).text;					
+					var sBankName = nodeDefBank.getElementsByTagName("BANK_NAME").item(0).text;
+					var sMICR = nodeDefBank.getElementsByTagName("MICR").item(0).text;
+					var sAdd1 = nodeDefBank.getElementsByTagName("ADD1").item(0).text;
+					var sAdd2 = nodeDefBank.getElementsByTagName("ADD2").item(0).text;
+					var sAdd3 = nodeDefBank.getElementsByTagName("ADD3").item(0).text;
+					var sPin = nodeDefBank.getElementsByTagName("PIN").item(0).text;					
+
+					if((sBankBranchCode==null) || (sBankBranchCode==""))
+						alert("Default bank branch code is not selected for this branch");
+					
+					if(bOverwriteDefaultDivBank)
+					{
+						document.getElementById("txtBnkName").value = sBankName; 
+						//if(sBranchName.length !=0)
+						//	document.getElementById("txtBnkName").value += "(" +sBranchName  + ")";
+						document.getElementById("txtBnkName").title = sBankName; 
+						if(sBranchName.length !=0)
+						document.getElementById("txtBnkName").title += "(" +sBranchName  + ")";
+						
+						document.getElementById("txtBnkMICR").value = sMICR;	
+						document.getElementById("txtBnkAddress").value = sBranchName;	
+						document.getElementById("txtBnkAddress2").value = sAdd1;	
+						document.getElementById("txtBnkAddress3").value = sAdd2;	
+						document.getElementById("txtBnkAddress4").value = sAdd3;	
+						//SBI CAP
+						SetValueForDropDown("ddlBnkAddress4",sAdd3);
+						
+						document.getElementById("txtBnkPIN").value = sPin;	
+						document.getElementById("hdnBnkBranchCode").value = sBankBranchCode; 
+					}
+					//charges Bank Details 
+					if(bOverwriteDefaultChargeBank)
+					{
+						document.getElementById("txtCBankCode").value = sBankBranchCode;
+						document.getElementById("txtCBankName").value = sBankName; 
+						if(sBranchName.length !=0)	
+							document.getElementById("txtCBranchName").value = sBranchName  ;
+			
+						//document.getElementById("txtCBankName").title = sBankName; 
+						document.getElementById("txtCMICR").value = sMICR;
+					}
+				}
+			}		
+	}
+	function cmdClientSearch_onclick()
+	{
+	var oArg = null;
+	var retVal = window.showModalDialog("FrameBOClientHelpList.htm",oArg);			
+	if (retVal != null)
+		{						
+		//retVal.ClientId ;
+		
+		document.getElementById("txtIntroducerRefID").value = retVal.ClientId;		
+		}	
+	
+	}
+	//cm
+	function cmdCopyDetails_onclick()
+	{	
+	var oArg = new Object();		 
+	oArg.operation = "COPY_DETAILS";
+	var retVal = window.showModalDialog("FrameBOClientHelpList.htm",oArg);				
+	if (retVal != null)
+		{	
+		document.all("txtShortName").focus();
+		var ResponseXMLDOM = new ActiveXObject("MSXML2.DOMDocument");														
+		var xmlSelecteditem  =  retVal.selectedXml ;					
+		if(!ResponseXMLDOM.loadXML(xmlSelecteditem))
+		{		
+		var Err = "No details selected" ;
+		alert(Err);		
+		}		
+		
+		//general details 
+		var node ;
+		node = ResponseXMLDOM.selectSingleNode("/RESPONSE");				
+		if(node!= null)		
+		{		
+		
+			if (ResponseXMLDOM.selectSingleNode("RESPONSE/NAME")!=null)
+			document.getElementById("txtName").value 
+				= node.getElementsByTagName("NAME").item(0).text;								
+			
+			if (ResponseXMLDOM.selectSingleNode("RESPONSE/SHORT_NAME")!=null)	
+			document.getElementById("txtShortName").value 
+				= node.getElementsByTagName("SHORT_NAME").item(0).text;												
+			
+							
+			if (ResponseXMLDOM.selectSingleNode("RESPONSE/ITPA")!=null)	
+			{
+				document.getElementById("txtITPANo").value = node.getElementsByTagName("ITPA").item(0).text;
+				document.getElementById("txtITPANo1").value = node.getElementsByTagName("ITPA").item(0).text;
+			}
+		}
+						
+		//correspondance address 		
+		node = ResponseXMLDOM.selectSingleNode("RESPONSE/CADDRESS");				
+		if(node!= null)
+		{				
+			document.getElementById("txtCAddress1").value 
+				= node.getElementsByTagName("ADDRESS1").item(0).text
+			document.getElementById("txtCAddress2").value 
+				= node.getElementsByTagName("ADDRESS2").item(0).text		
+			document.getElementById("txtCAddress3").value 
+				= node.getElementsByTagName("ADDRESS3").item(0).text
+			document.getElementById("ddlCState").value 
+				= node.getElementsByTagName("ADDRESS4").item(0).text
+			
+			//SBI CAP
+			//SetValueForDropDown("ddlCAddress4",node.getElementsByTagName("ADDRESS4").item(0).text);
+				
+			document.getElementById("txtCPhone").value 
+				= node.getElementsByTagName("PHONE").item(0).text;
+			document.getElementById("txtCPIN").value 
+				= node.getElementsByTagName("PIN").item(0).text;	
+		}
+		
+		// local address 
+		node = ResponseXMLDOM.selectSingleNode("RESPONSE/LADDRESS");				
+		if(node != null)
+		{			
+			document.getElementById("txtLAddress1").value 
+				= node.getElementsByTagName("ADDRESS1").item(0).text
+			document.getElementById("txtLAddress2").value 
+				= node.getElementsByTagName("ADDRESS2").item(0).text		
+			document.getElementById("txtLAddress3").value 
+				= node.getElementsByTagName("ADDRESS3").item(0).text
+			document.getElementById("txtLAddress4").value 
+				= node.getElementsByTagName("ADDRESS4").item(0).text
+				
+			//SBI CAP
+			SetValueForDropDown("ddlLAddress4",node.getElementsByTagName("ADDRESS4").item(0).text);
+				
+			document.getElementById("txtLPhone").value 
+				= node.getElementsByTagName("PHONE").item(0).text;
+			document.getElementById("txtLPIN").value 
+				= node.getElementsByTagName("PIN").item(0).text;
+		}		
+		
+		node = ResponseXMLDOM.selectSingleNode("RESPONSE/DBANK");				
+		if(node != null)
+		{	
+			//=====		 
+			//BANK_CODE 
+			//BRANCH
+			//ADDRESS4 	
+			document.getElementById("txtBnkAccntNo").value
+				= node.getElementsByTagName("ACCT_NUMBER").item(0).text;
+			
+			document.getElementById("txtBnkName").value
+				= node.getElementsByTagName("NAME").item(0).text; 
+				//+ "(" + node.getElementsByTagName("BRANCH").item(0).text + ")";	
+			document.getElementById("txtBnkAddress").value
+				= node.getElementsByTagName("ADDRESS1").item(0).text;
+			document.getElementById("txtBnkAddress2").value
+				= node.getElementsByTagName("ADDRESS2").item(0).text;
+			document.getElementById("txtBnkAddress3").value
+				= node.getElementsByTagName("ADDRESS3").item(0).text;
+			document.getElementById("txtBnkPIN").value
+				= node.getElementsByTagName("PIN").item(0).text;	
+			document.getElementById("txtBnkMICR").value
+				= node.getElementsByTagName("MICR").item(0).text;			
+						
+		if (node.getElementsByTagName("ACCT_TYPE").item(0).text!="")		   		    
+		document.getElementById("lstBnkAccntType").value
+			 = node.getElementsByTagName("ACCT_TYPE").item(0).text;		   		 		   
+		}		
+		node = ResponseXMLDOM.selectSingleNode("RESPONSE/CBANK");				
+		if(node != null)
+		{	
+		
+			document.getElementById("txtCBankAcctNumber").value
+				= node.getElementsByTagName("ACCT_NUMBER").item(0).text;			
+			document.getElementById("txtCBankName").value
+				= node.getElementsByTagName("NAME").item(0).text 
+			document.getElementById("txtCBranchName").value =  node.getElementsByTagName("BRANCH").item(0).text ;
+			document.getElementById("txtCMICR").value
+				= node.getElementsByTagName("MICR").item(0).text;							
+			if (node.getElementsByTagName("ACCT_TYPE").item(0).text!="")			
+			
+		    document.getElementById("lstCBankAccntType").value 					    
+				= node.getElementsByTagName("ACCT_TYPE").item(0).text;		   
+			document.getElementById("txtCBankCode").value
+				= node.getElementsByTagName("BANK_CODE").item(0).text;			
+		}		
+	
+	  }
+	}
+	function cmdGroupSearch_onclick()
+	{
+	var oArg = null;
+	var retVal = window.showModalDialog("FrameGroupHelpList.htm",oArg);			
+	if (retVal != null)
+		{						
+		document.getElementById("txtGroup").value   = retVal.GroupName;		
+		document.getElementById("hdnGroupId").value =  retVal.GroupId ;		
+		///document.getElementById("txtGroupId").value =  retVal.GroupId ;		
+		}		
+	}	
+	
+	function optNominee_onclick()
+	{					
+		document.all("pnlNGDetails").style.visibility = "visible";	
+		document.all("pnlNomineeDetails").style.visibility = "visible";	
+		document.all("pnlApplicantDetails").style.visibility = "hidden";	
+		
+		document.all("pnlNomineeDetails").style.display= "block";	
+		document.all("pnlApplicantDetails").style.display= "none";	
+		document.all("pnlNGDetails").style.display = "block";
+	}
+	function optNone_onclick()
+	{
+		document.all("pnlNGDetails").style.visibility = "hidden";	
+		document.all("pnlNomineeDetails").style.visibility = "hidden";	
+		document.all("pnlApplicantDetails").style.visibility = "hidden";	
+	
+		document.all("pnlNGDetails").style.display = "none";	
+		document.all("pnlNomineeDetails").style.display= "none";	
+		document.all("pnlApplicantDetails").style.display= "none";	
+	}
+	
+	function optGuardian_onclick()
+	{
+		document.all("pnlNGDetails").style.visibility = "visible";	
+		document.all("pnlNomineeDetails").style.visibility = "hidden";	
+		document.all("pnlApplicantDetails").style.visibility = "visible";		
+		
+		document.all("pnlNomineeDetails").style.display= "none";	
+		document.all("pnlApplicantDetails").style.display= "block";	
+		document.all("pnlNGDetails").style.display = "block";	
+	}
+	
+	function lstAcctSubType_onChange()
+	{  
+	document.all("hdnAcSubType").value = document.all("lstAcctSubType").value  ;
+	var acctSubType = document.all("lstAcctSubType");
+	var acctType = document.getElementById("lstAccntType") ;
+	var secondHolderPanel = document.getElementById("pnlSecondHolderDetails");
+	var thirdHolderPanel = document.getElementById("pnlThirdHolderDetails"); 	
+	if (acctType.value==1 && acctSubType.value ==3 )
+		{
+		
+		secondHolderPanel.enabled = false ;
+		thirdHolderPanel.enabled = false ;	
+		
+		document.getElementById("txtSecHolderName").enabled  = false ; 
+		document.getElementById("txtSecHolderName").readOnly  = true  ; 
+		
+		document.getElementById("txtSecFHName").enabled  = false ; 
+		document.getElementById("txtSecFHName").readOnly  = true  ; 
+		
+		document.getElementById("txtSecPAN").enabled  = false ; 
+		document.getElementById("txtSecPAN").readOnly  = true  ; 	
+		
+		document.getElementById("txtTrdHolderName").enabled  = false ; 	
+		document.getElementById("txtTrdHolderName").readOnly  = true  ; 
+		
+		document.getElementById("txtTrdFHName").enabled  = false ; 
+		document.getElementById("txtTrdFHName").readOnly  = true  ; 
+		
+		document.getElementById("txtTrdPAN").enabled  = false ; 
+		document.getElementById("txtTrdPAN").readOnly  = true ; 
+		
+		}
+	}
+	function body_onload()
+	{
+	
+		
+		
+		if(document.all("hdnDPMVersion").value == "12.0")
+		{
+			document.all("thReference").innerText = "Signatory Id";
+			if(document.all("cmdSignatoryHelpList") != null)
+			{
+				var mArrCtrl = document.getElementsByName("cmdSignatoryHelpList");
+				for(var i=0; i < mArrCtrl.length; i++)
+					mArrCtrl[i].style.display="inline"; 
+			}
+			document.all("trAuthFlag").style.display = "inline";
+			document.all("trIFSC").style.display = "inline";
+			var CommFlagKeyValue=getKeyValueSetting('COMMODITY_FLAG_SUPPORT','NSDL');
+			if(CommFlagKeyValue == "Y")
+			{
+				document.all("tdCommodity").style.display = "inline";
+			}
+			else
+			{
+				document.all("tdCommodity").style.display = "none";
+			}
+			document.all("tabs")[4].style.display = "inline";
+			document.all("chkSecondHolderAuthFlag").style.display="none";
+			document.all("chkThirdHolderAuthFlag").style.display="none";
+		}
+		else
+		{
+			document.all("thReference").innerText = "Reference";
+			if(document.all("cmdSignatoryHelpList") != null)
+			{
+				var mArrCtrl = document.getElementsByName("cmdSignatoryHelpList");
+				for(var i=0; i < mArrCtrl.length; i++)
+					mArrCtrl[i].style.display="none"; 
+			}
+			document.all("trAuthFlag").style.display = "none";
+			document.all("trIFSC").style.display = "none";
+			document.all("tdCommodity").style.display = "none";
+			document.all("tabs")[4].style.display = "none";
+		}
+		
+		if(document.all("hdnCommand").value=="MODIFY")
+		{
+			var strALLVERIFIEDPANMOD = getKeyValueSetting('ALLVERIFIEDPANMOD','NSDL') ;				
+
+			if(strALLVERIFIEDPANMOD == 'N')
+			{				
+				if(document.all("hdnClientId").value.trim().length == 8)
+				{			
+					document.all("txtITPANo").readOnly = true;											
+				}				
+			}						
+		}
+		EnableIPVDetails();
+		lstReportFormatOnClick();
+		if(document.all("hdnCommand").value=="VIEW")
+		{
+			document.all("btnAttachClientImage").disabled=true;
+			document.all("btnScanClientImage").disabled=true;
+			document.all("btnScanPOAImage").disabled=true;
+			document.all("btnAttachPOAImage").disabled=true;
+		}
+		
+		if (bLoadDefaults)
+		{	
+			loadDefaultValues();						
+		}
+				
+		if(document.all("hdnClientId").value!="" && document.all("hdnClientMode").value != "VIEW_EXST")
+		{
+			document.all("cmdViewreport").disabled = false;
+			LoadControlDetails(document.all("hdnClientId").value);
+		}
+		
+		try{InitializeMenuArea();}catch(e){}
+
+		var sHeadOfficeLocationId = "000000";
+		//var CurrLocationId = window.parent.frames("Header").document.all("lblBranch").innerText;
+		try{
+		document.all("txtBranchCode").focus(); 
+		}
+		catch(e)
+		{}
+		
+		/*if(CurrLocationId != sHeadOfficeLocationId)
+		{
+			document.all("imgClientSign").src="";
+			document.all("imgPoaSign").src="";
+		}*/
+
+		populatelstAccntType();		
+		if (bLoadDefaults)
+		{	
+			loadDefaultValues();						
+		}	
+		addhandlers(document.forms[0].all);		 
+		if(bServerError)
+		{		
+			var errDlg = document.getElementById('errorDialog');
+			errDlg.style.visibility = "visible"; 			
+		}  						
+		lstAccntType_onchange();				
+		cmdShowPayment_Click("-");
+		
+		//instead hardcoding 
+		var ShowSignature = true;
+		var ShowSignatureToBranches = false;
+		var sHeadOfficeLocationId = '000000';
+		ShowSignature=getKeyValueSetting('ShowSignature','NSDL') ;
+		ShowSignatureToBranches=getKeyValueSetting('ShowSignatureToBranches','NSDL') ;
+
+		//var CurrLocationId = window.parent.frames("Header").document.all("lblBranch").innerText;
+		//if(CurrLocationId != sHeadOfficeLocationId && ShowSignatureToBranches == false)
+		//{
+			//document.all("imgClientSign").src="";
+			//document.all("imgPoaSign").src="";
+		//}
+		// 
+		if(document.all("hdnSelectedItem").value != "0")	
+		{		
+			getPOASignatureMPOA();	
+		}
+		/*Below line removed to display for all 
+		var strPMLASupport = getKeyValueSetting('PMLA_SUPPORT','NSDL') ;	*/
+		var strPMLASupport = "Y";
+		if(strPMLASupport == 'N')
+		{
+			document.all("tblPMLA").style.display = "none";
+			var PMLARows=getElementsByClassName("pmlaSupport");
+			for(var i=0 ;i<PMLARows.length;i++)
+			{
+				PMLARows[i].style["display"] ="none";
+			}
+		}
+		else
+		{
+			document.all("tblPMLA").style.display = "inline";
+		}
+		
+		// Hide/Show Email details
+		var strEmailSupport = getKeyValueSetting('EMAIL_SUPPORT','NSDL') ;
+		if(strEmailSupport == 'Y')
+		{
+			document.all("tblEmailDetails").style.display = "inline";
+		}
+		else
+		{
+			document.all("tblEmailDetails").style.display = "none";
+		}
+		
+		if(document.all("hdnSelectedItem").value != "" && document.all("hdnSelectedItem").value != "0")
+		{
+			document.all("frmClientSignature").src="ViewSignature.aspx?reqId=GET&SIGTYPE=CLIENT&TYPE=TIFF&ACCT_ID="+document.all("hdnSelectedItem").value;// +"&ClientId=" + ClientId;			
+		}
+		
+		// Display all textboxes in bold when VIEW is selected
+		if(document.all("hdnCommand").value=="VIEW")
+			View_ReadOnly(document);
+
+		GetKRAStatus('txtITPANo','spnFirstHldrPanKraStatus');
+		
+	    //Changes Start for SBI CAP
+	    try {
+	        if (window.parent.frames("Header").document.all("lblNSDLDpId").innerText == 'IN306114') {
+
+	            document.getElementById("divState").innerHTML = "State";
+	            document.getElementById("divLocality").innerHTML = "Locality/City";
+
+                document.getElementById("ddlCState").disabled = document.getElementById("ddlCState").readOnly;
+	            document.getElementById("ddlBnkAddress4").disabled = document.getElementById("txtBnkAddress4").readOnly;
+	            document.getElementById("ddlLAddress4").disabled = document.getElementById("txtLAddress4").readOnly;
+	            document.getElementById("txtITPANo1").readOnly = document.getElementById("txtITPANo").readOnly;
+	            document.getElementById("cmdVerifyPANFst1").disabled = document.getElementById("cmdVerifyPANFst").disabled;
+
+                if (document.getElementById("ddlCState").value !== "" && document.getElementById("ddlCState").value !== null) {
+                    SetValueForDropDown("ddlCState", document.getElementById("ddlCState").value);
+                }
+	            SetValueForDropDown("ddlBnkAddress4", document.getElementById("txtBnkAddress4").value);
+	            SetValueForDropDown("ddlLAddress4", document.getElementById("txtLAddress4").value);
+	            document.getElementById("txtITPANo1").value = document.getElementById("txtITPANo").value;
+
+	            document.getElementById("ddlCState").style["display"] = "none";
+	            document.getElementById("txtBnkAddress4").style["display"] = "none";
+	            document.getElementById("txtLAddress4").style["display"] = "none";
+	            document.getElementById("tdPanMain").style["display"] = "none";
+	            document.getElementById("tdPanMain1").style["display"] = "none";
+
+	            //document.getElementById("ddlCAddress4").style["display"] = "inline";
+	            document.getElementById("ddlBnkAddress4").style["display"] = "inline";
+	            document.getElementById("ddlLAddress4").style["display"] = "inline";
+	            document.getElementById("tdPanNew").style["display"] = "inline";
+	            document.getElementById("tdPanNew1").style["display"] = "inline";
+
+	            GetKRAStatus('txtITPANo1', 'spnFirstHldrPanKraStatus1');
+	        }
+	  
+	        //Changes End for SBI CAP 
+	        if ((window.parent.frames("Header").document.all("lblNSDLDpId").innerText == 'IN301975') || (window.parent.frames("Header").document.all("lblNSDLDpId").innerText == 'IN300159')) {
+	            document.getElementById("tdKYCRefNo").style.display = "inline";
+	        }
+	    }
+	    catch (ex) {
+	        stoperror();
+	    }
+	}
+	
+	function stoperror() {
+	    return true;
+	}
+
+	function Signature_onclick(sSigType)
+	{  
+	var sAcctId = document.all("hdnSelectedItem").value;
+	var sAcctIdLen = sAcctId.length;
+	if(sAcctIdLen == 1)
+	{
+	alert("Signature scanning is allowed only after registration of Account.\nPlease Register your account. ");
+	return;
+	}
+		var oArg = new Object();
+		oArg.AcctId=document.all("hdnSelectedItem").value;
+		oArg.Command=document.all("hdnCommand").value;
+		oArg.SigType=sSigType;
+		oArg.Command=""
+		var retVal = window.showModalDialog("signature.aspx",oArg);
+		//var sImgLink = document.all("imgClientSign").src
+		//document.all("imgClientSign").src=sImgLink;
+		if (retVal != null)
+		{
+		if(sSigType == "CLIENT")
+		{
+			//alert(1);
+			sImgLink = document.all("imgClientSign").src;
+			document.all("imgClientSign").src=sImgLink;	
+			document.getElementById("lblSigFilePath").innerText=retVal.SigFilePath;
+			if(retVal.SigFilePath != "")
+			alert("Please use attach option to upload file.");
+		}
+		else if(sSigType == "POA")
+		{
+			//alert(2);
+			sImgLink = document.all("imgPoaSign").src;
+			document.all("imgPoaSign").src=sImgLink;	
+		}
+		}
+	}
+	function lstPDPM_onChange()
+	{
+	if (document.all("lstPDPM").value== 'C')	
+	// Cash 	
+	{			
+		document.getElementById("txtPDChequeAmount").value = "" ;		
+		document.getElementById("txtPDChequeNumber").value = "" ;
+		document.getElementById("txtPDBankName").value = "" ;	
+		document.getElementById("txtPDChequeAmount").readOnly = true ;		
+		document.getElementById("txtPDChequeNumber").readOnly = true ;
+		document.getElementById("txtPDBankName").readOnly = true ;	  		
+		document.getElementById("txtPDCash").readOnly = false ; 		
+		document.getElementById("txtPDCash").disabled = false;
+		
+	}	
+	if (document.all("lstPDPM").value == 'Q')		
+	{
+	// Cheque 		
+		document.getElementById("txtPDCash").value = ""; 				
+		document.getElementById("txtPDChequeAmount").readOnly = false ;		
+		document.getElementById("txtPDChequeNumber").readOnly = false ;
+		document.getElementById("txtPDBankName").readOnly = false ;	  		
+		document.getElementById("txtPDCash").readOnly = true; 		
+	}
+	
+	if (document.all("lstPDPM").value == 'B')		
+	 {
+		// Both
+		document.getElementById("txtPDChequeAmount").readOnly = false ;		
+		document.getElementById("txtPDChequeNumber").readOnly = false  ;
+		document.getElementById("txtPDBankName").readOnly = false ;	  						
+		document.getElementById("txtPDCash").readOnly = false ; 		
+	 }
+	}
+	function CopyLocalAddress()
+	{
+	if (event.srcElement.name == "chkCopyToCAddress" );
+		{				
+			if (document.all("chkCopyToCAddress").checked)
+				{		
+					document.all("txtCaddress1").value
+						= document.all("txtLAddress1").value ;
+					document.all("txtCaddress2").value
+						=document.all("txtLAddress2").value	;			
+					document.all("txtCaddress3").value
+						=document.all("txtLAddress3").value	;			
+					
+					
+					document.all("ddlCState").value
+						=document.all("txtLAddress4").value;
+					
+					//SBI CAP
+                    //if (document.getElementById("ddlLAddress4").value !== "" && document.getElementById("ddlLAddress4").value !== null) {
+                    //    SetValueForDropDown("ddlCAddress4", document.getElementById("ddlLAddress4").value);
+                    //}
+					//PMLA
+					SetValueForDropDown("ddlCCountry",document.getElementById("ddlLCountry").value);
+						
+					document.all("txtCPIN").value 				
+						=document.all("txtLPIN").value;			
+					document.all("txtCPhone").value 				
+						=document.all("txtLPhone").value;			
+				} 
+				else 
+				{
+					document.all("txtCaddress1").value="";			
+					document.all("txtCaddress2").value="";			
+					document.all("txtCaddress3").value="";		
+					document.all("ddlCState").value="";		
+					//SBI CAP
+					//document.getElementById("ddlCAddress4").value="";
+					document.getElementById("ddlCCountry").value="";
+						
+					document.all("txtCPIN").value = "";									
+					document.all("txtCPhone").value = "";
+				}
+			}
+		}	
+		function setFocusOnControl(name)
+		{	
+			try
+			{	
+				if(name != "undefined")
+				{
+					if((name.style.visibility!="hidden") && (name.style.display !="none") && (!name.disabled))						
+					name.focus();	         
+				}		
+			}
+			catch(e)
+			{
+			}
+	   }
+	
+	function cmdChargeBankClear_onclick()
+	{
+		document.all("txtCBankName").value="";
+		document.all("txtCBankCode").value="";
+		document.all("txtCMICR").value="";
+		document.all("txtCBranchName").value="";
+		document.all("txtCBankAcctNumber").value="";
+		document.all("lstCBankAccntType").value=0;
+	}
+	
+	function txtBranch_code_onChange()
+	{
+		document.all("txtBranch").value="";
+	}
+	
+
+	
+	function txtContactPerson_onChange()
+	{
+		if(! ValidateName(document.all("txtContactPerson").value))
+		{
+			alert("Invalid Contact Person Name");	
+			document.all("txtContactPerson").value="";
+			document.all("txtContactPerson").focus();
+		}
+	}
+	
+	function txtLAddress4_onChange()
+	{
+		if(! ValidateName(document.all("txtLAddress4").value))
+		{
+			alert("Invalid State");	
+			document.all("txtLAddress4").value="";
+			document.all("txtLAddress4").focus();
+		}
+	}
+	
+	function txtCAddress3_onChange ()
+	{
+		if(! ValidateName(document.all("txtCAddress3").value))
+		{
+			alert("Invalid City");	
+			document.all("txtCAddress3").value="";
+			document.all("txtCAddress3").focus();
+		}
+	}
+	
+	function txtLAddress3_onChange ()
+	{
+		if(! ValidateName(document.all("txtLAddress3").value))
+		{
+			alert("Invalid City");	
+			document.all("txtLAddress3").value="";
+			document.all("txtLAddress3").focus();
+		}
+	}
+	
+	function ddlCState_onChange()
+	{
+		if(! ValidateName(document.all("ddlCState").value))
+		{
+			alert("Invalid State");	
+			document.all("ddlCState").value="";
+			document.all("ddlCState").focus();
+		}
+	}
+	
+	function txtName_onChange()
+	{
+		if(! ValidateName(document.all("txtName").value))
+		{
+			alert("Invalid Name");	
+			document.all("txtName").value="";
+			document.all("txtName").focus();
+		}
+	}
+	
+		
+	function cmdView_Onclick()
+	{
+		var ExpType="";
+		ExpType="PDF";
+		var xml1="";
+		var ClientId="";
+		var ClientIdDesc="";
+		var ClientName="";
+	
+	if(document.all("hdnClientId").value !="")
+	{
+		ClientId=document.all("hdnClientId").value;
+		ClientIdDesc=document.all("hdnClientId").value;
+	}
+	else
+	{
+		ClientId="";
+		ClientIdDesc="";
+	}
+	if(document.all("txtName").value !="")
+	{
+		ClientName=document.all("txtName").value;
+	}
+	else
+	{
+		ClientName="";
+	}
+			
+			xml1 += "<REQUEST>";
+			xml1 += "<REPORT REPORTNAME=\"XYZ\" EXPORTTYPE=\"";
+			xml1 +=ExpType;
+			xml1 +="\" RPTNAME=\"RPT_ClientModifedDetails.rpt\">";
+			xml1 += "<PARAMETERS>";
+		    xml1 += "<PARAM NAME=\"@CLIENT_ID\" VALUE=\"" + ClientId + "\" TYPE=\"STRING\" SIZE=\"1\" />";
+			xml1 += "</PARAMETERS>";
+			xml1 += "<FORMULAFIELDS>";
+			xml1 += "<FRMFLD NAME=\"sClientId\" VALUE=\""+ClientId+"\" />";
+			xml1 += "<FRMFLD NAME=\"sClientName\" VALUE=\""+ClientName+"\" />";
+			xml1 += "</FORMULAFIELDS>";
+			xml1 += "<DISPLAYSETTING TYPE=\""+ "VIEW" +"\" />";
+			xml1 += "</REPORT>";
+			xml1 += "</REQUEST>";
+			//alert(xml1);
+			document.all("RptXml").value = escape(xml1);
+			return true;
+	}
+
+	/// Get POA Signature
+	function getPOASignatureMPOA()
+	{	
+		var ClientId = "";
+		var AcctId = document.all("hdnSelectedItem").value;;
+		var POAId = "";
+		ClientId = document.all("hdnClientId").value;
+		//alert(ClientId);
+		if(AcctId=='' && ClientId=='')
+		{
+			//alert('Either account id or POA id is missing');
+			return ;
+		}			
+		if(ClientId !=  "" )	
+		{					
+			document.all("frmPOASignature").src="../NSDL/SignatureMPOA.aspx?reqId=GET&SIGTYPE=POA&TYPE=TIFF&ACCT_ID="+AcctId +"&ClientId=" + ClientId;
+			
+		}
+	}	
+	
+	/*function LoadControlDetails()
+	 {
+	 	var objHTTP = new ActiveXObject("Microsoft.XMLHTTP")	
+		var sURL = "FRM_DescriptionByCode.aspx?MODE=GETINFO&CODE=CLIENTMODIFICATIONS&CODE_VALUE="+"10000029";  
+		objHTTP.Open('POST',sURL,false)
+			
+		objHTTP.Send();
+		var szReply = objHTTP.ResponseText;	
+	
+	 	var objXMLDOM = new ActiveXObject("Microsoft.XMLDOM");
+		
+		if(!objXMLDOM.loadXML(szReply))
+		{		
+			var Err = "Changed Control Details XML incorrect" ;
+			alert(Err);		
+		}
+		else
+		{
+			var nodes = objXMLDOM.getElementsByTagName("CTL");	
+			for(var i=0 ; i < nodes.length ; i++)
+			{				
+				var oElement;
+				try
+				{
+					document.all(nodes.item(i).text).style.background="cyan";							
+				}catch(e)
+				{}
+			}
+		}
+	}*/
+	
+	function getAccountId()
+	{
+		//alert('Account No : '+document.all("hdnSelectedItem").value);
+		var AcctId = document.all("hdnSelectedItem").value;
+		if(AcctId=='' || AcctId=='0')
+			return '';
+		else
+			return AcctId+'~NDML';
+		
+	}
+
+	function GetKRAStatus(sourcectrlname,targetctrlname)
+	{
+		document.all(targetctrlname).value = "";
+		
+		if(document.all(sourcectrlname).value != "")
+		{
+			var KeyValue = getKeyValueSetting('KRA_SUPPORT','SYS');
+			if(KeyValue.toUpperCase() == "TRUE")
+				GET_DECRIPTION_FOR_CODE('','GETKYCSTATUS',document.all(sourcectrlname).value,targetctrlname + ',null,null');
+		}
+	}
+
+		</SCRIPT>
+	    <style type="text/css">
+            .auto-style1 {
+                width: 267px;
+            }
+        </style>
+	</HEAD>
+	<body class="body" leftMargin="0" topMargin="0" onload="body_onload();">
+		<DIV style="Z-INDEX: 1; POSITION: absolute; WIDTH: 95%; VISIBILITY: visible; TOP: 10px; LEFT: 30px"><INPUT id="hdnHelpFileName" style="WIDTH: 105px; HEIGHT: 19px" type="hidden" size="12"
+				value="../NSDL/Help/1033/help_AccountEntry.htm">
+			<TABLE width="100%" align="center" border="0">
+				<TR>
+					<TD align="center"><asp:label id="lblTitle" runat="server" CssClass="PageTitle" Width="413px" Font-Size="X-Small"
+							Font-Bold="True">Clearing Member Account </asp:label></TD>
+				</TR>
+				<TR>
+					<td>
+						<form id="NsdlInvAcct" method="post" runat="server">
+							<INPUT id="hdnStatusCode" style="WIDTH: 129px; HEIGHT: 19px" type="hidden" size="16" value="-1"
+								name="hdnStatusCode" runat="server">
+							<TABLE class="clsTabSelected" id="idTabs" style="DISPLAY: block; COLOR: #ffffff" cellSpacing="0"
+								cellPadding="0" width="95%" border="0">
+								<TBODY>
+									<TR vAlign="middle">
+										<TD class="clsTab" id="tabs" onclick="fnTabClick('0');setFocusOnControl(txtBranchCode);"
+											width="15%">
+											<div id="tbGeneral">General&nbsp; <input style="WIDTH: 0px; HEIGHT: 0px" accessKey="1" onclick="this.blur(); fnTabClick('0');setFocusOnControl(cmdBranchSearch);"
+													type="button"> <FONT face="Verdana"></FONT>
+											</div>
+										</TD>
+										<TD class="clsTab" id="tabs" onclick="fnTabClick('1');setFocusOnControl(txtLAddress1)"
+											width="15%">
+											<div id="tbAddresses">&nbsp;Addresses <input style="WIDTH: 0px; HEIGHT: 0px" accessKey="2" onclick="this.blur(); fnTabClick('1');setFocusOnControl(txtLAddress1);"
+													type="button"></div>
+										</TD>
+										<TD class="clsTab" id="tabs" onclick="fnTabClick('2');setFocusOnControl(txtBnkAccntNo)"
+											width="25%">
+											<div id="tbFinancialDetails">&nbsp;Financial Details <input style="WIDTH: 0px; HEIGHT: 0px" accessKey="3" onclick="this.blur(); fnTabClick('2');setFocusOnControl(txtBnkAccntNo);"
+													type="button"> <FONT face="Verdana"></FONT>
+											</div>
+										</TD>
+										<TD class="clsTab" id="tabs" onclick="fnTabClick('3');setFocusOnControl(cmdAddSignatory);"
+											width="20%">
+											<div id="tbSignatories">&nbsp;&nbsp;<FONT face="Verdana"><NOBR>&nbsp;Signatories</NOBR></FONT>
+												<input style="WIDTH: 0px; HEIGHT: 0px" accessKey="4" onclick="this.blur(); fnTabClick('3');setFocusOnControl(cmdAddSignatory);"
+													type="button"></div>
+										</TD>
+										<TD class="clsTab" id="tabs" style="HEIGHT: 39px" onclick="fnTabClick1('4');" width="10%">
+											<div id="tbPOADetails">&nbsp;&nbsp;<FONT face="Verdana"><NOBR>&nbsp;POA Details</NOBR></FONT>
+												<input style="WIDTH: 0px; HEIGHT: 0px" accessKey="5" onclick="this.blur(); fnTabClick1('4');"
+													type="button"></div>
+										</TD>
+										<TD class="clsTab" id="tabs" onclick="fnTabClick('5');setFocusOnControl(cmdBillScheme)"
+											width="20%">
+											<div id="tbOtherDetails">&nbsp;&nbsp;<FONT face="Verdana"><NOBR>&nbsp;Other Details</NOBR></FONT>
+												<input style="WIDTH: 0px; HEIGHT: 0px" accessKey="5" onclick="this.blur(); fnTabClick('5');setFocusOnControl(cmdBillScheme);"
+													type="button"></div>
+										</TD>
+										<TD class="clsTab" width="5%">&nbsp;
+										</TD>
+									</TR>
+									<TR>
+										<TD vAlign="top" colSpan="8" height="1">&nbsp; <INPUT id="hdnClientId" style="WIDTH: 52px; HEIGHT: 19px" type="hidden" size="3" name="hdnClientId"
+												runat="server"> <INPUT id="RptXml" style="WIDTH: 32px; HEIGHT: 19px" type="hidden" size="1" name="RptXml"
+												runat="server"><INPUT id="ExportType" style="WIDTH: 15px; HEIGHT: 19px" type="hidden" maxLength="2" size="1"
+												value="PDF" name="ExportType" runat="server"> <INPUT id="hdnDocTypeCode" style="WIDTH: 24px; HEIGHT: 19px" type="hidden" size="1" name="hdnDocTypeCode"
+												runat="server"><INPUT id="hdnInwardMandetory" style="WIDTH: 24px; HEIGHT: 19px" type="hidden" size="1"
+												name="hdnInwardMandetory" runat="server"> <INPUT id="hdnRefNoPOA" style="WIDTH: 24px; HEIGHT: 19px" type="hidden" name="hdnRefNoPOA"
+												runat="server">
+										</TD>
+									</TR>
+								</TBODY>
+							</TABLE>
+							<TABLE id="tabContent" cellSpacing="0" cellPadding="0" width="100%" border="0">
+								<TBODY>
+									<TR>
+										<td style="WIDTH: 173px"></td>
+										<TD class="InputLable" colSpan="4"><INPUT id="chkGetDivBankDetails" tabIndex="1" type="checkbox" name="chkGetDivBankDetails"
+												runat="server" style="DISPLAY:none"> <INPUT id="chkGetChargeBankDetails" tabIndex="1" type="checkbox" name="chkGetChargeBankDetails"
+												runat="server">&nbsp;Get Charge Bank 
+											details&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<INPUT class="InputButton" id="cmdViewreport" style="WIDTH: 110px; HEIGHT: 20px" onclick="return cmdView_Onclick();"
+												tabIndex="22" type="submit" value="Modified Details" name="cmdViewreport" runat="server"></TD>
+										<TD colSpan="4"><INPUT class="inputButton" id="cmdCopyDetails" style="WIDTH: 80px; HEIGHT: 20px" onclick="cmdCopyDetails_onclick()"
+												tabIndex="6" type="button" value="Copy Details" name="cmdCopyDetails" runat="server"></TD>
+									</TR>
+									<TR>
+										<TD class="InputLable" width="12%">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+										<TD width="12%"></TD>
+										<TD width="7%"></TD>
+										<TD width="20%"></TD>
+										<TD width="12%"></TD>
+										<TD width="12%"></TD>
+										<TD width="12%"></TD>
+										<TD width="12%"></TD>
+									</TR>
+									<TR>
+										<TD class="InputLable">Branch&nbsp;&nbsp;&nbsp;</TD>
+										<TD colSpan="2"><asp:textbox id="txtBranchCode" tabIndex="1" runat="server" CssClass="inputText" Width="55px"
+												MaxLength="6" Height="20px"></asp:textbox>&nbsp;<asp:textbox id="txtBranch" tabIndex="-1" runat="server" CssClass="inputText" Width="145px" Font-Size="Smaller"
+												Height="20px" ReadOnly="True"></asp:textbox>&nbsp;<INPUT class="InputButton" id="cmdBranchSearch" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdBranchSearch_onclick();"
+												tabIndex="2" type="button" value="..." name="cmdBranchSearch" runat="server">
+											<FONT color="red">*<FONT color="red">*</FONT></FONT>
+										</TD>
+										<TD>Form No /Inward Id
+										</TD>
+										<TD colSpan="4"><asp:textbox id="txtARN" tabIndex="6" runat="server" CssClass="InputText" Width="100px" Height="20px"
+												Columns="10" MaxLength="20"></asp:textbox></TD>
+									</TR>
+									<TR>
+										<TD class="InputLable">Short Name</TD>
+										<TD colSpan="2"><asp:textbox id="txtShortName" tabIndex="3" runat="server" CssClass="InputText" Width="145px"
+												MaxLength="16" Height="20px"></asp:textbox>&nbsp;<FONT color="red">*<FONT color="red">*</FONT></FONT></TD>
+										<TD id="tdPanNew" style="DISPLAY:none">PAN No.<br>
+											<span id="spnFirstHldrPanKraStatus1" style="COLOR: red"></span>
+										</TD>
+										<TD id="tdPanNew1" style="DISPLAY:none">
+											<asp:textbox id="txtITPANo1" tabIndex="43" runat="server" CssClass="InputText" Width="106" MaxLength="30"
+												Height="20px" onchange="txtPAN_onChange(this)" onblur="CopyTo(this.value,'txtITPANo');GetKRAStatus('txtITPANo1','spnFirstHldrPanKraStatus1');"></asp:textbox><FONT color="red">*<INPUT class="inputButton" id="cmdVerifyPANFst1" style="WIDTH: 40px; HEIGHT: 20px" accessKey="G"
+													onclick="cmdVerifyPAN_onclick(this)" tabIndex="44" type="button" value="Verify" name="cmdVerifyPANFst1"></FONT>
+										</TD>
+									</TR>
+									<TR>
+										<TD colSpan="3"></TD>
+										<TD>Account Type</TD>
+										<TD vAlign="top" colSpan="4"><SELECT id="lstAccntType" style="WIDTH: 136px" tabIndex="7" onchange="lstAccntType_onchange()"
+												name="lstAccntType" runat="server">
+												<OPTION selected></OPTION>
+											</SELECT>&nbsp;<FONT color="red">*<FONT color="red">*</FONT></FONT></TD>
+									</TR>
+									<TR>
+										<TD>CM&nbsp; BP ID</TD>
+										<TD colSpan="2"><asp:textbox id="txtCMBPID" tabIndex="4" runat="server" CssClass="Inputtext" Width="145px" MaxLength="8"
+												Height="20px"></asp:textbox>&nbsp;<INPUT class="InputButton" id="cmdCMSearch" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdCMSearch_onClick()"
+												tabIndex="4" type="button" value="..." name="cmdBranchSearch" runat="server">&nbsp;<FONT color="red">*</FONT></TD>
+										<TD>Account Sub Type</TD>
+										<TD colSpan="4"><SELECT id="lstAcctSubType" style="WIDTH: 136px" tabIndex="8" onchange="lstAcctSubType_onChange()"
+												name="lstAcctSubType" runat="server">
+												<OPTION selected></OPTION>
+											</SELECT></TD>
+									</TR>
+									<TR>
+										<TD>Name</TD>
+										<TD colSpan="2"><asp:textbox id="txtName" tabIndex="5" runat="server" CssClass="InputText" Width="247px" MaxLength="45"
+												Height="20px" Columns="135"></asp:textbox><FONT color="red">*<FONT color="red">*</FONT></FONT></TD>
+										<TD>Introducer</TD>
+										<TD colSpan="4"><asp:textbox id="txtIntroducerRefID" tabIndex="9" runat="server" CssClass="InputText" Width="134px"
+												MaxLength="8" Height="20px"></asp:textbox>&nbsp;<INPUT class="InputButton" id="cmdClientSearch" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdClientSearch_onclick();"
+												tabIndex="9" type="button" value="..." name="cmdClientSearch" runat="server"></TD>
+									</TR>
+									<TR>
+										<TD>CC CM ID
+										</TD>
+										<TD colSpan="2"><asp:textbox id="txtCCCMID" tabIndex="-1" runat="server" CssClass="inputText" Width="147px" Height="20px"
+												Enabled="False"></asp:textbox></TD>
+										<TD>Group</TD>
+										<TD colSpan="4"><INPUT class="inputtext" id="hdnGroupId" style="WIDTH: 48px; HEIGHT: 20px" tabIndex="9"
+												maxLength="9" size="2" name="hdnGroupId" runat="server">
+											<asp:textbox id="txtGroup" tabIndex="9" runat="server" CssClass="InputText" Width="81px" MaxLength="50"
+												Height="20px" ReadOnly="True"></asp:textbox>&nbsp;<INPUT class="InputButton" id="cmdGroupSearch" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdGroupSearch_onclick();"
+												tabIndex="10" type="button" value="..." name="cmdGroupSearch" runat="server"></TD>
+									</TR>
+									<TR>
+										<TD>CC ID</TD>
+										<TD><asp:textbox id="txtCCID" tabIndex="-1" runat="server" CssClass="inputText" Width="147px" Height="20px"
+												ReadOnly="True" Enabled="False"></asp:textbox></TD>
+										<TD><INPUT id="hdnAcSubType" style="WIDTH: 21px; HEIGHT: 19px" type="hidden" size="1" name="hdnAcSubType"
+												runat="server"> <INPUT id="hdnAcType" style="WIDTH: 21px; HEIGHT: 19px" type="hidden" size="1" name="hdnAcType"
+												runat="server"><INPUT id="hdnBoStatus" style="WIDTH: 24px; HEIGHT: 19px" type="hidden" size="1" name="hdnBoStatus"
+												runat="server"></TD>
+										<TD>MAPIN ID</TD>
+										<TD colSpan="4"><asp:textbox id="txtFstMapinId" tabIndex="12" runat="server" CssClass="InputText" Width="80px"
+												MaxLength="9" Height="20px" Columns="135"></asp:textbox></TD>
+									</TR>
+									<tr>
+										<td style="DISPLAY: none" colspan="3"><INPUT id="chkBSDA" tabIndex="5" type="checkbox" value="" name="chkBSDA" runat="server">Basic 
+											Service Demat Account
+											<BR>
+											<span style="DISPLAY:none"><INPUT id="chkRGESS" tabIndex="5" type="checkbox" value="" name="chkRGESS" runat="server">Rajiv 
+												Gandhi Equity Savings Scheme</span></td>
+										<TD><!--Aadhar Id (1st Holder)--></TD>
+										<td colSpan="2"><INPUT id="txtAadharIdFirstHolder" tabIndex="13" maxLength="12" name="txtAadharIdFirstHolder"
+												class="inputtext" style="DISPLAY: none;HEIGHT: 20px" runat="server"></td>
+										<td class="">Risk Category</td>
+										<td class="" colSpan="3"><input id="optHighRisk" value="1" type="radio" name="optRisk" runat="server">
+											<label for="optHighRisk">High</label> <input id="optMediumRisk" value="2" type="radio" name="optRisk" runat="server">
+											<label for="optMediumRisk">Medium</label> <input id="optLowRisk" value="3" type="radio" name="optRisk" runat="server">
+											<label for="optMediumRisk">Low</label>
+										</td>
+									</tr>
+                                    <tr>
+                                        <td>
+                                            <asp:CheckBox ID="chkCCF" runat="server" Text="Custodial Client Flag" Width="150" />
+                                        </td>
+                                    </tr>
+									<TR>
+										<TD>
+											<DIV id="DIVStatus" style="WIDTH: 106px; DISPLAY: inline; HEIGHT: 18px" runat="server"
+												ms_positioning="FlowLayout">Beneficiary Status</DIV>
+										</TD>
+										<TD><asp:textbox id="txtBeneficiaryStatus" runat="server" CssClass="inputText" Height="20px" ReadOnly="True"
+												Enabled="False"></asp:textbox></TD>
+										<TD></TD>
+										<TD><INPUT id="hdnSelectedItem" style="WIDTH: 60px; HEIGHT: 19px" type="hidden" size="4" name="hdnSelectedItem"
+												runat="server"><INPUT id="hdnCommand" style="WIDTH: 18.62%; HEIGHT: 19px" type="hidden" size="5" name="hdnCommand"
+												runat="server"></TD>
+										<TD colSpan="4"></TD>
+									</TR>
+									<TR>
+										<TD>
+											<DIV id="DivAcOpen" style="WIDTH: 106px; DISPLAY: inline; HEIGHT: 18px" runat="server"
+												ms_positioning="FlowLayout">A/c Opening Date</DIV>
+										</TD>
+										<TD><asp:textbox id="txtAcctOpeningDate" tabIndex="-1" runat="server" CssClass="InputText" Width="91px"
+												Height="20px" ReadOnly="True" Columns="10" Enabled="False"></asp:textbox></TD>
+										<TD></TD>
+										<TD></TD>
+										<TD colSpan="4"></TD>
+									</TR>
+									<TR>
+										<TD>
+											<DIV id="DivAcClose" style="WIDTH: 106px; DISPLAY: inline; HEIGHT: 18px" runat="server"
+												ms_positioning="FlowLayout">A/c Closure Date</DIV>
+										</TD>
+										<TD><asp:textbox id="txtAcctClosureDate" runat="server" CssClass="inputText" Height="20px" ReadOnly="True"
+												Enabled="False"></asp:textbox></TD>
+										<TD></TD>
+										<TD></TD>
+										<TD colSpan="4"></TD>
+									</TR>
+									<TR>
+										<TD></TD>
+										<TD id="tdCommodity" colSpan="7"><INPUT id="chkCommodityFlag" tabIndex="18" type="checkbox" value="" name="chkCommodityFlag"
+												runat="server">&nbsp;Account for holding and dealing in electronic 
+											warehouse receipts</TD>
+									</TR>
+									<TR>
+										<TD colSpan="7"></TD>
+									</TR>
+									<tr>
+										<td colSpan="7">&nbsp;</td>
+									</tr>
+								</TBODY>
+							</TABLE>
+							<TABLE id="tabContent" style="WIDTH: 726px; HEIGHT: 159px" cellSpacing="0" cellPadding="0"
+								width="726" border="0">
+								<TR>
+									<TD colSpan="3">
+										<P><STRONG>Local Address</STRONG></P>
+									</TD>
+									<TD></TD>
+									<TD colSpan="3"><STRONG>Correspondence&nbsp;Address <INPUT id="chkCopyToCAddress" onclick="CopyLocalAddress()" tabIndex="24" type="checkbox"
+												name="chkCopyToCAddress"></STRONG>Same as Local Address</TD>
+								</TR>
+								<TR>
+									<TD></TD>
+									<TD colSpan="2"></TD>
+									<TD>&nbsp;</TD>
+									<TD class="auto-style1"></TD>
+									<TD colSpan="2"></TD>
+								</TR>
+								<TR>
+									<TD>Bldg/Street</TD>
+									<TD colSpan="2"><asp:textbox id="txtLAddress1" tabIndex="17" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox><FONT color="red">*</FONT></TD>
+									<TD></TD>
+									<TD class="auto-style1">Contact Person</TD>
+									<TD colSpan="2"><asp:textbox id="txtContactPerson" tabIndex="24" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="45" Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD>Area/Locality</TD>
+									<TD colSpan="2"><asp:textbox id="txtLAddress2" tabIndex="18" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox></TD>
+									<TD></TD>
+									<TD class="auto-style1">Bldg/Street</TD>
+									<TD colSpan="2"><asp:textbox id="txtCAddress1" tabIndex="25" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD>City</TD>
+									<TD colSpan="2"><asp:textbox id="txtLAddress3" tabIndex="19" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox></TD>
+									<TD></TD>
+									<TD class="auto-style1">Area/Locality</TD>
+									<TD colSpan="2"><asp:textbox id="txtCAddress2" tabIndex="26" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD>State</TD>
+									<TD colSpan="2">
+										<asp:textbox id="txtLAddress4" tabIndex="20" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox>
+										<asp:DropDownList ID="ddlLAddress4" Runat="server" style="DISPLAY:none"></asp:DropDownList>
+										<FONT color="red">*</FONT></TD>
+									<TD></TD>
+									<TD class="auto-style1">City</TD>
+									<TD colSpan="2"><asp:textbox id="txtCAddress3" tabIndex="27" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD>PIN</TD>
+									<TD colSpan="2"><asp:textbox id="txtLPIN" tabIndex="21" runat="server" CssClass="inputtext" Width="92px" MaxLength="6"
+											Height="20px"></asp:textbox><FONT color="red">*</FONT></TD>
+									<TD></TD>
+									<TD class="auto-style1">City/State</TD>
+									<TD colSpan="2">                                        
+										<asp:textbox id="txtCAddress4" tabIndex="28" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox>
+									</TD>
+								</TR>
+                                <tr>
+                                    <TD></TD>
+									<TD colSpan="2"></TD>
+									<TD></TD>
+									<TD class="auto-style1">State(for GST)</TD>
+									<TD colSpan="2">                                        
+										<asp:DropDownList ID="ddlCState" Runat="server"></asp:DropDownList><font color="red">*</font>
+									</TD>                                    
+                                </tr>
+								<tr class="pmlaSupport">
+									<td>
+										Country
+									</td>
+									<td colSpan="2">
+										<asp:DropDownList ID="ddlLCountry" Runat="server"></asp:DropDownList>
+									</td>
+									<td>
+									</td>
+									<td class="auto-style1">
+										Country
+									</td>
+									<td colSpan="2">
+										<asp:DropDownList ID="ddlCCountry" Runat="server"></asp:DropDownList>
+									</td>
+								</tr>
+								<TR>
+									<TD>Phone</TD>
+									<TD colSpan="2"><asp:textbox id="txtLPhone" tabIndex="22" runat="server" CssClass="InputText" Width="175px" MaxLength="24"
+											Height="20px"></asp:textbox></TD>
+									<TD></TD>
+									<TD class="auto-style1">PIN</TD>
+									<TD colSpan="2"><asp:textbox id="txtCPIN" tabIndex="29" runat="server" CssClass="InputText" Width="92px" MaxLength="6"
+											Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD>
+										<P align="left">Fax</P>
+									</TD>
+									<TD colSpan="2"><asp:textbox id="txtLFax" tabIndex="23" runat="server" CssClass="InputText" Width="175px" MaxLength="24"
+											Height="20px"></asp:textbox></TD>
+									<TD></TD>
+									<TD class="auto-style1">Phone</TD>
+									<TD colSpan="2"><asp:textbox id="txtCPhone" tabIndex="30" runat="server" CssClass="InputText" Width="175px" MaxLength="24"
+											Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD></TD>
+									<TD colSpan="2"></TD>
+									<TD></TD>
+									<TD class="auto-style1">Mobile No.</TD>
+									<TD colSpan="2"><asp:textbox id="txtFstMobileNo" tabIndex="31" runat="server" CssClass="InputText" Width="122px"
+											MaxLength="12" Height="20px"></asp:textbox>&nbsp;&nbsp; SMS <INPUT id="chkFstSMSFlag" onclick="OnSMSFlagChange('txtFstMobileNo',this)" tabIndex="31"
+											type="checkbox" name="chkFstSMSFlag" runat="server"></TD>
+								</TR>
+								<TR>
+									<TD>No Email Download To RTA</TD>
+									<TD colSpan="3"><INPUT id="chkFirstEmailRTA" tabIndex="10" type="checkbox" name="chkFirstEmailRTA" checked
+											runat="server"></TD>
+									<TD class="auto-style1">email</TD>
+									<TD colSpan="2"><asp:textbox id="txtEmail" tabIndex="32" runat="server" CssClass="InputText" Width="175px" MaxLength="24"
+											Height="20px"></asp:textbox></TD>
+								</TR>
+							</TABLE>
+							<TABLE id="tabContent" style="WIDTH: 686px; HEIGHT: 283px" cellSpacing="0" cellPadding="0"
+								width="686" border="0">
+								<TR>
+									<TD align="left" width="123">Bank Acct No</TD>
+									<TD style="WIDTH: 259px" align="left"><asp:textbox id="txtBnkAccntNo" tabIndex="32" runat="server" CssClass="InputText" Width="120px"
+											MaxLength="16" Height="20px"></asp:textbox><FONT color="red">*</FONT></TD>
+									<TD>Account Type</TD>
+									<TD><SELECT id="lstBnkAccntType" style="WIDTH: 121px" tabIndex="41" name="lstBnkAccntType" runat="server"
+											onchange="return validate_FinancialTab_BankDetails();">
+											<OPTION selected></OPTION>
+										</SELECT></TD>
+								</TR>
+								<TR id="trIFSC">
+									<TD style="WIDTH: 123px; HEIGHT: 22px" align="left" width="123">IFSC</TD>
+									<TD style="HEIGHT: 22px" align="left" colSpan="3"><asp:textbox id="txtIFSC" tabIndex="33" runat="server" CssClass="InputText" Width="120px" MaxLength="11"
+											Height="20px"></asp:textbox>&nbsp;<INPUT class="InputButton" id="cmdDivIFSCSearch" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdDivIFSCSearch_onClick();"
+											tabIndex="34" type="button" value="..." name="cmdDivIFSCSearch" runat="server">
+									</TD>
+								</TR>
+								<TR>
+									<TD align="left" width="123">Bank Name</TD>
+									<TD style="WIDTH: 259px" align="left"><asp:textbox id="txtBnkName" tabIndex="34" runat="server" CssClass="InputText" Width="200px" onblur="return validate_FinancialTab_BankDetails();" MaxLength="35" Height="20px"></asp:textbox>&nbsp;<INPUT class="InputButton" id="cmdDivBankSearch" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdDivBankSearch_onClick();"
+											tabIndex="35" type="button" value="..." runat="server"></TD>
+									<TD>MICR No</TD>
+									<TD><asp:textbox id="txtBnkMICR" tabIndex="42" runat="server" CssClass="InputText" Width="106" MaxLength="9"
+											Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD align="left" width="123">Address:Branch&nbsp;&nbsp;</TD>
+									<TD style="WIDTH: 259px" align="left"><asp:textbox id="txtBnkAddress" tabIndex="36" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox><FONT color="red">*</FONT></TD>
+									<TD id="tdPanMain">PAN No.<br>
+										<span id="spnFirstHldrPanKraStatus" style="COLOR: red"></span>
+									</TD>
+									<TD id="tdPanMain1"><asp:textbox id="txtITPANo" tabIndex="43" runat="server" CssClass="InputText" Width="106" MaxLength="30"
+											Height="20px" onchange="txtPAN_onChange(this)" onblur="GetKRAStatus('txtITPANo','spnFirstHldrPanKraStatus');"></asp:textbox><FONT color="red">*<INPUT class="inputButton" id="cmdVerifyPANFst" style="WIDTH: 40px; HEIGHT: 20px" accessKey="G"
+												onclick="cmdVerifyPAN_onclick(this)" tabIndex="44" type="button" value="Verify" name="cmdVerifyPANFst"></FONT></TD>
+								</TR>
+								<TR>
+									<TD align="left">Bldg</TD>
+									<TD style="WIDTH: 259px" align="left"><asp:textbox id="txtBnkAddress2" tabIndex="37" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox></TD>
+									<TD>Tax Deduct Status
+									</TD>
+									<td><asp:textbox id="txtDeductStatus" tabIndex="45" runat="server" CssClass="InputText" Width="106"
+											MaxLength="20" Height="20px"></asp:textbox></td>
+								</TR>
+								<TR>
+									<TD align="left"><div id="divLocality">Street</div>
+									</TD>
+									<TD style="WIDTH: 259px" align="left" height="24"><asp:textbox id="txtBnkAddress3" tabIndex="38" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox></TD>
+									<TD>SEBI&nbsp;Registration No.&nbsp;</TD>
+									<TD><asp:textbox id="txtSebiRegNo" tabIndex="46" runat="server" CssClass="InputText" Width="106"
+											MaxLength="24" Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD style="HEIGHT: 16px" align="left" width="123"><div id="divState">Area/Locality/City</div>
+									</TD>
+									<TD style="WIDTH: 259px; HEIGHT: 16px" align="left">
+										<asp:textbox id="txtBnkAddress4" tabIndex="39" runat="server" CssClass="InputText" Width="250px"
+											MaxLength="36" Height="20px"></asp:textbox>
+										<asp:DropDownList Runat="server" ID="ddlBnkAddress4" style="DISPLAY:none"></asp:DropDownList>
+										<FONT color="red">*</FONT>
+									</TD>
+									<TD style="HEIGHT: 16px" align="left" width="166">RBI/IRDA Ref No.</TD>
+									<TD style="HEIGHT: 16px" align="left"><asp:textbox id="txtRBIRefNo" tabIndex="47" runat="server" CssClass="InputText" Width="106" MaxLength="59"
+											Height="20px"></asp:textbox></TD>
+								</TR>
+								<TR>
+									<TD align="left" width="123">Pin</TD>
+									<TD style="WIDTH: 259px"><asp:textbox id="txtBnkPIN" tabIndex="40" runat="server" CssClass="InputText" Width="92px" MaxLength="6"
+											Height="20px"></asp:textbox><FONT color="red">*</FONT></TD>
+									<TD align="left" width="166">RBI/IRDA Approval Date</TD>
+									<TD align="left"><INPUT class="inputText" id="txtRBIApprovalDate" style="WIDTH: 121px; HEIGHT: 20px" tabIndex="48"
+											maxLength="10" size="14" value="dd/mm/yyyy" name="txtRBIApprovalDate" runat="server"></TD>
+								</TR>
+								<TR>
+									<TD align="left" width="123">GSTIN No.</TD>
+									<TD style="WIDTH: 259px">
+                                        <input type="text" id="txtGSTIN" tabIndex="47" runat="server" Class="InputText" Width="100" MaxLength="15"
+											Height="20px" />
+									</TD>
+									<TD align="left" width="166"></TD>
+									<TD align="left"><INPUT id="hdnBnkBranchCode" style="WIDTH: 69px; HEIGHT: 19px" type="hidden" size="6" name="hdnBnkBranchCode"
+											runat="server"></TD>
+								</TR>
+								<TR>
+									<TD align="right" width="123">&nbsp;</TD>
+									<TD style="WIDTH: 259px">&nbsp;
+									</TD>
+									<TD align="left" width="166"></TD>
+									<TD align="left"></TD>
+								</TR>
+								<TR>
+									<TD align="right"></TD>
+									<TD style="WIDTH: 259px">&nbsp;</TD>
+									<TD align="left"></TD>
+									<TD align="left"></TD>
+								</TR>
+								<TR>
+									<TD align="right"></TD>
+									<TD style="WIDTH: 259px"></TD>
+									<TD align="left">&nbsp;</TD>
+									<TD align="left"></TD>
+								</TR>
+								<TR>
+									<TD align="right"></TD>
+									<TD style="WIDTH: 259px"></TD>
+									<TD align="left">&nbsp;</TD>
+									<TD align="left"></TD>
+								</TR>
+								<TR>
+									<TD align="right"></TD>
+									<TD style="WIDTH: 259px"></TD>
+									<TD align="left">&nbsp;</TD>
+									<TD align="left"></TD>
+								</TR>
+								<TR>
+									<TD align="right"></TD>
+									<TD style="WIDTH: 259px"></TD>
+									<TD align="left">&nbsp;</TD>
+									<TD align="left"></TD>
+								</TR>
+								<TR>
+									<TD align="right"></TD>
+									<TD style="WIDTH: 259px"></TD>
+									<TD align="left">&nbsp;</TD>
+									<TD align="left"></TD>
+								</TR>
+							</TABLE>
+							<TABLE id="tabContent" cellSpacing="0" cellPadding="0" width="95%" border="0">
+								<TBODY>
+									<TR id="trAuthFlag">
+										<TD vAlign="top" colSpan="3">Autorization Flag <INPUT id="chkFirstHolderAuthFlag" tabIndex="33" type="checkbox" name="chkFirstHolderAuthFlag"
+												runat="server"> First Holder <INPUT id="chkSecondHolderAuthFlag" tabIndex="33" type="checkbox" name="chkSecondHolderAuthFlag"
+												runat="server"> <INPUT id="chkThirdHolderAuthFlag" tabIndex="33" type="checkbox" name="chkThirdHolderAuthFlag"
+												runat="server">
+										</TD>
+									</TR>
+									<TR>
+										<TD vAlign="top" colSpan="3">
+											<TABLE id="tblSignatories" cellSpacing="1" cellPadding="1" width="80%" bgColor="whitesmoke"
+												border="0" runat="server">
+												<TR>
+													<TH id="thReference">
+														Reference</TH>
+													<TH>
+														Signatory Name</TH>
+													<TH>
+														Category</TH>
+													<TH>
+														Reference</TH></TR>
+											</TABLE>
+										</TD>
+									</TR>
+									<TR>
+										<TD style="WIDTH: 299px" vAlign="top">&nbsp; <INPUT class="inputButton" id="cmdAddSignatory" onclick="cmdAddSignatory_onClick()" type="button"
+												value="+" runat="server">&nbsp; <input id="hdnRefNo" type="hidden" name="hdnRefNo" runat="server">
+										</TD>
+										<TD>&nbsp;<IMG id="imgClientSign" height="19" alt="Scan Signature " width="252" border="1" runat="server"
+												style="WIDTH: 252px;DISPLAY: none;HEIGHT: 19px"></TD>
+										<TD></TD>
+									</TR>
+									<TR>
+										<TD style="WIDTH: 299px"><STRONG>Client Signature</STRONG></TD>
+										<TD><STRONG>POA Signature</STRONG></TD>
+										<TD></TD>
+									</TR>
+									<TR>
+										<TD style="WIDTH: 299px" vAlign="top">&nbsp;<IFRAME id="frmClientSignature" style="WIDTH: 120.82%; HEIGHT: 252px" width="100%"></IFRAME>
+										</TD>
+										<TD vAlign="top">
+											<!--<IMG id="imgPoaSign" height="200" alt="Scan Signature " width="200" border="1" runat="server">&nbsp;--><IFRAME id="frmPOASignature" style="WIDTH: 350px; HEIGHT: 250px"></IFRAME>
+										</TD>
+										<TD vAlign="top"></TD>
+									</TR>
+									<TR>
+										<TD style="WIDTH: 299px" width="299"><INPUT class="inputbutton" id="btnScanClientImage" onclick="Signature_onclick('CLIENT');"
+												type="button" value="Scan" name="btnScanClientImage"> <INPUT class="inputbutton" id="btnAttachClientImage" onclick="SignatureFile_onclick('CLIENT');"
+												type="button" value="Attach" name="btnAttachClientImage">
+											<asp:label id="lblSigFilePath" Font-Bold="True" Font-Size="XX-Small" Width="416px" runat="server"
+												ForeColor="Black"></asp:label>
+										</TD>
+										<TD vAlign="top"><INPUT class="inputbutton" id="btnScanPOAImage" onclick="Signature_onclick('POA');" type="button"
+												value="Scan" name="btnScanPOAImage" style="DISPLAY: none"> <INPUT class="inputbutton" id="btnAttachPOAImage" onclick="SignatureFile_onclick('POA');"
+												type="button" value="Attach" name="btnAttachPOAImage" style="DISPLAY: none">
+										</TD>
+									</TR>
+									<TR>
+										<TD style="WIDTH: 299px" vAlign="top" width="299">
+											<P>&nbsp;</P>
+										</TD>
+										<TD vAlign="top"></TD>
+										<TD vAlign="top"></TD>
+									</TR>
+									<TR>
+										<TD style="WIDTH: 299px" vAlign="top" width="299"></TD>
+										<TD vAlign="top"></TD>
+										<TD vAlign="top"></TD>
+									</TR>
+								</TBODY>
+							</TABLE>
+							<TABLE id="tabContent" style="BORDER-BOTTOM: 1px solid; BORDER-LEFT: 1px solid; BORDER-TOP: 1px solid; BORDER-RIGHT: 1px solid"
+								cellSpacing="0" cellPadding="0" width="95%" border="2">
+								<TR>
+									<TD colSpan="4">
+										<table width="100%">
+											<TR>
+												<TD vAlign="top" colSpan="3">
+													<TABLE id="tblPOADetails" cellSpacing="1" cellPadding="1" width="80%" bgColor="whitesmoke"
+														border="0" runat="server">
+														<TR>
+															<TH>
+																Holder</TH>
+															<TH>
+																POA Type</TH>
+															<TH>
+																POA ID</TH>
+															<TH>
+																From</TH>
+															<TH>
+																To</TH>
+															<TH>
+																Remarks</TH></TR>
+													</TABLE>
+												</TD>
+											</TR>
+											<TR>
+												<TD vAlign="top">&nbsp; <INPUT class="inputButton" id="cmdAddPOADetails" onclick="cmdAddPOADetails_onClick('','')"
+														type="button" value="+" name="cmdAddPOADetails" runat="server">&nbsp;<INPUT id="hdnPOARefNo" type="hidden" name="hdnRefNo" runat="server">
+												</TD>
+												<TD>&nbsp;</TD>
+												<TD></TD>
+											</TR>
+										</table>
+									</TD>
+								</TR>
+							</TABLE>
+							<TABLE id="tabContent" style="WIDTH: 695px; HEIGHT: 278px" cellSpacing="0" cellPadding="0"
+								width="695" border="0">
+								<TBODY>
+									<TR vAlign="top">
+										<TD style="WIDTH: 164px">Bill Scheme</TD>
+										<TD><asp:textbox id="txtBillScheme" runat="server" CssClass="InputText" Width="48px" MaxLength="2"
+												Height="20px"></asp:textbox>&nbsp;<INPUT class="InputText" id="txtBillSchemeDesc" style="WIDTH: 108px; HEIGHT: 20px" 
+												maxLength="0" size="12" name="txtBillSchemeDesc" runat="server">&nbsp;<INPUT class="InputButton" id="cmdBillScheme" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdBillScheme_onclick();"
+												type="button" value="..." name="cmdBillScheme" runat="server"></TD>
+										<TD style="WIDTH: 156px">Statement Frequency
+										</TD>
+										<TD><SELECT id="lstStatementFrequency" style="WIDTH: 143px" name="lstStatementFrequency" runat="server">
+												<OPTION selected></OPTION>
+											</SELECT></TD>
+									</TR>
+									<TR>
+										<TD>Franchise Code</TD>
+										<TD><INPUT class="InputText" id="txtFranchiseCode" style="WIDTH: 99px; HEIGHT: 20px" maxLength="5"
+												size="11" name="txtFranchiseCode" runat="server">&nbsp;<INPUT class="InputButton" id="cmdSearchFranchise" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdSearchFranchise_onclick();"
+												type="button" value="..." name="cmdSearchFranchise" runat="server"></TD>
+										<TD style="WIDTH: 156px"></TD>
+										<TD><asp:textbox id="txtRelId" runat="server" CssClass="InputText" Width="145px" Height="20px" Columns="14"
+												Visible="False"></asp:textbox><INPUT class="InputButton" id="cmdCRNSearch" style="WIDTH: 20px; DISPLAY: none; HEIGHT: 20px"
+												onclick="cmdSubbrokerSearchBtn_onClick();" type="button" value="..." name="cmdSubbrokerSearchBtn" runat="server"></TD>
+									</TR>
+									<TR>
+										<TD><STRONG>Charges Bank Details</STRONG></TD>
+										<TD colSpan="2"><INPUT id="chkCopyDivBank" onclick="chkCopyDivBankOnclick()" type="checkbox" name="chkCopyDivBank"
+												runat="server"> Same as Div Bank Details</TD>
+										<TD></TD>
+									</TR>
+									<TR>
+										<TD>Bank Acct No.</TD>
+										<TD><asp:textbox id="txtCBankAcctNumber" runat="server" CssClass="InputText" Width="120px" MaxLength="16"
+												Height="20px"></asp:textbox></TD>
+										<TD>Account Type</TD>
+										<TD><SELECT id="lstCBankAccntType" style="WIDTH: 145px" name="lstCBankAccntType" onchange="return validate_OtherDetailTab_BankDetails();"
+												runat="server">
+												<OPTION selected></OPTION>
+											</SELECT></TD>
+									</TR>
+									<TR>
+										<TD>Bank Name</TD>
+										<TD><asp:textbox id="txtCBankName" runat="server" CssClass="InputText" Width="160px" onblur="return validate_OtherDetailTab_BankDetails();"
+												Height="20px" ></asp:textbox>&nbsp;<INPUT class="InputButton" id="cmdPaymentBankBtn" style="WIDTH: 20px; HEIGHT: 20px" onclick="cmdPaymentBankBtn_onClick();"
+												type="button" value="..." name="cmdPaymentBankBtn" runat="server"></TD>
+										<TD>Branch Name</TD>
+										<TD><INPUT class="InputText" id="txtCBranchName" style="WIDTH: 161px; HEIGHT: 20px" 
+												size="21" runat="server"></TD>
+									</TR>
+									<TR>
+										<TD>Bank Code</TD>
+										<TD><asp:textbox id="txtCBankCode" runat="server" CssClass="InputText" Width="94px" MaxLength="6"
+												Height="20px" ></asp:textbox>&nbsp;<INPUT class="inputButton" id="cmdChargeBankClear" style="WIDTH: 40px; HEIGHT: 20px" accessKey="G"
+												onclick="cmdChargeBankClear_onclick()" type="button" value="Clear" name="cmdChargeBankClear"></TD>
+										<TD>MICR No</TD>
+										<TD><asp:textbox id="txtCMICR" runat="server" CssClass="InputText" MaxLength="9" Height="20px" ></asp:textbox></TD>
+									</TR>
+									<TR id="trCBSDetails" runat="server">
+										<td>1st Holder Customer Id</td>
+										<td colSpan="10">
+											<INPUT id="txtCustIdFirstHolder" maxLength="15" name="txtCustIdFirstHolder" runat="server">
+										</td>
+									</TR>
+									<TR style="DISPLAY:none">
+										<TD><STRONG><INPUT class="inputbutton" id="cmdShowPaymentDetails" style="WIDTH: 20px; HEIGHT: 20px"
+													onclick="cmdShowPayment_Click(this.value)" type="button" value="+" name="cmdShowPaymentDetails">Payment 
+												Details</STRONG></TD>
+										<TD></TD>
+										<TD></TD>
+										<TD></TD>
+									</TR>
+									<TR id="paydet" name="paydet">
+										<TD>Membership fees (Rs)</TD>
+										<TD><asp:textbox id="txtPDFees" runat="server" CssClass="InputText" MaxLength="12" Height="20px"></asp:textbox></TD>
+										<TD>Deposit Amount (Rs)</TD>
+										<TD><asp:textbox id="txtPDDepositAmt" runat="server" CssClass="InputText" MaxLength="12" Height="20px"></asp:textbox></TD>
+									</TR>
+									<TR id="paydet" name="paydet">
+										<TD>Receipt No.</TD>
+										<TD><asp:textbox id="txtPDRecepient" runat="server" CssClass="InputText" MaxLength="10" Height="20px"></asp:textbox></TD>
+										<TD>Deposit Receipt No.</TD>
+										<TD><asp:textbox id="txtPDDepoRecNo" runat="server" CssClass="InputText" MaxLength="15" Height="20px"></asp:textbox></TD>
+									</TR>
+									<TR id="paydet" name="paydet">
+										<TD>Payment Mode</TD>
+										<TD><asp:dropdownlist id="lstPDPM" runat="server" CssClass="InputLabel" Width="128px" Height="20px">
+												<asp:ListItem Value="C">Cash</asp:ListItem>
+												<asp:ListItem Value="Q">Cheque</asp:ListItem>
+												<asp:ListItem Value="B" Selected="True">Both</asp:ListItem>
+											</asp:dropdownlist></TD>
+										<TD>Cash Amount</TD>
+										<TD><asp:textbox id="txtPDCash" runat="server" CssClass="InputText" MaxLength="12" Height="20px"></asp:textbox></TD>
+									</TR>
+									<TR id="paydet" name="paydet">
+										<TD style="HEIGHT: 22px">Cheque Amount</TD>
+										<TD style="HEIGHT: 22px"><asp:textbox id="txtPDChequeAmount" runat="server" CssClass="InputText" MaxLength="10" Height="20px"></asp:textbox></TD>
+										<TD style="HEIGHT: 22px">Cheque No.</TD>
+										<TD style="HEIGHT: 22px"><asp:textbox id="txtPDChequeNumber" runat="server" CssClass="InputText" MaxLength="15" Height="20px"></asp:textbox></TD>
+									</TR>
+									<TR id="paydet" name="paydet">
+										<TD>Bank Name</TD>
+										<TD><asp:textbox id="txtPDBankName" runat="server" CssClass="InputText" Width="160px" MaxLength="50"
+												Height="20px"></asp:textbox></TD>
+										<TD colSpan="2">&nbsp;</TD>
+									</TR>
+									<TR>
+										<TD><STRONG><INPUT id="chkFaxIndemnity" type="checkbox" name="Checkbox1" runat="server">&nbsp;</STRONG>Fax 
+											Indemnity</TD>
+										<TD></TD>
+										<TD colSpan="2"><asp:checkbox id="ChkSI" runat="server" CssClass="InputLabel" Width="152px" Height="15px" Text="Standing Instruction indicator for credit"></asp:checkbox>&nbsp;<INPUT class="inputText" id="txtSIExecDate" style="WIDTH: 80px; HEIGHT: 20px" maxLength="10"
+												size="8" value="dd/mm/yyyy" name="txtSIExecDate" runat="server"></TD>
+									</TR>
+                                    <tr>
+                                         <td colSpan="4" id="tdKYCRefNo" style="display:none"><B>KYC Ref No </B><br/>
+                                         Holder KYC Ref No &nbsp;<input id="txtKYCRefNo1" Class="InputText" tabIndex="13" maxLength="16" name="txtKYCRefNo1"
+								            runat="server"><br>
+                                        </td>
+                                    </tr>
+									<TR>
+										<TD><STRONG>Documents Received</STRONG></TD>
+										<TD></TD>
+										<TD colSpan="2"><INPUT class="inputbutton" id="cmdKYCCompliance" style="WIDTH: 104px; HEIGHT: 20px" accessKey="c"
+												onclick="cmdKYCCompliance_click()" type="button" value="KYC Compliance" name="cmdKYCCompliance"
+												runat="server"></TD>
+									</TR>
+									<TR>
+										<TD colSpan="4">&nbsp;
+											<asp:checkboxlist id=ChklstDocumentRecieved runat="server" Width="653px" DESIGNTIMEDRAGDROP="1083" DataSource="<%# oDVRequiredDocuments %>" DataValueField="DOC_CODE" DataTextField="DOC_DESCRIPTION" RepeatColumns="4" RepeatDirection="Horizontal">
+											</asp:checkboxlist></TD>
+									</TR>
+									<TR>
+										<TD style="HEIGHT: 13px" colSpan="4"><STRONG>In-Person Verification Details</STRONG></TD>
+									</TR>
+									<tr>
+										<td><INPUT id="chkIPVPerformed" onclick=" EnableIPVDetails()" type="checkbox" name="chkIPVPerformed"
+												runat="server">&nbsp; IPV Performed</td>
+										<td>IPV Type&nbsp;&nbsp;&nbsp;&nbsp; <INPUT id="optActualIPV" title="Entry" style="WIDTH: 16px; HEIGHT: 16px" onclick="" type="radio"
+												CHECKED value="optActualIPV" name="optIPV" runat="server">&nbsp;Actual&nbsp;&nbsp;<INPUT id="optWebCamIPV" style="WIDTH: 20px; HEIGHT: 16px" onclick="" type="radio" value="optWebCamIPV"
+												name="optIPV" runat="server">Web-cam</td>
+										<td><INPUT class="inputbutton" id="cmdViewIPV" style="WIDTH: 104px; HEIGHT: 20px" onclick="return ViewIPVDetails();"
+												type="button" value="View IPV" name="cmdViewIPV" runat="server"></td>
+										<td></td>
+									</tr>
+									<tr>
+										<TD colSpan="4">
+											<table id="tblPMLA" runat="server">
+												<TR>
+													<TD colSpan="4"><STRONG>PMLA Account Category Details</STRONG></TD>
+												</TR>
+												<TR>
+													<TD colSpan="4"><INPUT id="chkStaffAcct" onclick="return EnableIPVDetails();" type="checkbox" name="chkStaffAcct"
+															runat="server">&nbsp;Staff Accounts</TD>
+												</TR>
+												<TR>
+													<TD colSpan="4"><INPUT id="chkHouseAcct" onclick="return EnableIPVDetails();" type="checkbox" name="chkHouseAcct"
+															runat="server">&nbsp;House Accounts</TD>
+												</TR>
+												<TR>
+													<TD colSpan="4"><INPUT id="chkSuspBackground" onclick="return EnableIPVDetails();" type="checkbox" name="chkSuspBackground"
+															runat="server">&nbsp;Accounts with Suspicious background</TD>
+												</TR>
+												<TR>
+													<TD colSpan="4"><INPUT id="chkCircTrading" onclick="return EnableIPVDetails();" type="checkbox" name="chkCircTrading"
+															runat="server">&nbsp;Accounts used for Circular Trading</TD>
+												</TR>
+												<TR>
+													<TD colSpan="4"><INPUT id="chkAcctClosetoEstablishEntities" onclick="return EnableIPVDetails();" type="checkbox"
+															name="chkAcctClosetoEstablishEntities" runat="server">&nbsp;Accounts with 
+														names very close to established business entities</TD>
+												</TR>
+												<TR>
+													<TD colSpan="4"><INPUT id="chkCSC" onclick="return EnableIPVDetails();" type="checkbox" name="chkCSC" runat="server">&nbsp;Client 
+														with special category (CSC)
+													</TD>
+												</TR>
+												<TR>
+													<TD colSpan="4"><INPUT id="chkOthers" onclick="return EnableIPVDetails();" type="checkbox" name="chkOthers"
+															runat="server">&nbsp;Others</TD>
+												</TR>
+												<TR>
+													<TD colSpan="4">Remarks <TEXTAREA onkeypress="return imposeMaxLength(this,254);" id="txtPMLARemarks" style="WIDTH: 376px"
+															name="txtPMLARemarks" cols="44" runat="server"></TEXTAREA></TD>
+												</TR>
+											</table>
+										</TD>
+									</tr>
+									<TR>
+										<TD colSpan="4">
+											<table id="tblEmailDetails" runat="server" style="WIDTH: 640px; HEIGHT: 80px">
+												<TR>
+													<TD vAlign="top"><STRONG>Email Details</STRONG></TD>
+													<TD></TD>
+													<TD></TD>
+												</TR>
+												<TR>
+													<TD style="HEIGHT: 20px" vAlign="top">Group Name</TD>
+													<TD style="HEIGHT: 20px" colSpan="2"><SELECT id="lstGroup" style="WIDTH: 168px" onchange="" name="lstGroup" runat="server"><OPTION selected></OPTION>
+														</SELECT></TD>
+												</TR>
+												<TR>
+													<TD vAlign="top">Compression</TD>
+													<TD><SELECT id="lstCompression" style="WIDTH: 95px" name="lstCompression" runat="server">
+															<OPTION value="N" selected>No</OPTION>
+															<OPTION value="Y">Yes</OPTION>
+														</SELECT></TD>
+													<TD><INPUT id="chkSignPDFDigitally" type="checkbox" name="chkCopyDivBank" runat="server">&nbsp;Sign 
+														PDF Digitally</TD>
+												</TR>
+												<TR>
+													<TD vAlign="top">Report Format</TD>
+													<TD><SELECT id="lstReportFormat" style="WIDTH: 96px" onchange="lstReportFormatOnClick();" name="lstReportFormat"
+															runat="server">
+															<OPTION value="0" selected>-- Select --</OPTION>
+															<OPTION value="P">PDF</OPTION>
+															<OPTION value="H">HTML</OPTION>
+															<OPTION value="T">TEXT</OPTION>
+														</SELECT></TD>
+													<TD><INPUT id="chkEncPDFWithPWD" type="checkbox" name="chkEncPDFWithPWD" runat="server">&nbsp;Encrypt 
+														PDF with PWD</TD>
+												</TR>
+											</table>
+										</TD>
+									</TR>
+								</TBODY>
+							</TABLE>
+							<P class="clsContentText">
+								<TABLE class="clsTabSelected" id="Table1" style="DISPLAY: block; HEIGHT: 22px; COLOR: #ffffff"
+									cellSpacing="0" cellPadding="0" width="95%" border="0">
+									<TR>
+										<TD vAlign="top" height="22">
+											<P align="left">&nbsp;<asp:label id="lblStatus" runat="server" Width="126px" Font-Size="XX-Small" Font-Bold="True"
+													EnableViewState="True" ForeColor="Black"></asp:label><asp:label id="lblMsgForm" runat="server" Width="152px" Font-Size="XX-Small" Font-Bold="True"
+													EnableViewState="False" ForeColor="Black" BackColor="Transparent"></asp:label>
+												<asp:label id="lblClient" runat="server" Width="118px" Font-Size="XX-Small" Font-Bold="True"
+													EnableViewState="False" ForeColor="Black"></asp:label><INPUT id="chkRegisterOnly" tabIndex="0" type="checkbox" name="chkRegisterOnly" runat="server">
+												<asp:label id="lblRegisterOnly" runat="server" Width="80px" Font-Size="XX-Small" Font-Bold="True"
+													EnableViewState="False" ForeColor="Black" BackColor="Transparent">Register Only </asp:label><INPUT class="inputbutton" id="cmdClr" style="WIDTH: 80px; DISPLAY: none; HEIGHT: 20px"
+													accessKey="c" onclick="clearDefaultValues(document.all);" type="button" value="Clear" name="cmdClr" runat="server">
+												<INPUT class="inputbutton" id="cmdSaveDefaultValues" style="WIDTH: 80px; HEIGHT: 20px"
+													accessKey="s" onclick="getDefaultValues(document.all);" type="button" value="Set" name="cmdSaveDefaultValues"
+													runat="server">
+												<asp:button id="cmdUserAccount" accessKey="B" tabIndex="200" runat="server" CssClass="inputButton"
+													Width="80px" Height="20px" Text=" Back"></asp:button><asp:button id="cmdRelase" accessKey="B" tabIndex="200" runat="server" CssClass="inputButton"
+													Width="56px" Height="20px" Text="Release"></asp:button>&nbsp;<INPUT class="inputButton" id="cmdSave" style="WIDTH: 80px; HEIGHT: 20px" accessKey="S"
+													onclick="return cmdSave_onClick()" tabIndex="200" type="submit" value="Save" name="cmdSave" runat="server">
+												<asp:button id="cmdAddNew" accessKey="N" tabIndex="200" runat="server" CssClass="inputButton"
+													Width="80px" Height="20px" Text="New "></asp:button><INPUT id="hdnPreviousTimeStamp" style="WIDTH: 12px; HEIGHT: 22px" type="hidden" size="1"
+													name="hdnPreviousTimeStamp" runat="server"> <INPUT id="hdnDefaultValuesXml" style="WIDTH: 18px; HEIGHT: 22px" type="hidden" size="1"
+													name="hdnDefaultValues" runat="server"><INPUT id="hdnBenfStatusCode" style="WIDTH: 18px; HEIGHT: 22px" type="hidden" size="1"
+													name="hdnBenfStatusCode" runat="server">&nbsp;<INPUT id="hdnBankAcctNoChkMsg" style="WIDTH: 18px; HEIGHT: 22px" type="hidden" size="1"
+													name="hdnBankAcctNoChkMsg" runat="server"><INPUT id="hdnClientMode" style="WIDTH: 8px; HEIGHT: 22px" type="hidden" size="1" name="hdnClientMode"
+													runat="server"><INPUT id="hdnDPMVersion" style="WIDTH: 8px; HEIGHT: 22px" type="hidden" size="1" name="hdnDPMVersion"
+													runat="server"></P>
+										</TD>
+									</TR>
+									<TR>
+										<TD><input id="chkWarnings" type="checkbox" name="chkWarnings" runat="server"><asp:label id="lblWarnigs" Font-Bold="True" Font-Size="XX-Small" Width="88px" runat="server"
+												ForeColor="Black" EnableViewState="False">Warnings</asp:label></TD>
+									</TR>
+								</TABLE>
+							</P>
+							<SCRIPT language="javascript">tabs[0].click();</SCRIPT>
+					</td>
+				</TR>
+			</TABLE>
+		</DIV>
+		</TD></TR></TABLE></FORM>
+		<DIV id="errorDialog" style="Z-INDEX: 100; BORDER-BOTTOM: #ffffcc 1px solid; POSITION: absolute; FILTER: CheckerBoard; BORDER-LEFT: #ffffcc 1px solid; BACKGROUND-COLOR: #ffffcc; VISIBILITY: hidden; BORDER-TOP: #ffffcc 1px solid; TOP: 5px; BORDER-RIGHT: #ffffcc 1px solid; LEFT: 28px"
+			runat="server">
+			<table id="TblerrorHeader">
+				<tr>
+					<th>
+						<font color="#0000f">Validation summary </font>
+					</th>
+					<th>
+						<A id="DisplayErrDialog" onclick="return cmd_DisplayErrDialog_onclick()" href="#" name="DisplayErrDialog">
+							V </A>
+					</th>
+				</tr>
+				<tr>
+					<th>
+						<table id="Tblerror" runat="server">
+						</table>
+					</th>
+				</tr>
+			</table>
+		</DIV>
+		<DIV id="categoryDialog" onmouseleave="categoryDialog_onmouseleave();" style="Z-INDEX: 100; POSITION: absolute; BACKGROUND-COLOR: gainsboro; VISIBILITY: hidden; TOP: 10px; LEFT: 200px">
+			<table id="tblCategory">
+				<tr>
+					<th>
+						<font color="#00000">Select Category </font>
+					</th>
+				</tr>
+			</table>
+		</DIV>
+	</body>
+</HTML>

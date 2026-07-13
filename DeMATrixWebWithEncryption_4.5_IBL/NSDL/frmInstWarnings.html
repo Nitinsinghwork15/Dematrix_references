@@ -1,0 +1,128 @@
+<HTML>
+	<HEAD><title>INSTUCTION WARNINGS</title>
+		<SCRIPT>
+		var retVal = new Object();
+var lastRowSelected = null; 
+
+function window_cancel() {
+	lastRowSelected = null;
+    window.returnValue = null;	
+    return false;    
+}
+
+function setReturnValue(WarningCode,WarningDescription)
+{
+	retVal.WarningCode = WarningCode;
+	retVal.WarningDescription = WarningDescription;	
+}
+function window_onunload() {
+    if(lastRowSelected != null)
+		window.returnValue = retVal;
+	else window.returnValue = null;	
+    return true;    
+}
+function Row_ondblclick()
+{
+	window_onunload();
+}
+
+function RowSelection(tr)
+{
+			setReturnValue(tr.childNodes[0].innerText,tr.childNodes[1].innerText);
+			if(lastRowSelected != null)
+			lastRowSelected.bgColor="#aabbcc";
+				tr.bgColor="ButtonFace";
+			lastRowSelected = tr;
+}
+
+function RowDblClick(tr)
+{
+			setReturnValue(tr.childNodes[0].innerText,tr.childNodes[1].innerText);
+			if(lastRowSelected != null)
+			lastRowSelected.bgColor="#aabbcc";
+				tr.bgColor="ButtonFace";
+			lastRowSelected = tr;
+			window_onunload();
+			window.close();
+}
+
+
+		</SCRIPT>
+		<meta content="Microsoft Visual Studio .NET 7.1" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="css/eDPBOSS.css" type="text/css" rel="stylesheet">
+		<LINK href="css/menu.css" type="text/css" rel="stylesheet">
+		<LINK href="css/tabsheet.css" type="text/css" rel="stylesheet">
+		<SCRIPT language="Javascript" src="scripts/util.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/menu.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/util.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/maskcontrols.js"></SCRIPT>
+	</HEAD>
+	<BODY>
+		<table border="0">
+			<tr>
+				<td class="pagetitle">
+					Instruction Warnings
+				</td>
+			</tr>
+			<tr>
+			<td>
+		<TABLE>
+			<TR bgcolor="buttonface"  >
+				<TH>
+					WARNING CODE</TH><TH>WARNING DESCRIPTION</TH>
+			</TR>
+			<TR style="CURSOR: hand"  bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>72</TD>
+				<TD>Difference between Settlement Date and Business Date is more than 3 days.</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>73</TD>
+				<TD>Difference between Execution Date and Business Date is more than 3 days.</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>74</TD>
+				<TD>Valuation not found for entered ISIN.</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>75</TD>
+				<TD>Insufficient free balance for the selected ISIN</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>76</TD>
+				<TD>No free balance available for the selected ISIN</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>77</TD>
+				<TD>Client is dormant and has not performed transactions since last 6 months</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>78</TD>
+				<TD>First time high value delivery instruction to target DP account.</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>79</TD>
+				<TD>Previous Slip is Unused.</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>80</TD>
+				<TD>Client has outstanding</TD>
+			</TR>
+			<TR style="CURSOR: hand" bgcolor="#aabbcc"  onclick="RowSelection(this)" ondblclick="RowDblClick(this)">
+				<TD>81</TD>
+				<TD>Minor Attaining Majority</TD>
+			</TR>
+		</TABLE>
+		</td>
+			</tr>
+			<tr>
+			<td align="center">
+				<input type="button" value="   OK    " class="inputButton" onclick="window_onunload();window.close()" ID="Button1" NAME="Button1"/>
+				<input type="button" value=" Cancel  " class="inputButton" onclick="window_cancel();window.close()" ID="Button2" NAME="Button2"/>
+			</td>
+			</tr>
+		</table>
+	</BODY>
+</HTML>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="Client_ID" dbval="Client_ID"></KEY>
+		<KEY name="Client_Name" dbval="Client_Name"></KEY>
+		<KEY name="First_Holder_Address_1" dbval="First_Holder_Address_1"></KEY>
+		<KEY name="First_Holder_Address_2" dbval="First_Holder_Address_2"></KEY>
+		<KEY name="First_Holder_Address_3" dbval="First_Holder_Address_3"></KEY>
+		<KEY name="First_Holder_Address_4" dbval="First_Holder_Address_4"></KEY>
+		<KEY name="First_Holder_Pin" dbval="First_Holder_Pin"></KEY>
+		<KEY name="DP_Name" dbval="DP_Name"></KEY>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+	</KEYS>
+<LETTERBODY>
+<TEXTBLOCK>
+															Date: #BUSINESS_DATE#
+To,
+#Client_Name#
+#First_Holder_Address_1#
+#First_Holder_Address_2#
+#First_Holder_Address_3#
+#First_Holder_Address_4#
+#First_Holder_Pin#
+	
+		Ref: Delivery Instruction of Client-ID #Client_ID#
+			
+Dear Sir/Madam,
+
+With reference to below mentioned delivery instructions given for
+execution which have been rejected by #DP#.
+Details below.
+</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="Slip No" maxlen="25" datatype="text" dateformat ="" align ="left" decimal="" dbfield="SLIP_NO"> </col>
+			<col lineno="1" colname="ISIN" maxlen="21" datatype="text" dateformat ="" align ="left" decimal="" dbfield="ISIN"> </col>
+			<col lineno="1" colname="Scrip Name" maxlen="21" datatype="text" dateformat ="" align ="left" decimal="" dbfield="Company_Name"> </col>
+			<col lineno="1" colname="Quantity" maxlen="25" datatype="deci" dateformat ="" align ="right" decimal="three" dbfield="QUANTITY"> </col>
+			<col lineno="2" colname="Rejection Reason" maxlen="25" datatype="text" dateformat ="" align ="left" decimal="" dbfield="REJECTION_CODES"> </col>
+			<col lineno="2" colname="Entry Date" maxlen="10" datatype="date" dateformat ="DMY" align ="left" decimal="" dbfield="ENTRY_ON"> </col>
+		</TABLEBLOCK>
+<TEXTBLOCK>	
+
+You are herby advised to rectify the above and submit the new 
+delivery before the NSDL Deadline date.
+		
+Thank You
+For #DP_Name#
+	
+Authorised Signatory.
+	
+Encl. Below
+
+</TEXTBLOCK>
+</LETTERBODY>
+</HEAD>

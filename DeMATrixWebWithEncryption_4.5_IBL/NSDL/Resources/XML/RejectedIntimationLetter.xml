@@ -1,0 +1,51 @@
+<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="FIRST_HOLDER_NAME" dbval="FIRST_HOLDER_NAME"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_1" dbval="FIRST_HOLDER_ADDRESS_1"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_2" dbval="FIRST_HOLDER_ADDRESS_2"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_3" dbval="FIRST_HOLDER_ADDRESS_3"></KEY>
+		<KEY name="FIRST_HOLDER_ADDRESS_4" dbval="FIRST_HOLDER_ADDRESS_4"></KEY>
+		<KEY name="FIRST_HOLDER_PIN" dbval="FIRST_HOLDER_PIN"></KEY>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+		<KEY name="DP_NAME" dbval="DP_NAME"></KEY>
+		<KEY name="DOCUMENT_TYPE_DESC" dbval="DOCUMENT_TYPE_DESC"></KEY>
+		<KEY name="RECEIVED_DATE" dbval="RECEIVED_DATE"></KEY>
+		<KEY name="REMARK" dbval="REMARK"></KEY>
+		<KEY name="DOCUMENT_STATUS_DESC" dbval="DOCUMENT_STATUS_DESC"></KEY>
+	</KEYS>
+	<LETTERBODY>
+		<TEXTBLOCK>
+                                                    Date: #BUSINESS_DATE#
+
+To,
+#FIRST_HOLDER_NAME#
+#FIRST_HOLDER_ADDRESS_1#
+#FIRST_HOLDER_ADDRESS_2#
+#FIRST_HOLDER_ADDRESS_3#
+#FIRST_HOLDER_ADDRESS_4#
+#FIRST_HOLDER_PIN#
+
+
+Sub: Subject: Change in Account Details of Client Id #CLIENT_ID#
+
+Dear Sir/ Madam,
+
+This has reference to our request sent for #DOCUMENT_TYPE_DESC# 
+on #RECEIVED_DATE#
+We have #DOCUMENT_STATUS_DESC# for the following reason 
+#REMARK#
+and attached the client master for your reference.
+
+
+With warm regards,
+
+For #DP_NAME#
+
+
+Authorised Signatory,
+
+</TEXTBLOCK>
+	</LETTERBODY>
+</HEAD>

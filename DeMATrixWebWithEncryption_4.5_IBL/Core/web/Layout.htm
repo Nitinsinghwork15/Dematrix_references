@@ -1,0 +1,29 @@
+<SCRIPT ID=clientEventHandlersJS LANGUAGE=javascript>
+
+<!--
+
+function subMenu_onmouseover() {
+//alert(document.getElementById("subMenuSpan").style.width);   
+/*document.getElementById("SubMenu").style.width = "30%";
+document.getElementById("Main").style.width = "70%";
+*/
+}
+
+function Main_onmouseover(){
+/*document.getElementById("SubMenu").style.width = "2%";
+document.getElementById("Main").style.width = "98%";
+*/
+}
+//-->
+</SCRIPT>
+
+<Body leftmargin=0 topMargin=0>
+
+<iframe name = "Header" width=100%   height=85 src= "Header.aspx" frameborder=0 scrolling=no> </iframe>
+<iframe onmouseover="subMenu_onmouseover()"  name = "LeftPane" width=170 height=  330    src= "LeftPane.htm" frameborder=0 scrolling=no> </iframe>
+<iframe onmouseover="Main_onmouseover()" name = "Main"  width =610 frameborder=1 height= 330  src= "Main.htm" scrolling=yes> </iframe>
+<iframe name = "StatusBar" width=65% height= 35    src= "StatusBar.htm" frameborder=0 scrolling=no> </iframe>
+<iframe  name = "FooterMiscLink"  width=35% height= 35    src= "FooterMiscLink.htm" frameborder=0 scrolling=no> </iframe>
+<iframe  name = "Footer"  width=100% height= 15    src= "Footer.htm" frameborder=0 scrolling=no> </iframe>
+
+<Body>

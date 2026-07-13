@@ -1,0 +1,93 @@
+<!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+<link rel="stylesheet" href="../MSPC.css" type="text/css" />
+<script language="JScript" src="../MSPC.js"></script>
+<title>Set up an OLAP cube</title>
+</head>
+<body>
+<table class="ButtonBar" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td>
+<table class="ButtonBarTable" border="0" cellspacing="0">
+<tr>
+<td class="ButtonBarHyperLinkFirstCell">
+<a id="idContentsBtn" class="ButtonBarHyperLink" href="ps_p10_A_AdminTOC.htm" title="Table of Contents">Contents</a>
+</td>
+<td class="ButtonBarHyperLinkCell">
+<a id="idBackBtn" class="ButtonBarHyperLink" href="*" onclick="GoBack();" title="Go back to the last page">Back</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h4>Set up an OLAP cube</h4><p><b>Note</b>  The <a href="ps_p10_H_Glossary.htm#defPortfolio">Portfolio</a> Analyzer and online analytical processing (OLAP) are available only if you use Microsoft Project Professional.</p><p>The Portfolio Analyzer depends on the existence of an OLAP cube to display data. To build an OLAP cube:</p><table>
+<tr>
+<td width="20" valign="top" align="right"><b>1</b></td>
+<td valign="top"></td>
+<td valign="top">In the <a href="ps_p10_H_Glossary.htm#defSidepane">side pane</a>, click <b>Manage enterprise features</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>2</b></td>
+<td valign="top"></td>
+<td valign="top">In the side pane, under <b>Enterprise options</b>, click <b>Update resource tables and OLAP cube</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>3</b></td>
+<td valign="top"></td>
+<td valign="top">On the next page, under <b>Build the OLAP cube</b>, select <b>Yes</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>4</b></td>
+<td valign="top"></td>
+<td valign="top">Under <b>OLAP cube name and description</b>, enter the name of the Analysis Server (or the name of the OLAP server), and enter a name and description for the cube.<p><b>Notes</b></p>
+<ul>
+<li>The following characters cannot be used: / " ; : &lt; &gt; | [ ] , . ' ? ~ ` ! $ % ^ &amp; * ( ) - + = { } \</li><li>Check with your administrator if you don't know the name of your OLAP Analysis Server.</li></ul>
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>5</b></td>
+<td valign="top"></td>
+<td valign="top">Under <b>Date range</b>, select the date range to build the OLAP cube around:<ul>
+<li>If you select <b>Use the following date range at the time the cube is built</b>, indicate the number of days, weeks, or months before and after today's date that you want to build the OLAP cube around.</li><li>If you select <b>Use the fixed date range specified below</b>, specify a date in both the <b>From</b> and <b>To</b> calendar menus.</li></ul>
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>6</b></td>
+<td valign="top"></td>
+<td valign="top">Under <b>Date range for resource availability</b>, select a date range to check for resource availability. <ul>
+<li>If you select <b>Use the following date range for retrieving resource availability information</b>, indicate the number of days, weeks, or months before and after today's date for which to verify resource availability.</li><li>If you select <b>Use the fixed date range specified below</b>, specify a date in both the <b>From</b> and <b>To</b> calendar menus.</li></ul>
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>7</b></td>
+<td valign="top"></td>
+<td valign="top">Indicate how often you would like to run OLAP cube updates:<ul>
+<li>If you select <b>Update every</b>, enter the number of days, weeks, or months, and then select the start date and time.</li><li>If you select <b>Update only when specified</b>, click <b>Update Now</b> when you want to build an OLAP cube.</li></ul>
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>8</b></td>
+<td valign="top"></td>
+<td valign="top">Click <b>Save Changes</b>.</td>
+</tr>
+</table>
+</body>
+</html>

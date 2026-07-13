@@ -1,0 +1,187 @@
+<ERRORS>
+	<ERROR>
+		<ID>MSG00001</ID>
+		<DESC>Record(s) Updated Successfully.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>MSG00002</ID>
+		<DESC>Record Saved Successfully.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>MSG00003</ID>
+		<DESC>User logged out successfully.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>MSG00004</ID>
+		<DESC>Location Deleted Successfully	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>MSG00005</ID>
+		<DESC>Role Deleted Successfully	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>MSG00006</ID>
+		<DESC>Record Deleted Successfully	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>MSG00007</ID>
+		<DESC>NSDL:Please process Begin Of Day for complete working of the system.</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>MSG00008</ID>
+		<DESC>CDSL:Please process Begin Of Day for complete working of the system.</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00000</ID>
+		<DESC>Current operation Couldn,t be Completed.</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00001</ID>
+		<DESC>Invalid User Id or Password.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00002</ID>
+		<DESC>One More Session Exists for this Login.&lt;BR&gt; Please Log out from your Previous Session.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00003</ID>
+		<DESC>Sorry! your Login is Not Active.&lt;BR&gt;Please contact your Administrator.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00004</ID>
+		<DESC>A User by this User Id already exists.&lt;BR&gt; Please Select Another UserId.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00005</ID>
+		<DESC>Failed to Assign Default Role	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00006</ID>
+		<DESC>Failure checking acess rights	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00007</ID>
+		<DESC>Failed To Update User Infromation in Database	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00008</ID>
+		<DESC>A Location by this Location Id already exists.&lt;BR&gt; Please Select Another Location Id.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00009</ID>
+		<DESC>Failed to Delete Location.&lt;BR&gt; This Location is already assigned to Some User(s).	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00010</ID>
+		<DESC>Failed to Create Location	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00011</ID>
+		<DESC>Failed to Update Location Information in Database	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00012</ID>
+		<DESC>Please Select a Location	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00013</ID>
+		<DESC>Couldn't Initialise location	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00014</ID>
+		<DESC>Failed To Delete Role &lt;BR&gt; This Role is Assigned To Some User(s).	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00015</ID>
+		<DESC>Failed To Insert Role.&lt;BR&gt;Role already exists.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00016</ID>
+		<DESC>Requested Record is not available.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00017</ID>
+		<DESC>Current Record is modified by another user.&lt;BR&gt; Refresh your Page to get latest data.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00018</ID>
+		<DESC>Failed to Assign Location(s)	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00019</ID>
+		<DESC>Could Not found DP Information 	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00020</ID>
+		<DESC>Failed to Create User.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00021</ID>
+		<DESC>Failed to Create Database User.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00022</ID>
+		<DESC>Failed to Assign Database Rights.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00023</ID>
+		<DESC>Connection not set	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00024</ID>
+		<DESC>Failed To Update Session Information.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00025</ID>
+		<DESC>Couldn't Initialise User.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00026</ID>
+		<DESC>Couldn't Initialise Role.	</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00027</ID>
+		<DESC>Failed To Delete Role &lt;BR&gt; This Role is Linked with Some Operation(s).</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00028</ID>
+		<DESC>No operation allowed on closed user.</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00050</ID>
+		<DESC>Client Account</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00050.1</ID>
+		<DESC>Client Account creation Error</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00050.2</ID>
+		<DESC>Client Account Modification Error</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00050.2.1</ID>
+		<DESC>Error setting Nominee  </DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00050.2.2</ID>
+		<DESC>Error Adding Nominee  </DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00050.3</ID>
+		<DESC>Client Account Access Error</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00050.4</ID>
+		<DESC>Client Account Initialisation Error</DESC>
+	</ERROR>
+	<ERROR>
+		<ID>ERR00029</ID>
+		<DESC>Error in genrating Report.</DESC>
+	</ERROR>
+		<ERROR>
+		<ID>ERR00030</ID>
+		<DESC>Failed To Delete SlipBook Entry.</DESC>
+	</ERROR>
+	
+</ERRORS>

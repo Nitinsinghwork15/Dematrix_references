@@ -1,0 +1,2115 @@
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.csprojResolveAssemblyReference.cache
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.csproj.ResolveComReference.cache
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AccountGroupHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AccountGroupMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AccountMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AccountTransmissionDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AccountTransmissionInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AcctGroupManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AuditConfiguration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AuditLog.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AuthorizeClientSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BankHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillDormancyCriteriaConfig.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillSchemeAuthoriztion.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillSchemeClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillSchemeDefination.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillSchemeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillSchemePeriodicDtls.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillSchemeSlabChargeDtls.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillSchemeTargetClientDtls.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BILL_SchemeAssign.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BILL_Scheme_Autho.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Bill_Scheme_Defination.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BlockUnusedSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BOClientHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BranchHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BranchMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BusinessDayMonitor.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ClientAccountModification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ClientChargesBankMngr.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ClientHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CLI_CMAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CLI_CorpAcct_MPOA.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CLI_Search.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CLI_SimpleAcct_MPOA.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ClosureRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CMMasterHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SignatureDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AuditConfigurationManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.AuditLogManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.InstAuthCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cAccountTransDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cBillManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cBranchMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cClientAccountModification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cCMMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cDematInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Components.cDPMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.TDS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CDSLCMAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CDSLComponent.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CDSLCorpAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CDSLIndivNonIndivPOA.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.TDS1.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CDSLSimpleAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cDTS_Inward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cEarlyPayinInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cFreezeAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cFreezeInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cInterDepositoryInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cInwardSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.cISIN.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cLoanAllowedIsin.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cLoanRepayment.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cLoanRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cOffMarketInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cOldCompanyNames.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cOnMarketInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cPldgCloseConfInst.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cPledgeClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cPledgeConfirmationInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cPledgeInitiaionInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cPledgeInvConfirmInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cPledgeInvocation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.cSettlement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Components.cSlipBookRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Components.ClientMappingDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DTSManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cVoucher.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Instruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ScannedSlipDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.LoanManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Report.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.cSlipBookRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Components.UndeliveredStatementClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Dashboard_CDSL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DematRejectionReceipt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DiscountedIsinList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DISImageUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DPInfo1.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DPMasterHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DPMRejectionReasonHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DTS_DEMAT.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.DTS_POD.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.EBrok_Hold_Block.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ExchangeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ExemptClientsFromGroup.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FatcaDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FA_AccOrGrpHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FA_FinancialYearMngt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FA_LockUnlock_VoucherType.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FA_Trading_Account_Master.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FA_VoucherEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FA_VoucherTypeList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FormatIdHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FranchiseCodeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FranchiseRatio.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FrmActionOnUndeliveredStatementEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmAdhocChargeTypeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.BillPeriodDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmBranchCodeUpdateion.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmBranchZoneMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmBrokerInstructionImport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmBulkGroupCreation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmChequeDetailsExport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmClientFranchiseMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmClientWithoutStatement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmCRMSearchModifiedClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmDigistatementRegistration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmECSMandateRegistration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmElectronicInstructionImport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmElectronicInstructionSearch.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmFaxIndemnityUpdation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmFileUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmFranchiseMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmInPersonVerification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmInstPurposeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmInstructionStatistics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmIssueSlipsForRequisition.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmIssueSlipsToNewClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmJVNarrationeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmLoanISINMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmMarkNonBillableTxns.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FrmNonBillableClientModoficationMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.NonBillableISINMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmOutstandingCumValuationReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\CDSL.scanner.frmScanner.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmSlipReconciliation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmSlipScanning.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmSlipsConfirmReceipt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CSDL.frmSMSTemplateMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmSuspiciousTransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmSuspiciousTransConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FrmUndeliveredStatementTracking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmViewIPVImage.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FrmViewUndeliveredStatementDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frmVoucherEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FrmZoneHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_CounterRejection.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_DescriptionByCode.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_DTS_Inward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_FREEZEACCT.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_KYCComplianceDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_LoanRepayment.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_LoanRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_AcctsRegisteredForECS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_AMCRefund.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_AmountsDebitedThrECS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_AuditLog.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_Bill_DiscountSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_BILL_DPPSBillRecovery.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_BILL_ServiceTax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_BranchAudit.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_BSDA_CLIENTS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_BulkClientData.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_ClientsWithoutSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_CLI_BOClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_CLI_ClientPOAMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_DematExptionalReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DormantClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DormantClientStatics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DTS_CourierDispatch.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.AddressLabelPrinting.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ActiveClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_AgingAnalyasis.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_BranchwisePrintedBillSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ClientBulkLedger.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ClientLedgerSummaryReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ClientWiseTotalBilling.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_debitCreditNotesForClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_DetailTrailBalance.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_FA_LedgerStatement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_MIS_UnPrintedBillsSummaryReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_OffMarketTradeDetail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_OutstandingCumValuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_SummaryTrailBalance.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_UnprintedBill.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_VoucherPrinting.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Help.FRM_RPT_Inst_HighValueTransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_Inst_NRITransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_DRFInwordSlipDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_EleInstBatchDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.frm_rpt_ins_GapReportForDIsScanning.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InstructionDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InstructionInward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InwardSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_PendingFax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_PendingFax_Memo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_ScannedInwardSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_SlipConsumption.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_StockInventory.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_StockLedger.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_INV_ClientSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.RPT_INV_LostSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_IPVDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_ISINWisePledgeReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LoanAccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LoanRequestReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_MissingSignatureClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_NonBillableTransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_OVERDUE.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_PreprintedSlipbookDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_RevenueSharingReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_SegmentStatuswiseCnt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_SLIPREQUISITION.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TransactionHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_RPT_UndeliveredStatementDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.Frm_Transaction_Valuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.FRM_ValuationAboveLimit.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.GroupHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.HolidayMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.InstructionWarnings.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_AuthValueCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_BlockCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_DematInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_EarlyPayIn.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_FreezeInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_InterDP.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_LOC_Cfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_OffMkt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_ONMkt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_PledgeClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_PledgeClosureConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_PledgeConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_PledgeInitiation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_PledgeInvocation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_PledgeInvokeConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_RecoView.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_RejectionReasons.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_RematRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_Search.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_SearchTransmission.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.INST_UserInstValueCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.InwardSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.InwardSlipsHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Cdsl.ISINHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.IsinRegistrarList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.IssueSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.IssueSlipBookToClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Cdsl.JVNarrationHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.LetterBodyTemplate.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.LocationSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.LockinIdHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.LostSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.NonBillableClientMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.pledgeInitiateInstHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.pledgeInstHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.POAClientMapping_Autho.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.POAHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.POA_Mapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.POA_Search.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.RejectionReasons.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Release_Program_lock.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.RematRejectionReceipt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ReportNotes.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_BrwisechrgSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_CDSLBillSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BIL_ClientBillDetail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_ClientScheme.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_HeadwiseClientwise.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_Reconciliation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_Summary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_TransactionCount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_Verification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CDASUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_AccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_CDASClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_CLI_KYC_DUPLICATEACCTS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_Dormant_Client.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DTS_DTSReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_AccountStatusSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_CDASImportExportStaticstics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_CDASInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_DayEnd.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_DPStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_LateInstructions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_PledgeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_SEBI.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LEDGERSTAHISTORY.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_MAS_ISINList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_MAS_Settlement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_statusOfInwardRequets.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_StatementHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.RPT_BIL_DormantControlReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.AuditLogReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_AuditLog.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_FRM_RPT_FA_ClientBulkLedger.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Brwisechrgsummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummaryCD.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummaryCS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummarySC.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillHeadwiseDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseHeadwiseDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientScheme.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_HeadewiseClientwise.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Reconciliation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ServiceTax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Summary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_TransactionCount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Verification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BulkClientData.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_ClientsWithoutSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.CLS_RPT_ClientValuationAboveLmt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_AccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_AccountReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_CDASClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_LETTER_NomineeRegCncl.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_NomineeRegister.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DormantClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DormantClientStatistics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_Dormant_Client.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_AddressLabelPrint.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_BranchDematRejection.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_ClientDematRejection.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_CoveringLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_DematSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_RejectionReminder.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_UnsettledReminder.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_ActiveClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_AgingReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_AgingReportBUS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_BranchwisePrintedBillSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_ClientLedgerSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_DeactiveClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_DebitNotesReportForClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_LedgerStatement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_MIS_UnPrintedBillsSummaryReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_Un_PrintedBillsSummary_Period.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_Off_market_Trade_Detail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_OutstandingCumHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_SummaryTrailBalance.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_TotalBillForClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_Trial_det.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_UnprintedBill.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_VoucherPrinting.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_AcctSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_CDASInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DayEnd.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DPStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DRFInwordSlipDetail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_InstructionDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_InwardSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_LateInstructions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_OverDue.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_pendingfax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_pendingfax_Memo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_PledgeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_SEBI.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_SlipConsumption.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_StockInventory.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_StockLedger.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INV_ClientSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LostSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INV_SlipRequisition.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LoanAccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LoanRequestReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_MAS_ISIN.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_MAS_Settlement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_MissingSignatureCleints.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_StatementHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.RPT_DTS_AddressLabelprint.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.RPT_CLI_KYCCompliance.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.RPT_CLI_NomineeRegister.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.RPT_CLI_NomineeRgCnLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.RPT_CLI_POARegister.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.RPT_ExportType.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SetDefaultValues.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SettlementHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\CDSL.scanner.signature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SignatureFileUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\CDSL.scanner.SignatureMPOA.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SignatureUploadtoIIS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SlipBookCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SlipBookInventory.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SlipBookRequisition.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Scripts.SlipBookTransferHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.SlipUploadtoIIS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Speed_E_Clients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.StaticMasterManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.TempBOClientHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.TransferLocationSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Resources.RPT.UpdatePanDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ViewDISImage.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.viewOldCompanyNames.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ViewScannedSignature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.ViewScannedSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_Adhoc_Charge_Transactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_all_entries_voucherHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_CC_calendar.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_ClientSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_Client_Holding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_Dormant_Clients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_InwardSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_ISIN_Master.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.VIEW_POD.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.VIEW_POD_DETAILS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.View_Signature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.AuditConfiguration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.AuditLog.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.BankBranchMgmt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\xmltestbsb.WebForm1.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.BulkUserCreation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.CacheData.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.ChangePassword.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.AuditConfigurationManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.AuditLogManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.BOMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.cHolidayMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.ConnectionManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.Components.CountryMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.ISIN.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Location.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LocationManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Operation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.OperationManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.Components.PMLAManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.Report.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Role.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.RoleManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.eBOSException.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.UserLogMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.DPInfo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.UserSession.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.ConfigReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.ConfigurationMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CourierMasterHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Courier_Master.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.DebarredPanOrNameDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.DPBOSMain.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.EmailProcessManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.FranchiseCodeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmConfigNSDL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmExceptionalClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.frmFranchiseMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmImportSuspiciousEntity.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmPMLAConfigure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmPMLACountries.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmPMLADetailsOfPMLAOfficer.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.frmScanedDocImage.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.frmScanManageDocs.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.frmScanViewDoc.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmSuspiciousEntityList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.frmUNLISTOtherDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.frmViewScanedDocImage.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.frmViewUNLISTMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmWMSCustIdMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.frmYearDPHelplist.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Header.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.Home.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.ISINWarningErrorDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.LocationHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LocationManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.Login.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.OperationManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.PMLAAlertDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.PMLARejectionReasons.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CDSL.Reports.POP_RPT_Config.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.Reports.FRM_RPT_DocumentScanning.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.Reports.FRM_RPT_SMSDetailsReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.FRM_RPT_UserDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.Reports.FRM_RPT_UserMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.FRM_RPT_UserSecurity.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.Reports.FRM_RPT_USER_STATUS_HISTORY.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.Resources.RPT.CLS_RPT_USM_UserDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.CORE.Resources.RPT.CLS_RPT_USM_UserSecurity.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.RoleHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.RoleManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.UNListImport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.UserHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.UserManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Core.UserSessionManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.ZoneManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.Global.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.Components.cLadsAccount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.Components.LADSManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmHelpListLadsAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmHelpListLadsPledge.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmHelpListScrips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmLADSAcctMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmLADSDPClientMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmLADSParameters.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmLADSReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmLoanLiquidation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmLoanRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmNAVCalculator.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmScripManagement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmSynchronizeInstResponse.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.frmViewLoanRequests.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.LADS.pledgeInitiateInstHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AccountGroupHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AccountGroupMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AccountMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AccountTransferInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AccountTransmissionDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AccountTransmissionInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AcctGroupManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AuditConfiguration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AuditLog.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AuthorizeClientSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillDormancyCriteriaConfig.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillSchemeAuthoriztion.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillSchemeClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillSchemeDefination.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillSchemeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillSchemePeriodicDtls.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillSchemeSlabChargeDtls.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillSchemeTargetClientDtls.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BILL_SchemeAssign.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BILL_Scheme_Autho.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Bill_Scheme_Defination.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BlockUnusedSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BOClientHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BranchHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BranchMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BusinessDayMonitor.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ClientAccountModification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ClientAccounts.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ClientChargesBankMngr.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Scripts.ClientHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.CLI_BusinessNatureMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.CMBPHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SignatureDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AccountTransfer.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AuditConfigurationManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.AuditLogManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.InstAuthCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cAccountTransDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cAcctClosureInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cAcctTransferInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cBillManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cBillScheme.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.cBranchMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cCMPoolTransferInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cDeliveryOut.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cDematInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cDTS_Inward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cFreezeAccount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cFreezeInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cIFSCMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cInterDPTransferInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cInterSettlementTransfer.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cInwardSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cISIN.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cLoanAllowedIsin.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cLoanRepayment.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cLoanRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.CMAccount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.CorpAccount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cPldgCloseConfInst.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cPledgeClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cPledgeConfirmationInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cPledgeInitiaionInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cPledgeInvConfirmInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cPledgeInvocation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cRegistrarMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.cRematInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Components.ClientMappingDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DTSManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.eDPBOSClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.IndAccount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Instruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ScannedSlipDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.KRAManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.LoanManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.POAManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Report.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SlipBookInvDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Components.UndeliveredStatementClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Dashboard_NSDL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DataCacheCmBp.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DematRejectionReceipt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DiscountedIsinList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DISImageUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DPHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DPInfo1.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DPMRejectionReasonHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DTS_BulkInwardForClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DTS_DEMAT.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DTS_INWARD.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DTS_POD.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.DTS_RejectionReasons.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.EBrok_Hold_Block.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ExemptClientsFromGroup.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FatcaDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FA_FinancialYearMngt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FA_LockUnlock_VoucherType.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FA_Trading_Account_Master.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FA_Trading_Account_Master_History.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FA_VoucherEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FA_VoucherTypeList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FormatIdHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FranchiseRatio.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmAccountStatistics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmActionOnUndeliveredStatementEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmAdhocChargeTypeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.BillPeriodDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmBranchCodeUpdateion.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmBrokerInstructionImport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmBSDA_BulkModification1.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmBulkGroupCreation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmChequeDetailsExport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmClientFranchiseMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmClientLoanRequestProcess.aspx.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmClientSignatureDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmClientWithoutStatement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmCliNatureOfBusiness.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmCRMSearchModifiedClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmCustomerIdMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDematCheckList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDigistatementRegistration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDispatchSTRTracking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDispatchToHO.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDocumentOnHoldReasonMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDocumentRejReasonMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDTSGetBatchDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDTSGetDispatchBatchDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDTSInwardDocument.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDTSReceiptAtHO.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDTSView.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDTSViewReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmDTSViewStatusChangeDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmECSMandateRegistration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmElectronicInstructionImport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmFaxIndemnityUpdation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmFileUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmFreezeUnfreezeRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmGenerateNotice.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmInPersonVerification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmInstPurposeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmInstructionStatistics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmInterestCalculationConfig.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmIssueSlipsForRequisition.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmIssueSlipsToNewClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmKYCAccountOpening.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmKYCClientMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmKYCDispatch.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmKYCRejectionReason.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmKYCRejectionReceipt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmKYCSearchAccounts.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmLoanAllowdISINs_New.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmLoanISINMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmLoanRequestEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmLogEmail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmMarkNonBillableTxns.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmNonBillableClientModoficationMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.NonBillableISINMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmNoticeClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmOSFreezeClosureAccount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmOutstandingCumValuationReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmPMLADetailsOfPrincipalOffcr.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmPMLASuspiciousTransaction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmPOASigAcctOpening.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmRegenerateNotice.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\NSDL.scanner.frmScanner.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmSearchFreezeUnfreezeRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmSlipConfirmReceipt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmSlipReconciliation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmSlipScanning.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmSMSTemplateMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmSuspiciousTransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmSuspiciousTransConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmUndeliveredStatementTracking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmUpdateKeyValue.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmViewIPVImage.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmViewOutstandingDetailReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmViewOutstandings.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmViewOutstandingSummaryReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FrmViewUndeliveredStatementDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frmVoucherEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_AutoRefresh.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_CounterRejection.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_DescriptionByCode.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_FreezeAccount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_INST_ACCT_CLOSURE.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_INV_CreateSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_INV_IssueLocationSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_KYCComplianceDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_LoanRepayment.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_LoanRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_NSDL_POA_Client_MApping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_NSDL_View_POA_Client_MApping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_AcctsRegisteredForECS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_AMCRefund.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_AmountsDebitedThrECS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_AuditInstructionDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_AuditLog.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_BILL_DPPSBillRecovery.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_Bill_NSDLWaiver.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_BILL_ServiceTax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_BOAcctFreeze.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_BranchAudit.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_BSDA_CLIENTS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_BulkClientData.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_CLIENTS_WITHOUT_SLIPBOOKS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_CLI_BOClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_CLI_ClientPOAMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_NonCompliantPromoters.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_DematExptionalReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DormantClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DormantClientStatics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DTS_CourierDispatch.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.AddressLabelPrinting.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_DTS_OutwardDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_ExceptionalClientsReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ActiveClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_AgingAnalyasis.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_AmtDebitedToTradingAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_BranchwisePrintedBillSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ClientBulkLedger.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ClientLedgerSummaryReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ClientWiseTotalBilling.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_debitCreditNotesForClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_DetailTrailBalance.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_FA_JV_Rectification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_FA_LedgerStatement.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_MIS_UnPrintedBillsSummaryReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_OffMarketTradeDetail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_OutstandingCumValuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_SummaryTrailBalance.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_UnprintedBill.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_VoucherPrinting.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_frmLoanRequestReportNew.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_Inst_HighValueTransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_Inst_NRITransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DRFInwordSlipDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_EleInstBatchDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.frm_rpt_ins_GapReportForDIsScanning.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_InwardSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_LateInstructions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_PendingFax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_PendingFax_Memo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_PledgeConfirmations.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_PledgeInvocations.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_PreUploadInstDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_ScannedInwardSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_SlipConsumption.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_StockInventory.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_StockLedger.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_INV_ClientSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_IPVDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_ISINWisePledgeReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_KYCDocumentProcessedReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LoanAccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LoanRequestReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.RPT_LostSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_MinorNomineeAttainingMajority.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_MissingSignatureClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_NonBillableTransactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_OVERDUE.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_PayInDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_RevenueSharingReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_SegmentStatuswiseCnt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_SLIPREQUISITION.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_TransactionReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_UndeliveredStatementDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_USER_STATUS_HISTORY.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.Frm_Transaction_Valuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_ValuationAboveLimit.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_ViewPOASignDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_View_POA_Details.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.GetCMBPIDDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.GroupHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.HolidayMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\xmltestbsb.IFSCHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.IFSCMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.InstructionWarnings.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_AuthValueCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_BlockCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_CMPoolTransfer.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_DeliveryOut.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_DematInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_FreezeInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_InterDPTransfer.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_InterSettlementTransfer.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_LOC_Cfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_PledgeClosure.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_PledgeClosureConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_PledgeConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.INST_PledgeInitiation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_PledgeInvocation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_PledgeInvokeConfirmation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_PurposeMasterEntry.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_RecoView.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_RejectionReasons.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.INST_RematRequest.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_Search.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_SearchTransmission.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.INST_UserInstValueCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.InwardSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.InwardSlipsHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ISINHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.IsinRegistrarList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.IsinRegistrarListSingleSel.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.IssueSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.IssueSlipBookToClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.LetterBodyTemplate.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.LocationSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.LostSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.MarketTypeHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\scanner1.New_Signature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.NonBillableClientMarking.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.NsdlCMAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.NsdlCorpAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.NsdlInvAcct.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.pledgeClosureInstHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.pledgeInitiateInstHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.pledgeInstHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.pledgeInvConfHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.POAClientMapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.POAClientMapping_Autho.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.POAHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.POAMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.POA_Mapping.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.RegistrarMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.RejectionReasons.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ReleaseAccountTransfer.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Release_Program_lock.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.ReportNotes.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_BrwisechrgSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BIL_ClientBillDetail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_ClientScheme.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_HeadwiseClientwise.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_NSDLBillSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_Reconciliation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_Summary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_TransactionCount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_Verification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_AccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_DPMClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_CLI_KYC_DUPLICATEACCTS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_Dormant_Client.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DPMUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DTS_DTSReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DTS_IntimationLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_ExceptionalReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_AccountStatusSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DayEnd.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DPMImportExportStaticstics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DPMInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DPStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_ExceptionalTransaction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionChangeAtDpm.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionInward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionRejection.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_PledgeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_SEBI.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_StockInventory.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LEDGERSTAHISTORY.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.FRM_RPT_MAS_CCCalender.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_MAS_ISINList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_PP_SlipBookDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_statusOfInwardRequets.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TransactionReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_StatementHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.RPT_BIL_DormantControlReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.AuditLogReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_AuditLog.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Brwisechrgsummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillHeadwiseDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseHeadwiseDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientScheme.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_HeadewiseClientwise.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummaryCS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummaryNS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummarySC.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_PledgeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Reconciliation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ServiceTax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Summary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_TransactionCount.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Verification.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.CLS_RPT_ClientValuationAboveLmt.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.CLS_RPT_CLIENT_WITHOUT_SLIPBOOKS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_AccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_AccountReports.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_DPMClients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_LETTER_NomineeRegCncl.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_NomineeRegister.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DormantClientDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DormantClientStatistics.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_Dormant_Client.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_AddressLabelPrint.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_BranchDematRejection.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_ClientDematRejection.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_CourierDispatch.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_CoveringLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_DematSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_IntimationLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_RejectionReminder.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_UnsettledReminder.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_FA_DebitNotesReportForClient.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_FA_JV_Errors.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_AcctSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DayEnd.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DPMInstruction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DPStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DRFInwordSlipDetail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_InstructionDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_InwardSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_LateInstructions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_pendingfax.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_pendingfax_Memo.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_PledgeMaster.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_SEBI.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_SlipConsumption.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_StockInventory.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_StockLedger.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INV_ClientSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INV_SlipRequisition.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LoanAccountDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LoanRequestReport.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LostSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_MAS_CCCalendar.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_MAS_ISIN.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_MissingSignatureCleints.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_NOTICE_ReGeneration.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_OSDetail.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_OSSummary.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_PayInDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_StatementHolding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_StatementTransaction2.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.RPT_DTS_AddressLabelprint.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.RPT_CLI_KYCCompliance.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.RPT_CLI_NomineeRegister.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Reports.RPT_CLI_NomineeRgCnLetter.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.RPT_ExportType.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SetDefaultValues.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SettlementNoHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SignatoryHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\scanner.signature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\scanner.SignatureFileUpload.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\NSDL.SignatureMPOA.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SignatureUploadtoIIS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SlipBookCfg.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SlipBookInventory.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.SlipBookRequisition.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Scripts.SlipBookTransferHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Speed_E_Clients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.StaticMasterManager.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.TempBOClientHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.TransferLocationSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Resources.RPT.UpdatePanDetails.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ViewDISImage.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ViewKYCDocImage.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.viewOldCompanyNames.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ViewScannedSignature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ViewScannedSlip.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.ViewSignature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_Adhoc_Charge_Transactions.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_all_entries_voucherHelpList.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_BP_master.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_CC_calendar.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_ClientSlipBooks.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_Client_Holding.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Scripts.View_Corporate_Action.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_Dormant_Clients.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_DTS_Inward.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_InwardSlips.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_ISIN_Master.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.VIEW_POD.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.VIEW_POD_DETAILS.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.Scripts.View_Receipt_In.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.NSDL.View_Signature.resources
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.csproj.GenerateResource.Cache
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\eDPBOS.dll.config
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\eDPBOS.dll
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\eDPBOS.pdb
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\Microsoft.SQLServer.ManagedDTS.dll
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\Microsoft.SqlServer.DTSRuntimeWrap.dll
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\Microsoft.SqlServer.PipelineHost.dll
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\stdole.dll
+D:\DeMATrix_SVN\DeMATrix3.5 new\bin\Microsoft.SqlServer.DTSPipelineWrap.dll
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.dll
+D:\DeMATrix_SVN\DeMATrix3.5 new\obj\Debug\eDPBOS.pdb
+D:\DeMATrix4.5\DeMATrixWeb\bin\eDPBOS.dll.config
+D:\DeMATrix4.5\DeMATrixWeb\bin\eDPBOS.dll
+D:\DeMATrix4.5\DeMATrixWeb\bin\eDPBOS.pdb
+D:\DeMATrix4.5\DeMATrixWeb\bin\Microsoft.SQLServer.ManagedDTS.dll
+D:\DeMATrix4.5\DeMATrixWeb\bin\Microsoft.SqlServer.DTSRuntimeWrap.dll
+D:\DeMATrix4.5\DeMATrixWeb\bin\Microsoft.SqlServer.PipelineHost.dll
+D:\DeMATrix4.5\DeMATrixWeb\bin\stdole.dll
+D:\DeMATrix4.5\DeMATrixWeb\bin\Microsoft.SqlServer.DTSPipelineWrap.dll
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.csproj.ResolveComReference.cache
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AccountGroupHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AccountGroupMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AccountMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AccountTransmissionDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AccountTransmissionInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AcctGroupManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AuditConfiguration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AuditLog.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AuthorizeClientSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BankHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillDormancyCriteriaConfig.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillSchemeAuthoriztion.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillSchemeClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillSchemeDefination.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillSchemeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillSchemePeriodicDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillSchemeSlabChargeDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillSchemeTargetClientDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BILL_SchemeAssign.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BILL_Scheme_Autho.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Bill_Scheme_Defination.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BlockUnusedSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BOClientHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BranchHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BranchMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BusinessDayMonitor.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ClientAccountModification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ClientChargesBankMngr.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ClientHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CLI_CMAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CLI_CorpAcct_MPOA.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CLI_Search.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CLI_SimpleAcct_MPOA.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ClosureRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CMMasterHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SignatureDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AuditConfigurationManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.AuditLogManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.InstAuthCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cAccountTransDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cBillManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cBranchMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cClientAccountModification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cCMMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cDematInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Components.cDPMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.TDS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CDSLCMAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CDSLComponent.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CDSLCorpAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CDSLIndivNonIndivPOA.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.TDS1.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CDSLSimpleAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cDTS_Inward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cEarlyPayinInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cFreezeAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cFreezeInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cInterDepositoryInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cInwardSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.cISIN.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cLoanAllowedIsin.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cLoanRepayment.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cLoanRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cOffMarketInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cOldCompanyNames.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cOnMarketInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cPldgCloseConfInst.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cPledgeClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cPledgeConfirmationInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cPledgeInitiaionInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cPledgeInvConfirmInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cPledgeInvocation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.cSettlement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Components.cSlipBookRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Components.ClientMappingDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DTSManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cVoucher.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Instruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ScannedSlipDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.LoanManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Report.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.cSlipBookRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Components.UndeliveredStatementClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Dashboard_CDSL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DematRejectionReceipt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DiscountedIsinList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DISImageUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DPInfo1.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DPMasterHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DPMRejectionReasonHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DTS_DEMAT.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.DTS_POD.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.EBrok_Hold_Block.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ExchangeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ExemptClientsFromGroup.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FatcaDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FA_AccOrGrpHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FA_FinancialYearMngt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FA_LockUnlock_VoucherType.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FA_Trading_Account_Master.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FA_VoucherEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FA_VoucherTypeList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FormatIdHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FranchiseCodeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FranchiseRatio.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FrmActionOnUndeliveredStatementEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmAdhocChargeTypeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.BillPeriodDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmBranchCodeUpdateion.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmBranchZoneMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmBrokerInstructionImport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmBulkGroupCreation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmChequeDetailsExport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmClientFranchiseMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmClientWithoutStatement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmCRMSearchModifiedClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmDigistatementRegistration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmDispatchSTRTracking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmECSMandateRegistration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmElectronicInstructionImport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmElectronicInstructionSearch.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmFaxIndemnityUpdation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmFileUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmFranchiseMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmInPersonVerification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmInstPurposeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmInstructionStatistics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmIssueSlipsForRequisition.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmIssueSlipsToNewClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmJVNarrationeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmLoanISINMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmMarkNonBillableTxns.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FrmNonBillableClientModoficationMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.NonBillableISINMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmOutstandingCumValuationReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FrmRPT_POAClientMappingDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\CDSL.scanner.frmScanner.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmSlipReconciliation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmSlipScanning.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmSlipsConfirmReceipt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CSDL.frmSMSTemplateMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmSuspiciousTransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmSuspiciousTransConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FrmUndeliveredStatementTracking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmViewIPVImage.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FrmViewUndeliveredStatementDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frmVoucherEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FrmZoneHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_CounterRejection.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_DescriptionByCode.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_DTS_Inward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_FREEZEACCT.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_KYCComplianceDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_LoanRepayment.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_LoanRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_AcctsRegisteredForECS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_AMCRefund.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_AmountsDebitedThrECS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_AuditLog.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_Bill_DiscountSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_BILL_DPPSBillRecovery.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_BILL_ServiceTax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_BranchAudit.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_BSDA_CLIENTS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_BulkClientData.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_ClientsWithoutSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_CLI_BOClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_CLI_ClientPOAMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_DematExptionalReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DormantClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DormantClientStatics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DTS_CourierDispatch.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.AddressLabelPrinting.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ActiveClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_AgingAnalyasis.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_BranchwisePrintedBillSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ClientBulkLedger.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ClientLedgerSummaryReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_ClientWiseTotalBilling.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_debitCreditNotesForClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_DetailTrailBalance.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_FA_LedgerStatement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_MIS_UnPrintedBillsSummaryReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_OffMarketTradeDetail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_OutstandingCumValuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_SummaryTrailBalance.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_UnprintedBill.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_FA_VoucherPrinting.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Help.FRM_RPT_Inst_HighValueTransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_Inst_NRITransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_DRFInwordSlipDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_EleInstBatchDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.frm_rpt_ins_GapReportForDIsScanning.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InstructionDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InstructionInward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InwardSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_PendingFax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_PendingFax_Memo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_INS_ScannedInwardSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_SlipConsumption.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_StockInventory.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_StockLedger.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_INV_ClientSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.RPT_INV_LostSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_IPVDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_ISINWisePledgeReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LoanAccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LoanRequestReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_MissingSignatureClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_MIS_DigitalStatementClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_NonBillableTransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_OVERDUE.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_PreprintedSlipbookDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_RevenueSharingReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_SegmentStatuswiseCnt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_SLIPREQUISITION.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TransactionHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_RPT_UndeliveredStatementDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.Frm_Transaction_Valuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.FRM_ValuationAboveLimit.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.GroupHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.HolidayMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.InstructionWarnings.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_AuthValueCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_BlockCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_DematInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_EarlyPayIn.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_FreezeInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_InterDP.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_LOC_Cfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_OffMkt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_ONMkt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_PledgeClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_PledgeClosureConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_PledgeConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_PledgeInitiation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_PledgeInvocation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_PledgeInvokeConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_RecoView.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_RejectionReasons.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_RematRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_Search.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_SearchTransmission.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.INST_UserInstValueCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.InwardSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.InwardSlipsHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Cdsl.ISINHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.IsinRegistrarList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.IssueSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.IssueSlipBookToClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Cdsl.JVNarrationHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.LetterBodyTemplate.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.LocationSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.LockinIdHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.LostSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.NonBillableClientMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.pledgeInitiateInstHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.pledgeInstHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.POAClientMapping_Autho.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.POAHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.POA_Mapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.POA_Search.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.RejectionReasons.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Release_Program_lock.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.RematRejectionReceipt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ReportNotes.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_BrwisechrgSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_CDSLBillSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BIL_ClientBillDetail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_ClientScheme.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_HeadwiseClientwise.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_Reconciliation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_Summary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_TransactionCount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_Verification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CDASUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_AccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_CDASClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_CLI_KYC_DUPLICATEACCTS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_Dormant_Client.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_DTS_DTSReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_AccountStatusSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_CDASImportExportStaticstics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_CDASInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_DayEnd.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_DPStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_LateInstructions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_INS_PledgeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_BILL_SEBI.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_LEDGERSTAHISTORY.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_MAS_ISINList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_MAS_Settlement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_statusOfInwardRequets.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_StatementHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.FRM_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.RPT_BIL_DormantControlReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.AuditLogReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_AuditLog.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_FRM_RPT_FA_ClientBulkLedger.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Brwisechrgsummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummaryCD.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummaryCS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_CDSLBillSummarySC.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillHeadwiseDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseHeadwiseDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ClientScheme.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_HeadewiseClientwise.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Reconciliation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_ServiceTax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Summary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_TransactionCount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BILL_Verification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_BulkClientData.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_ClientsWithoutSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.CLS_RPT_ClientValuationAboveLmt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_AccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_AccountReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_CDASClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_LETTER_NomineeRegCncl.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_NomineeRegister.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DormantClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DormantClientStatistics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_Dormant_Client.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_AddressLabelPrint.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_BranchDematRejection.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_ClientDematRejection.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_CoveringLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_DematSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_RejectionReminder.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_DTS_UnsettledReminder.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_ActiveClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_AgingReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_AgingReportBUS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_BranchwisePrintedBillSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_ClientLedgerSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_DeactiveClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_DebitNotesReportForClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_LedgerStatement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_MIS_UnPrintedBillsSummaryReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_Un_PrintedBillsSummary_Period.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_Off_market_Trade_Detail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_OutstandingCumHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_SummaryTrailBalance.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_TotalBillForClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_Trial_det.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_UnprintedBill.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_FA_VoucherPrinting.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_AcctSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_CDASInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DayEnd.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DPStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_DRFInwordSlipDetail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_InstructionDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_InwardSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_LateInstructions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_OverDue.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_pendingfax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_pendingfax_Memo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_PledgeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_SEBI.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_SlipConsumption.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_StockInventory.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INS_StockLedger.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INV_ClientSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LostSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_INV_SlipRequisition.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LoanAccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LoanRequestReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_MAS_ISIN.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_MAS_Settlement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_MissingSignatureCleints.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_StatementHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.CLS_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.RPT_DTS_AddressLabelprint.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.RPT_CLI_KYCCompliance.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.RPT_CLI_NomineeRegister.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.RPT_CLI_NomineeRgCnLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.RPT_CLI_POARegister.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.RPT_ExportType.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SetDefaultValues.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SettlementHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\CDSL.scanner.signature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SignatureFileUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\CDSL.scanner.SignatureMPOA.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SignatureUploadtoIIS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SlipBookCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SlipBookInventory.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SlipBookRequisition.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Scripts.SlipBookTransferHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.SlipUploadtoIIS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Speed_E_Clients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.StaticMasterManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.TempBOClientHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.TransferLocationSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Resources.RPT.UpdatePanDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ViewDISImage.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.viewOldCompanyNames.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ViewScannedSignature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.ViewScannedSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_Adhoc_Charge_Transactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_all_entries_voucherHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_CC_calendar.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_ClientSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_Client_Holding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_Dormant_Clients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_InwardSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_ISIN_Master.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.VIEW_POD.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.VIEW_POD_DETAILS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.View_Signature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.AuditConfiguration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.AuditLog.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.BankBranchMgmt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\xmltestbsb.WebForm1.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.BulkUserCreation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.CacheData.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.ChangePassword.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.AuditConfigurationManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.AuditLogManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.BOMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.cHolidayMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.ConnectionManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.Components.CountryMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.ISIN.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Location.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LocationManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Operation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.OperationManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.Components.PMLAManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.Report.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Role.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.RoleManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.eBOSException.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.UserLogMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.DPInfo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.UserSession.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.ConfigReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.ConfigurationMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CourierMasterHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Courier_Master.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.DebarredPanOrNameDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.DPBOSMain.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.EmailProcessManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.FranchiseCodeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmConfigNSDL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmExceptionalClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.frmFranchiseMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmImportSuspiciousEntity.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmPMLAConfigure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmPMLACountries.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmPMLADetailsOfPMLAOfficer.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.frmScanedDocImage.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.frmScanManageDocs.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.frmScanViewDoc.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmSuspiciousEntityList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.frmUNLISTOtherDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.frmViewScanedDocImage.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.frmViewUNLISTMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmWMSCustIdMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.frmYearDPHelplist.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Header.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.Home.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.ISINWarningErrorDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.LocationHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LocationManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.Login.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.OperationManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.PMLAAlertDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.PMLARejectionReasons.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CDSL.Reports.POP_RPT_Config.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.Reports.FRM_RPT_DocumentScanning.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.Reports.FRM_RPT_SMSDetailsReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.FRM_RPT_UserDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.Reports.FRM_RPT_UserMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.FRM_RPT_UserSecurity.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.Reports.FRM_RPT_USER_STATUS_HISTORY.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.Resources.RPT.CLS_RPT_USM_UserDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.CORE.Resources.RPT.CLS_RPT_USM_UserSecurity.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.RoleHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.RoleManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.UNListImport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.UserHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.UserManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Core.UserSessionManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.ZoneManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.Global.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.Components.cLadsAccount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.Components.LADSManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmHelpListLadsAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmHelpListLadsPledge.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmHelpListScrips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmLADSAcctMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmLADSDPClientMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmLADSParameters.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmLADSReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmLoanLiquidation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmLoanRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmNAVCalculator.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmScripManagement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmSynchronizeInstResponse.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.frmViewLoanRequests.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.LADS.pledgeInitiateInstHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AccountGroupHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AccountGroupMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AccountMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AccountTransferInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AccountTransmissionDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AccountTransmissionInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AcctGroupManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AuditConfiguration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AuditLog.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AuthorizeClientSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillDormancyCriteriaConfig.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillSchemeAuthoriztion.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillSchemeClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillSchemeDefination.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillSchemeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillSchemePeriodicDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillSchemeSlabChargeDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillSchemeTargetClientDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BILL_SchemeAssign.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BILL_Scheme_Autho.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Bill_Scheme_Defination.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BlockUnusedSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BOClientHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BranchHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BranchMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BulkKYCRefUpdation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BusinessDayMonitor.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ClientAccountModification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ClientAccounts.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ClientChargesBankMngr.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Scripts.ClientHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.CLI_BusinessNatureMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.CMBPHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SignatureDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AccountTransfer.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AuditConfigurationManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.AuditLogManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.InstAuthCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cAccountTransDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cAcctClosureInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cAcctTransferInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cBillManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cBillScheme.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.cBranchMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cCMPoolTransferInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cDeliveryOut.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cDematInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cDTS_Inward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cFreezeAccount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cFreezeInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cIFSCMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cInterDPTransferInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cInterSettlementTransfer.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cInwardSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cISIN.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cLoanAllowedIsin.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cLoanRepayment.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cLoanRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.CMAccount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.CorpAccount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cPldgCloseConfInst.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cPledgeClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cPledgeConfirmationInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cPledgeInitiaionInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cPledgeInvConfirmInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cPledgeInvocation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cRegistrarMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.cRematInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Components.ClientMappingDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DTSManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.eDPBOSClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.IndAccount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Instruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ScannedSlipDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.KRAManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.LoanManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.POAManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Report.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SlipBookInvDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Components.UndeliveredStatementClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Dashboard_NSDL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DataCacheCmBp.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DematRejectionReceipt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DiscountedIsinList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DISImageUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DPHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DPInfo1.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DPMRejectionReasonHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DTS_BulkInwardForClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DTS_DEMAT.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DTS_INWARD.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DTS_POD.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.DTS_RejectionReasons.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.EBrok_Hold_Block.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ExemptClientsFromGroup.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FatcaDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FA_FinancialYearMngt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FA_LockUnlock_VoucherType.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FA_Trading_Account_Master.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FA_Trading_Account_Master_History.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FA_VoucherEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FA_VoucherTypeList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FormatIdHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FranchiseRatio.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmAccountStatistics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmActionOnUndeliveredStatementEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmAdhocChargeTypeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.BillPeriodDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmBranchCodeUpdateion.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmBrokerInstructionImport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmBSDA_BulkModification1.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmBulkGroupCreation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmChequeDetailsExport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmClientFranchiseMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmClientLoanRequestProcess.aspx.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmClientSignatureDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmClientWithoutStatement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmCliNatureOfBusiness.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmCRMSearchModifiedClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmCustomerIdMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDematCheckList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDigistatementRegistration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDispatchSTRTracking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDispatchToHO.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDocumentOnHoldReasonMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDocumentRejReasonMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDTSGetBatchDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDTSGetDispatchBatchDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDTSInwardDocument.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDTSReceiptAtHO.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDTSView.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDTSViewReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmDTSViewStatusChangeDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmECSMandateRegistration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmElectronicInstructionImport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmFaxIndemnityUpdation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmFileUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmFreezeUnfreezeRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmGenerateNotice.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmInPersonVerification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmInstPurposeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmInstructionStatistics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmInterestCalculationConfig.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmIssueSlipsForRequisition.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmIssueSlipsToNewClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmKYCAccountOpening.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmKYCClientMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmKYCDispatch.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmKYCRejectionReason.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmKYCRejectionReceipt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmKYCSearchAccounts.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmLoanAllowdISINs_New.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmLoanISINMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmLoanRequestEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmLogEmail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmMarkNonBillableTxns.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmNonBillableClientModoficationMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.NonBillableISINMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmNoticeClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmOSFreezeClosureAccount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmOutstandingCumValuationReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmPMLADetailsOfPrincipalOffcr.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmPMLASuspiciousTransaction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmPOASigAcctOpening.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmRegenerateNotice.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmRPT_POAClientMappingDtls.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\NSDL.scanner.frmScanner.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmSearchFreezeUnfreezeRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmSlipConfirmReceipt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmSlipReconciliation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmSlipScanning.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmSMSTemplateMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmSpeedeInstructionImport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmSuspiciousTransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmSuspiciousTransConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmUndeliveredStatementTracking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmUpdateKeyValue.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmViewIPVImage.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmViewOutstandingDetailReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmViewOutstandings.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmViewOutstandingSummaryReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FrmViewUndeliveredStatementDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frmVoucherEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_AutoRefresh.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_CounterRejection.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_DescriptionByCode.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_FreezeAccount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_INST_ACCT_CLOSURE.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_INV_CreateSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_INV_IssueLocationSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_KYCComplianceDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_LoanRepayment.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_LoanRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_NSDL_POA_Client_MApping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_NSDL_View_POA_Client_MApping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_AcctsRegisteredForECS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_AMCRefund.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_AmountsDebitedThrECS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_AuditInstructionDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_AuditLog.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_BILL_DPPSBillRecovery.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_Bill_NSDLWaiver.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_BILL_ServiceTax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_BOAcctFreeze.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_BranchAudit.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_BSDA_CLIENTS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_BulkClientData.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_CLIENTS_WITHOUT_SLIPBOOKS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_CLI_BOClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_CLI_ClientPOAMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_NonCompliantPromoters.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_DematExptionalReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DormantClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DormantClientStatics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DTS_CourierDispatch.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.AddressLabelPrinting.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_DTS_OutwardDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_ExceptionalClientsReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ActiveClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_AgingAnalyasis.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_AmtDebitedToTradingAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_BranchwisePrintedBillSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ClientBulkLedger.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ClientLedgerSummaryReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_ClientWiseTotalBilling.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_debitCreditNotesForClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_DetailTrailBalance.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_FA_JV_Rectification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_FA_LedgerStatement.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_MIS_UnPrintedBillsSummaryReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_OffMarketTradeDetail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_OutstandingCumValuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_SummaryTrailBalance.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_UnprintedBill.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_FA_VoucherPrinting.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_frmLoanRequestReportNew.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_frmViewapplicableloanamount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_Inst_HighValueTransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_Inst_NRITransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_DigisignDoubleAutho.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DRFInwordSlipDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_EleInstBatchDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.frm_rpt_ins_GapReportForDIsScanning.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_InwardSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_LateInstructions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_PendingFax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_PendingFax_Memo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_PledgeConfirmations.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_PledgeInvocations.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_PreUploadInstDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_ScannedInwardSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_SlipConsumption.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INS_StockInventory.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_StockLedger.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_INV_ClientSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_IPVDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_ISINWisePledgeReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_KYCCompliedReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_KYCDocumentProcessedReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LoanAccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LoanRequestReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.RPT_LostSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_MinorNomineeAttainingMajority.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_MissingSignatureClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_MIS_DigitalStatementClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_NonBillableTransactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_OVERDUE.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_PayInDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_RevenueSharingReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_SegmentStatuswiseCnt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_SLIPREQUISITION.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_TransactionReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_UndeliveredStatementDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_USER_STATUS_HISTORY.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.Frm_Transaction_Valuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_ValuationAboveLimit.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_ViewPOASignDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_View_POA_Details.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.GetCMBPIDDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.GroupHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.HolidayMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\xmltestbsb.IFSCHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.IFSCMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.InstructionWarnings.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_AuthValueCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_BlockCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_CMPoolTransfer.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_DeliveryOut.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_DematInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_FreezeInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_InterDPTransfer.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_InterSettlementTransfer.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_LOC_Cfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_PledgeClosure.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_PledgeClosureConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_PledgeConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.INST_PledgeInitiation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_PledgeInvocation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_PledgeInvokeConfirmation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_PurposeMasterEntry.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_RecoView.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_RejectionReasons.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.INST_RematRequest.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_Search.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_SearchTransmission.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.INST_UserInstValueCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.InwardSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.InwardSlipsHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ISINHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.IsinRegistrarList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.IsinRegistrarListSingleSel.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.IssueSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.IssueSlipBookToClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.LetterBodyTemplate.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.LocationSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.LostSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.MarketTypeHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\scanner1.New_Signature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.NonBillableClientMarking.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.NsdlCMAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.NsdlCorpAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.NsdlInvAcct.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.pledgeClosureInstHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.pledgeInitiateInstHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.pledgeInstHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.pledgeInvConfHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.POAClientMapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.POAClientMapping_Autho.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.POAHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.POAMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.POA_Mapping.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.RegistrarMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.RejectionReasons.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ReleaseAccountTransfer.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Release_Program_lock.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.ReportNotes.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_BrwisechrgSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BIL_ClientBillDetail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_ClientScheme.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_HeadwiseClientwise.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_NSDLBillSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_Reconciliation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_Summary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_TransactionCount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_Verification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_AccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_DPMClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_CLI_KYC_DUPLICATEACCTS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_Dormant_Client.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DPMUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DTS_DTSReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_DTS_IntimationLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_ExceptionalReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_AccountStatusSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DayEnd.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DPMImportExportStaticstics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DPMInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_DPStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_ExceptionalTransaction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionChangeAtDpm.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionInward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionRejection.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_PledgeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_BILL_SEBI.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_INS_StockInventory.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_LEDGERSTAHISTORY.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.FRM_RPT_MAS_CCCalender.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_MAS_ISINList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_PP_SlipBookDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_statusOfInwardRequets.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TransactionReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_StatementHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.FRM_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.RPT_BIL_DormantControlReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.AuditLogReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_AuditLog.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Brwisechrgsummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillHeadwiseDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientBillwiseHeadwiseDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ClientScheme.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_FranchiseSharing.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_HeadewiseClientwise.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummaryCS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummaryNS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_NSDLBillSummarySC.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_PledgeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Reconciliation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_ServiceTax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Summary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_TransactionCount.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_BILL_Verification.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.CLS_RPT_ClientValuationAboveLmt.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.CLS_RPT_CLIENT_WITHOUT_SLIPBOOKS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_AccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_AccountReports.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_BranchwiseCustomerList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_ClientRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_ClosedAccountList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_DPMClients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_INWARD_ACCT.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_LETTER_NomineeRegCncl.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_MissingAccountDocs.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_NomineeRegister.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_CLI_WelcomeLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DormantClientDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DormantClientStatistics.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_Dormant_Client.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_AddressLabelPrint.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_BranchDematRejection.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_ClientDematRejection.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_CourierDispatch.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_CoveringLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_DematSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_IntimationLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_RejectionReminder.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_DTS_UnsettledReminder.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_FA_DebitNotesReportForClient.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_FA_JV_Errors.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_AcctSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DayEnd.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DPMInstruction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DPStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DRFInwardOutward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_DRFInwordSlipDetail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_InstructionDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_InstructionRejectionMemo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_InwardSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_LateInstructions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_pendingfax.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_pendingfax_Memo.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_PledgeMaster.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_SEBI.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_SlipConsumption.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_StockInventory.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INS_StockLedger.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INV_ClientSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_INV_SlipRequisition.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LoanAccountDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LoanPledgeUnpledgeStatus.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LoanRequestReport.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LOG_PROCESSDETAIL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_LostSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_MAS_CCCalendar.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_MAS_ISIN.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_MissingSignatureCleints.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_NOTICE_ReGeneration.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_OSDetail.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_OSSummary.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_PayInDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_SERVICETAX_DIFF.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_CUM_BILL.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_HoldingValuation.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_StatementHolding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_StatementTransaction.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.CLS_RPT_TRN_StatementTransaction2.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.RPT_DTS_AddressLabelprint.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.RPT_CLI_KYCCompliance.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.RPT_CLI_NomineeRegister.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Reports.RPT_CLI_NomineeRgCnLetter.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.RPT_ExportType.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SetDefaultValues.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SettlementNoHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SignatoryHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\scanner.signature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\scanner.SignatureFileUpload.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\NSDL.SignatureMPOA.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SignatureUploadtoIIS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SlipBookCfg.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SlipBookInventory.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.SlipBookRequisition.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Scripts.SlipBookTransferHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Speed_E_Clients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.StaticMasterManager.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.TempBOClientHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.TransferLocationSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Resources.RPT.UpdatePanDetails.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ViewDISImage.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ViewKYCDocImage.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.viewOldCompanyNames.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ViewScannedSignature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ViewScannedSlip.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.ViewSignature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_Adhoc_Charge_Transactions.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_all_entries_voucherHelpList.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_BP_master.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_CC_calendar.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_ClientSlipBooks.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_Client_Holding.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Scripts.View_Corporate_Action.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_Dormant_Clients.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_DTS_Inward.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_InwardSlips.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_ISIN_Master.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.VIEW_POD.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.VIEW_POD_DETAILS.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.Scripts.View_Receipt_In.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.NSDL.View_Signature.resources
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.csproj.GenerateResource.Cache
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.dll
+D:\DeMATrix4.5\DeMATrixWeb\obj\Debug\eDPBOS.pdb

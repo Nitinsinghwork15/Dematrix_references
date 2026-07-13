@@ -1,0 +1,40 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<TITLE></TITLE>
+		<LINK rel="stylesheet" type="text/css" href="css/eDPBOSS.css">
+			<META NAME="GENERATOR" Content="Microsoft Visual Studio 7.0">
+			<script id="clientEventHandlersJS" language="javascript">
+<!--
+function cmd_DisplayErrDialog_onclick(){
+//var errDlg = parent.frames("main").errorDialog;
+var errDlg = parent.frames("main").Tblerror ;
+if (errDlg.style.visibility == "hidden")
+	errDlg.style.visibility = "visible";
+else	
+	errDlg.style.visibility = "hidden";
+
+}
+
+function body_onload()
+{
+	setTimeout('getVersionInfo()',500);
+}
+function getVersionInfo()
+{
+	var mVersionNo = parent.frames("Header").document.all("hdnVersionNo").value;
+	var mVersionDetails = mVersionNo.split('.');
+	document.all("spnVersionNo").innerText = mVersionNo;//mVersionDetails[0]+"."+mVersionDetails[1];
+	document.all("spnVersionNo").title = mVersionNo;
+}
+
+//-->
+			</script>
+	</HEAD>
+	<BODY class="BodyColoured" topmargin="0" leftmargin="0" tabindex="-1" onload="body_onload()">
+		<P><FONT face="Verdana" color="#ffffff" size="1">Version:
+				<span id="spnVersionNo"></span></FONT>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<FONT face="Verdana" color="#ffffff" size="1"><U>© 
+					2013-14 Winsoft Technologies (India) Pvt. Ltd. All rights reserved.</U></FONT>
+		</P>
+	</BODY>
+</HTML>

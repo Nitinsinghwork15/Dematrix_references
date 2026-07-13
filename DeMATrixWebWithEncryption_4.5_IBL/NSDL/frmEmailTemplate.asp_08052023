@@ -1,0 +1,137 @@
+﻿<%@ Page Language="C#" CodeBehind="frmEmailTemplate.aspx.cs" ValidateRequest="false" AutoEventWireup="false" Inherits="eDPBOS.NSDL.frmEmailTemplate" %>
+
+<%--ValidateRequest="false"--%>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <style>
+        #narrow {
+            width: 30%;
+            float: left;
+            position: absolute;
+        }
+        .parent
+        {
+            background-color:aliceblue;
+        }
+        .buttons {
+            width: 75px;
+            margin-top: 25px;
+            margin-right: 10px;
+            margin-bottom: 25px;
+        }
+
+        #wide {
+            flex: 1;
+            width: 70%;
+            float: right;
+        }
+
+        .heading {
+           
+    border-bottom: 1px solid black;
+    padding-bottom: 1rem;
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    color: darkblue;
+    background-color: aliceblue;
+    margin-bottom:11px;
+}
+
+        
+
+        .label-sty {
+            font-size:16px;
+        }
+    </style>
+
+</head>
+<body style="background-color: aliceBlue">
+    <form id="form1" runat="server">
+      
+            <div class="parent">
+                <div class="heading"><span>Email Body Templates</span></div>
+                <div id="narrow">
+                    <asp:Label ID="lblMessage" runat="server" Width="476px" ForeColor="#C00000"></asp:Label>
+
+                   <asp:Label ID="Label5" runat="server" Text="Available Templates" class="label-sty"></asp:Label>
+
+                    <asp:ListBox ID="lstTemplates" runat="server" Height="238px" Width="298px" AutoPostBack="true"></asp:ListBox>
+
+                    <p>
+
+                     <asp:Label ID="label6" runat="server" Text="Column Tags"  class="label-sty"></asp:Label><br />
+
+
+                    </p>
+                    
+                    <asp:ListBox ID="lstTemplateFields" runat="server" Height="217px" Width="305px"></asp:ListBox>
+                    <asp:Button ID="cmdRight1" Style="position: absolute" runat="server" Text=">>" />
+                </div>
+
+                <div id="wide">
+
+                        <asp:Label ID="Label1" runat="server" Text="MessageDetails"  class="label-sty"></asp:Label>
+
+
+
+                    <table id="Table2" cellspacing="0" cellpadding="0" width="100%" border="0">
+                        <tr>
+                            <td style="height: 24px">&nbsp;<b><asp:Label ID="Label2" runat="server" Text="TemplateName"></asp:Label></b></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <asp:TextBox ID="txtTemplateName" runat="server" Width="319px"></asp:TextBox></td>
+                        </tr>
+
+
+                        <td>
+                            
+                            <tr>
+                                <td>
+                                    
+                                        <asp:Label ID="Label3" runat="server" Text="Subject"  class="label-sty"></asp:Label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:TextBox ID="txtSubject" runat="server" Width="319px"></asp:TextBox>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <asp:TextBox ID="txtBodyText" runat="server" TextMode="MultiLine" Height="350px" Width="620px"></asp:TextBox>
+
+
+                                </td>
+                            </tr>
+                            <%-- </TABLE>--%>
+                        </td>
+
+
+                    </table>
+
+
+                    <asp:Button class="buttons" ID="cmdnew" runat="server" Text="New" />
+
+
+                    <asp:Button ID="cmdSave" class="buttons" runat="server" Text="Update" />
+
+
+                    <asp:Button ID="cmdDelete" class="buttons" runat="server" Text="Delete" />
+
+                   <%-- <asp:Button ID="cmdClose" class="buttons" runat="server" Text="Close" />--%>
+
+
+
+                </div>
+            </div>
+
+        
+    </form>
+</body>
+</html>

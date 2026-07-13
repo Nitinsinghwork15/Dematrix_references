@@ -1,0 +1,87 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html>
+	<head>
+		<title>View Signatures</title>
+		<meta name="GENERATOR" content="Microsoft Visual Studio .NET 7.1">
+		<meta name="ProgId" content="VisualStudio.HTML">
+		<meta name="Originator" content="Microsoft Visual Studio .NET 7.1">
+		<meta content="Microsoft Visual Studio 7.0" name="GENERATOR">
+		<meta content="C#" name="CODE_LANGUAGE">
+		<meta content="JavaScript" name="vs_defaultClientScript">
+		<meta content="http://schemas.microsoft.com/intellisense/ie5" name="vs_targetSchema">
+		<LINK href="css/eDPBOSS.css" type="text/css" rel="stylesheet">
+		<LINK href="css/menu.css" type="text/css" rel="stylesheet">
+		<LINK href="css/tabsheet.css" type="text/css" rel="stylesheet">
+		<SCRIPT language="Javascript" src="../core/scripts/menu.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../core/scripts/util.js"></SCRIPT>
+		<SCRIPT language="Javascript" src="../NSDL/scripts/Singature.js"></SCRIPT>
+		<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+		<meta content="Microsoft FrontPage 4.0" name="GENERATOR">
+		<meta content="FrontPage.Editor.Document" name="ProgId">
+		<script>
+		function body_onload()
+		{
+			document.all("cmdOK").focus();
+			var oArgrequest = window.dialogArguments;		
+			if (oArgrequest != null && typeof(oArgrequest) != "undefined" && typeof(oArgrequest) != "unknown")	
+			{
+				var ClientId ="";
+				var AcctId="";
+				ClientId  = oArgrequest.ClientId;
+				AcctId  = oArgrequest.AcctId;
+				//alert("ClientId is: "+ClientId+ " AcctId is : "+AcctId);
+				getSignature(AcctId,ClientId);
+				
+			}
+		}
+		function getSignature(AcctId,ClientId)
+		{
+			
+			if(AcctId=='' && ClientId=='')
+			{
+				alert('Either account id or client id is missing');
+				return ;
+			}
+			
+		/// Changed to show MPOA Signatures.
+			document.all("iFrmClientSignature").src="../NSDL/SignatureMPOA.aspx?reqId=GET&SIGTYPE=CLIENT&TYPE=TIFF&ACCT_ID="+AcctId +"&ClientId=" + ClientId;		
+			document.all("iFrmPOASignature").src="../NSDL/SignatureMPOA.aspx?reqId=GET&SIGTYPE=POA&TYPE=TIFF&ACCT_ID="+AcctId +"&ClientId=" + ClientId;
+			document.all("iFrmClientDetails").src="../NSDL/frmClientSignatureDetails.aspx?ClientId=" + ClientId;
+			
+			//document.all("iFrmClientSignature").src="../NSDL/ViewSignature.aspx?reqId=GET&SIGTYPE=CLIENT&TYPE=TIFF&ACCT_ID="+AcctId +"&ClientId=" + ClientId;			
+			//document.all("iFrmPOASignature").src="../NSDL/ViewSignature.aspx?reqId=GET&SIGTYPE=POA&TYPE=TIFF&ACCT_ID="+AcctId +"&ClientId=" + ClientId;					
+			//document.all("frmClientSignature").src="../NSDL/ViewScannedSignature.aspx?reqId=VIEW&SIGTYPE=CLIENT&ACCT_ID="+AcctId +"&ClientId=" + ClientId;			
+		}
+		
+		
+		
+		</script>
+	</head>
+	<body onload="body_onload()">
+		<table ID="tblSignatures" width="100%">
+			<tr>
+				<td width="50%"><strong>CLIENT SIGNATURE</strong></td>
+				<TD width="50%"><STRONG>POA Signature</STRONG></TD>
+			</tr>
+			<tr>
+				<td style="WIDTH:50%;HEIGHT:85.41%"><iframe id="iFrmClientSignature" style="WIDTH:100%; HEIGHT:338px"></iframe>
+				</td>
+				<TD style="WIDTH:50%;HEIGHT:85.41%">
+					<IFRAME id="iFrmPoaSignature" style="WIDTH:100%; HEIGHT:338px"></IFRAME>
+				</TD>
+			</tr>
+			<tr>
+				<td colspan="2" style="HEIGHT: 1px"></td>
+			</tr>
+			<tr>
+				<td colspan="2"><IFRAME id="iFrmClientDetails" style="WIDTH: 100%; HEIGHT: 184px"></IFRAME>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="2" align="center">
+					<INPUT class="inputButton" id="cmdOK" style="WIDTH: 80px; HEIGHT: 20px" accessKey="k" onclick="window.close()"
+						type="button" value="Ok" name="cmdOK"></td>
+			</tr>
+		</table>
+	</body>
+</html>

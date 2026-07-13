@@ -1,0 +1,89 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" >
+<HTML>
+	<HEAD>
+		<TITLE></TITLE>
+		<LINK href="css/menu.css" type="text/css" rel="stylesheet">
+			<LINK href="css/tabsheet.css" type="text/css" rel="stylesheet">
+				<LINK href="css/eDPBOSS.css" type="text/css" rel="stylesheet">
+					<SCRIPT language="Javascript" src="../core/scripts/menu.js"></SCRIPT>
+					<SCRIPT language="Javascript" src="../core/scripts/util.js"></SCRIPT>
+					<META NAME="GENERATOR" Content="Microsoft Visual Studio 7.0">
+					<script id="clientEventHandlersJS" language="javascript">
+<!--
+var retVal = new Object();
+function cmdOk_onclick() 
+{
+	retVal.Note1 = document.all("txtNote1").value;
+	retVal.Note2 = document.all("txtNote2").value;
+	retVal.Note3 = document.all("txtNote3").value;
+	retVal.Note4 = document.all("txtNote4").value;		
+	window.close(); 		
+}
+function window_onunload() 
+{
+	retVal.Note1 = document.all("txtNote1").value;
+	retVal.Note2 = document.all("txtNote2").value;
+	retVal.Note3 = document.all("txtNote3").value;
+	retVal.Note4 = document.all("txtNote4").value;
+    window.returnValue = retVal;
+    return true;    
+}
+
+function cmdCancel_onclick() 
+{
+	retVal.Note1 = "";
+	retVal.Note2 = "";
+	retVal.Note3 = "";
+	retVal.Note4 = "";
+	window.returnValue = retVal
+	window.close(); 
+}
+function body_onload()
+	{
+	   var retVal = window.dialogArguments;	
+		document.all("txtNote1").value = retVal.Note1;		
+		document.all("txtNote2").value = retVal.Note2;
+		document.all("txtNote3").value = retVal.Note3 ;
+		document.all("txtNote4").value = retVal.Note4;				
+	}
+
+//-->
+					</script>
+	</HEAD>
+	<BODY onload = "body_onload();" onunload="window_onunload();">
+		<TABLE id="Table1" cellSpacing="0" cellPadding="0" width="100%" border="0" height="35" align="center">
+			<TR>
+				<TD align="middle" colSpan="2" width="642"><FONT size="2"><STRONG>Notes for Report</STRONG></FONT></TD>
+			</TR>
+			<TR>
+				<TD width="28" align="middle"><FONT size="2"><STRONG>No.</STRONG></FONT></TD>
+				<TD width="623" align="middle"><FONT size="2"><STRONG>Description</STRONG></FONT></TD>
+			</TR>
+			<TR>
+				<TD align="middle" width="28">1</TD>
+				<TD align="left" width="623">
+					<INPUT id="txtNote1" type="text" size="76" name="txtNote1" maxLength="252"></TD>
+			</TR>
+			<TR>
+				<TD align="middle" width="28">2</TD>
+				<TD align="left" width="623">
+					<INPUT id="txtNote2" type="text" name="txtNote2" size="76" maxLength="252"></TD>
+			</TR>
+			<TR>
+				<TD align="middle" width="28">3</TD>
+				<TD align="left" width="623">
+					<INPUT id="txtNote3" type="text" name="txtNote3" size="76" maxLength="252"></TD>
+			</TR>
+			<TR>
+				<TD align="middle" width="28">4</TD>
+				<TD align="left" width="623">
+					<INPUT id="txtNote4" type="text" name="txtNote4" size="76" maxLength="252"></TD>
+			</TR>
+			<TR>
+				<TD width="28"></TD>
+				<TD width="624">
+					&nbsp;<INPUT id="cmdOk" type="button" value="OK" name="cmdOk" onclick="return cmdOk_onclick()">&nbsp;<INPUT id="cmdCancel" type="button" value="Cancel" name="cmdCancel" onclick="return cmdCancel_onclick()"></TD>
+			</TR>
+		</TABLE>
+	</BODY>
+</HTML>

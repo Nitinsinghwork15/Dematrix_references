@@ -1,0 +1,33 @@
+.HeaderMenu
+{
+	font-weight: bold;
+	font-size: 10pt;
+	color: black;
+	font-family: Verdana;
+	background-color: lightblue;
+}
+.SubMenu
+{
+	font-weight: normal;
+	font-size: 8pt; 
+	width: 150px;
+	color: black;
+	font-family: Verdana;
+	background-color: whitesmoke;
+} 
+
+A.MenuLink:link { COLOR: black; TEXT-DECORATION: none }
+A.MenuLink:hover { COLOR: whilte; TEXT-DECORATION: none }
+A.MenuLink:active { COLOR: black; TEXT-DECORATION: none }
+A.MenuLink:visited { COLOR: black; TEXT-DECORATION: none }
+
+.menuTable
+{
+	/*background-color = #602020;*/
+	background-color = #ffffff;
+}
+.SideBarCell
+{	 
+	width : 20px;
+	background-color : #5389bc;
+}

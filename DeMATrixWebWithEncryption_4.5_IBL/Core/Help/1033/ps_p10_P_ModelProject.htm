@@ -1,0 +1,111 @@
+<!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+<link rel="stylesheet" href="../MSPC.css" type="text/css" />
+<script language="JScript" src="../MSPC.js"></script>
+<title>Create a model to analyze project scenarios</title>
+</head>
+<body>
+<table class="ButtonBar" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td>
+<table class="ButtonBarTable" border="0" cellspacing="0">
+<tr>
+<td class="ButtonBarHyperLinkFirstCell">
+<a id="idContentsBtn" class="ButtonBarHyperLink" href="ps_p10_P_TOC.htm" title="Table of Contents">Contents</a>
+</td>
+<td class="ButtonBarHyperLinkCell">
+<a id="idBackBtn" class="ButtonBarHyperLink" href="*" onclick="GoBack();" title="Go back to the last page">Back</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h4>Create a model to analyze project scenarios</h4><p><b>Note</b>  Portfolio Modeler is available only if you use Microsoft Project Professional.</p><p>You can model different project and resource cost scenarios, such as actual versus scheduled costs, different resource assignments, and different calendars by using the modeling capabilities of Microsoft Project Web Access. These analyses provide a fast, powerful way to determine the feasibility of a new project, to prioritize projects and resources, to find potentially overallocated resources, and to identify the best staffing strategies to support projects across the organization.
+
+</p><table>
+<tr>
+<td width="20" valign="top" align="right"><b>1</b></td>
+<td valign="top"></td>
+<td valign="top">In the <a href="ps_p10_H_Glossary.htm#defSidepane">side pane</a>, click <b>Portfolio Modeler</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>2</b></td>
+<td valign="top"></td>
+<td valign="top">On the Portfolio Modeler page, click <b>New</b>. </td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b></b></td>
+<td valign="top"></td>
+<td valign="top">On the next page, under <b>Model name and description</b>, type a name and description for the model.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>3</b></td>
+<td valign="top"></td>
+<td valign="top">Under<b> Projects and Resources</b>, select projects and resources to include in the model.<p>You can specify that the model adjust only the resources currently listed in the projects you have selected to model, only the specific resources you list, or any resources available in Microsoft Project Server that are at or below a specific RBS level (resource breakdown structure code that specifies the resource's hierarchical position within the organization).</p></td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>4</b></td>
+<td valign="top"></td>
+<td valign="top">Click <b>Next</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b></b></td>
+<td valign="top"></td>
+<td valign="top">On the next page, select any additional projects that are related to each other to use in the model. The <b>Relationship</b> column of the table specifies whether the additional project is related to the project in this model through an external dependency or because the project shares resources with the model's project.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>5</b></td>
+<td valign="top"></td>
+<td valign="top">Click <b>Next</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>6</b></td>
+<td valign="top"></td>
+<td valign="top">On the next page specify the scheduling options to use for each project in the model. In the <b>Scheduling Options</b> column of the table, select one of the following for each project in the model:<ul>
+<li><b>Use current assignments</b> to model the project without making changes to the current resource assignments in the project. The start or end dates of the task and its assignments may change, but the resources assigned to the task don't change.</li><li><b>Keep start/end dates</b> to specify that the start and end dates for resource assignments don't change when modeling. This setting excludes the project from your model.</li><li><b>Reassign resources in project</b> to model the project by changing assignments for resources currently within the project. No resources from outside the project are used.</li><li><b>Reassign resource in model's pool</b> to model the project using any resources you have included in the model.</li></ul>
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>7</b></td>
+<td valign="top"></td>
+<td valign="top">Click <b>OK.</b></td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>8</b></td>
+<td valign="top"></td>
+<td valign="top">On the View your models page, select the model you created, and then click <b>Open</b> to view the details of the model, including a table with Gantt bars showing summary statistics, as well as a graph displaying the allocation of the resources across the projects in the model.<p><b>Tip</b>  In the table, green bars show that no resources in the model are overallocated for the time period; yellow bars show that fewer than 10% of the resources are overallocated; and red bars show that more than 10% are overallocated.</p></td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>9</b></td>
+<td valign="top"></td>
+<td valign="top">Click <b>Analyze</b> to create a graphical report of resource allocation in the model, as well as staffing recommendations. The report contains:<ul>
+<li>Summary statistics of the model showing both the shortest possible schedule given an unlimited number of resources and a schedule that results when the scheduling options of the projects are applied to the model.</li><li>A chart assessing how efficiently resources are used in the modeled project. <p>The three lines on the chart represent the work required by the model if resource <a href="ps_p10_H_Glossary.htm#defAvailability">availability</a> across the model's projects is not considered (the Demand line); the resource availability of the resources in the model's projects (the Capacity line); and the work to be done when the model considers all of the scheduling options for the projects in the model (the Utilization line).</p><p><b>Tip</b>  The further away the Utilization line is from the Capacity line, the greater the deficit of resources with the correct skills to do the work in the model. In the <b>Skills Profiles</b> box, select different skills to learn which resources with a particular skill are causing the deficit.</p></li></ul>
+</td>
+</tr>
+</table>
+</body>
+</html>

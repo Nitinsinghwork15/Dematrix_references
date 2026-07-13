@@ -1,0 +1,82 @@
+<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="FIRST_HOLDER_NAME" dbval="FIRST_HOLDER_NAME"></KEY>
+		<KEY name="SECOND_HOLDER_NAME" dbval="SECOND_HOLDER_NAME"></KEY>
+		<KEY name="THIRD_HOLDER_NAME" dbval="THIRD_HOLDER_NAME"></KEY>
+		<KEY name="DP_ID"             dbval="DP_ID"></KEY>
+		<KEY name="ACTIVATION_DATE"   dbval="ACTIVATION_DATE"></KEY>
+		<KEY name="FIRST_HLD_PAN"  dbval="FIRST_HLD_PAN"></KEY>
+		<KEY name="SEC_HLDR_PAN" dbval="SEC_HLDR_PAN"></KEY>
+		<KEY name="THIRD_HLDR_PAN"  dbval="THIRD_HLDR_PAN"></KEY>
+		<KEY name="STATUS"	      dbval="STATUS"></KEY>
+		<KEY name="SUB_STATUS"	      dbval="SUB_STATUS"></KEY>
+		<KEY name="ACCOUNT_STATUS"    dbval="ACCOUNT_STATUS"></KEY>
+		<KEY name="ADDRESS_1" dbval="ADDRESS_1"></KEY>
+		<KEY name="ADDRESS_2" dbval="ADDRESS_2"></KEY>
+		<KEY name="ADDRESS_3" dbval="ADDRESS_3"></KEY>
+		<KEY name="CITY" dbval="CITY"></KEY>
+		<KEY name="STATE" dbval="STATE"></KEY>
+		<KEY name="COUNTRY" dbval="COUNTRY"></KEY>
+		<KEY name="ZIP" dbval="ZIP"></KEY>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+		<KEY name="DP_NAME" dbval="DP_NAME"></KEY>
+	</KEYS>
+	<LETTERBODY>
+		<TEXTBLOCK>						  Date: #BUSINESS_DATE#
+                                                  
+                                                  THE COSMOS CO-OP BANK LTD.,
+						  DEPOSITORY SERVICE CELL,
+						  269/270, COSMOS HEIGHTS
+						  SHANIWAR PETH, PUNE - 411030.
+						  Ph. 020-24456591/24472432/24461114-8									
+						  Email : dematcell@ho.cosmosbank.com
+
+To,
+#FIRST_HOLDER_NAME#
+#ADDRESS_1#
+#ADDRESS_2#
+#ADDRESS_3#
+#CITY#
+#STATE#
+#COUNTRY#
+#ZIP#
+
+
+Sub: Request for opening a benificiary owner account
+
+Dear Sir/ Madam,
+
+We welcome you to the Depository Operations of #DP_NAME#
+Your Demat account has been opened and the details of the same are attached
+here in the Client Master List.
+
+The details of your Demat account are as given below.
+
+First Holder Name :  #FIRST_HOLDER_NAME#
+Second Holder Name:  #SECOND_HOLDER_NAME#
+Third Holder Name :  #THIRD_HOLDER_NAME#
+First Holder Pan  :  #FIRST_HLD_PAN#
+Second Holder Pan :  #SEC_HLDR_PAN#
+Third Holder Pan  :  #THIRD_HLDR_PAN#
+Account No        :  #CLIENT_ID#	
+DP ID             :  #DP_ID#
+A/C Opening Date  :  #ACTIVATION_DATE#	
+Status		  :  #STATUS#	
+Sub_Status	  :  #SUB_STATUS#
+
+Kindly quote the above account no in all further correspondence with us.
+
+Assuring you the best of our services.
+
+
+With warm regards,
+
+For #DP_NAME#
+
+
+Authorised Signatory
+</TEXTBLOCK>
+	</LETTERBODY>
+</HEAD>

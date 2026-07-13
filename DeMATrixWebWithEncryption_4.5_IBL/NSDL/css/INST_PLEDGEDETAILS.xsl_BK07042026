@@ -1,0 +1,31 @@
+<?xml version="1.0" ?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+<xsl:template match="/">
+<BODY onunload="return window_onunload();">
+<font size="1">
+<TABLE BORDER="1" CELLPADDING="0" CELLSPACING="0">
+<xsl:for-each select="NewDataSet/PLEDGE_CONFISCATION">
+<TR>
+<TD>
+	<TR class="XMLgridRow"><TD>SETUP DATE</TD><TD></TD></TR>
+	<TR class="XMLgridRow"><TD>SEQ NO</TD><TD></TD></TR>
+	<TR class="XMLgridRow"><TD>PLEDGOR BO ID</TD><TD></TD></TR>
+	<TR class="XMLgridRow"><TD>PLEDGEE BO ID</TD><TD></TD></TR>
+	<TR class="XMLgridRow"><TD>ISIN</TD><TD><xsl:value-of select="ISIN" /><xsl:value-of select="COMPANY_NAME" /></TD></TR>
+	<TR class="XMLgridRow"><TD>BALANCE TYPE</TD><TD><xsl:value-of select="BALANCE_TYPE" /></TD></TR>
+	<TR class="XMLgridRow"><TD>PLEDGE QUANTITY</TD><TD></TD></TR>
+	<TR class="XMLgridRow"><TD>PLEDGE EXPIRY DATE</TD><TD><xsl:value-of select="EXPIRY_DATE" /></TD></TR>
+	<TR class="XMLgridRow"><TD>PLEDGE VALUE</TD><TD></TD><xsl:value-of select="PLEDGE_VALUATION" /></TR>
+	<TR class="XMLgridRow"><TD>AGREEMENT NO</TD><TD><xsl:value-of select="AGREEMENT_NO" /></TD></TR>
+	<TR class="XMLgridRow"><TD>PLEDGOR DP INT.REF.NO</TD><TD><xsl:value-of select="INST_ID" /></TD></TR>
+	<TR class="XMLgridRow"><TD>PLEDGE REMARKS</TD><TD><xsl:value-of select="REMARKS" /></TD></TR>
+</TD>
+</TR>
+</xsl:for-each>
+</TABLE>
+</font>
+</BODY>
+</xsl:template>
+</xsl:stylesheet>
+
+  

@@ -1,0 +1,72 @@
+<!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+<link rel="stylesheet" href="../MSPC.css" type="text/css" />
+<script language="JScript" src="../MSPC.js"></script>
+<title>Set authentication options</title>
+</head>
+<body>
+<table class="ButtonBar" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td>
+<table class="ButtonBarTable" border="0" cellspacing="0">
+<tr>
+<td class="ButtonBarHyperLinkFirstCell">
+<a id="idContentsBtn" class="ButtonBarHyperLink" href="ps_p10_A_AdminTOC.htm" title="Table of Contents">Contents</a>
+</td>
+<td class="ButtonBarHyperLinkCell">
+<a id="idBackBtn" class="ButtonBarHyperLink" href="*" onclick="GoBack();" title="Go back to the last page">Back</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h4>Set authentication options</h4><p>You can specify the methods that users use to log on to <a href="ps_p10_H_Glossary.htm#defMicrosoftProjectWebAccess">Microsoft Project Web Access</a>, and you can set the length of passwords. You can also require that Microsoft Project users be <a href="ps_p10_H_Glossary.htm#defAuthentication">authenticated</a> before their information is published to Microsoft Project Server 2002.</p><p>To set authentication options:</p><table>
+<tr>
+<td width="20" valign="top" align="right"><b>1</b></td>
+<td valign="top"></td>
+<td valign="top">In the <a href="ps_p10_H_Glossary.htm#defSidepane">side pane</a>, click <b>Manage security</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>2</b></td>
+<td valign="top"></td>
+<td valign="top">In the side pane, under <b>Security options</b> click <b>User authentication</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>3</b></td>
+<td valign="top"></td>
+<td valign="top">Select the method you want users to use when logging on to Microsoft Project Web Access. Choose one of the following options:<ul>
+<li><b>Mixed</b>  Use both Windows authentication and Microsoft Project Server authentication. When you add a new user, you choose the authentication method that the user uses to log on to Microsoft Project Web Access.</li><li><b>Windows Authentication only</b>  Use Windows authentication for all accounts. Microsoft Project Web Access users must have Windows user accounts specified and must use Windows authentication.<p><b>Note</b>  If you select this method, all Microsoft Project Server authentication accounts will be disabled immediately.</p></li><li><b>Microsoft Project Server authentication only</b>  Use Microsoft Project Server authentication for all accounts. Microsoft Project Web Access users must supply a user name and password each time they log on to Microsoft Project Web Access.<p>With this authentication method, users will be asked to change their password the first time they log on and will be able to change their password at any time thereafter.</p></li></ul>
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>4</b></td>
+<td valign="top"></td>
+<td valign="top">If necessary, under <b>Password Length for Microsoft Project Server Authentication</b>, set the minimum length for Microsoft Project Server passwords.<p><b>Note</b>  Changing this setting doesn't affect existing passwords.</p></td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>5</b></td>
+<td valign="top"></td>
+<td valign="top">Microsoft Project Server 2002 authenticates users before allowing them to publish projects and assignments to the server. However, Microsoft Project 2000 is not able to authenticate users who want to publish projects and assignments to Microsoft Project Server 2002. <p>To enable Microsoft Project 2000 users to publish projects and assignments to Microsoft Project Server 2002, clear the <b>Require Microsoft Project to authenticate to the Microsoft Project Server before publishing</b> check box.</p></td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>6</b></td>
+<td valign="top"></td>
+<td valign="top">Click <b>Save Changes</b>.</td>
+</tr>
+</table>
+</body>
+</html>

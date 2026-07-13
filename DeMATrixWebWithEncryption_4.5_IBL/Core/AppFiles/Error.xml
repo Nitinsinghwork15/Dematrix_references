@@ -1,0 +1,15 @@
+<ERRORS>
+   <ERROR>
+      <ID>01</ID>
+      <DESC>Wrong user name or password.</DESC>
+   </ERROR>
+   <ERROR>
+      <ID>02</ID>
+      <DESC>User name can not be empty.</DESC>
+   </ERROR>
+   <ERROR>
+      <ID>03</ID>
+      <DESC>User does not exist</DESC>
+   </ERROR>
+   <ID>ErrorFile</ID>
+</ERRORS>

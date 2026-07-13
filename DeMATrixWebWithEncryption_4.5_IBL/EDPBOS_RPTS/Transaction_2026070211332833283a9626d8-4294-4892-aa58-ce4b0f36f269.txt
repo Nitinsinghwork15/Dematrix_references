@@ -1,0 +1,43 @@
+Print Date:02 Jul 2026  11:33AM                                             Page number : 1
+-------------------------------------------------------------------------------------------
+Business Date: 11 Jun 2026         TRANSACTION STATEMENT
+                                  IDFC FIRST BANK LIMITED
+                                     DP Id : IN300159
+                              NAMAN CHAMBERS, C- 32, G BLOCK
+                              BANDRA- KURLA COMPLEX, BANDRA E
+                                          MUMBAI
+                              NAMAN CHAMBERS, C- 32, G BLOCK
+                                             
+-------------------------------------------------------------------------------------------
+Selection Criteria     Transaction for the period 27/02/2026 To 27/02/2026
+-------------------------------------------------------------------------------------------
+Serial No.: 1
+Branch    : HEAD OFFICE [000000]
+Client ID : 10000029
+Name      : first holder name                                      PAN Details:  AAFCK0377L
+Address   : kalyan road fgfdg
+            dombivali dfdg
+            Mumbai1 dfgfd
+            Mumbai
+            400705
+Contact No: 8828088888
+Beneficiary Type: Corporate Body                         SubType: Body Corporate - Domestic
+Beneficiary Category: Non House Beneficiary                                  Status: Active
+Bank A/c No.: 43543546456
+-------------------------------------------------------------------------------------------
+Txn. Date  Tran No        Particulars                                            Balance     
+-------------------------------------------------------------------------------------------
+ISIN: INE733E07JP6 NTPC LIMITED SR-54 8.49 NCD 25MR25 FVRS10
+-------------------------------------------------------------------------------------------
+Beneficiary                                            Opening Balance             0    
+27-02-2026 1360264084     To CORPORATE ACTION - Debit                            100     Dr 
+                                                       Closing Balance           100     Dr
+-------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------
+Any discrepancy in the statement should be brought to the notice of 'IDFC FIRST BANK 
+LIMITED' within one month from the date of the statement.
+-------------------------------------------------------------------------------------------
+                THIS IS A SYSTEM GENERATED REPORT DOESN'T REQUIRE SIGNATURE & STAMP.
+-------------------------------------------------------------------------------------------
+                                                                                           
+                                    ***End OF Report***

@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="CLIENT_ID" dbval="CLIENT_ID"></KEY>
+		<KEY name="FIRST_HOLDER_NAME" dbval="FIRST_HOLDER_NAME"></KEY>
+		<KEY name="ADDRESS_1" dbval="ADDRESS_1"></KEY>
+		<KEY name="ADDRESS_2" dbval="ADDRESS_2"></KEY>
+		<KEY name="ADDRESS_3" dbval="ADDRESS_3"></KEY>
+		<KEY name="CITY" dbval="CITY"></KEY>
+		<KEY name="STATE" dbval="STATE"></KEY>
+		<KEY name="COUNTRY" dbval="COUNTRY"></KEY>
+		<KEY name="ZIP" dbval="ZIP"></KEY>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+		<KEY name="DP_NAME" dbval="DP_NAME"></KEY>
+	</KEYS>
+	<LETTERBODY>
+		<TEXTBLOCK>
+                                                  Date: #BUSINESS_DATE#
+
+To,
+#FIRST_HOLDER_NAME#
+#ADDRESS_1#
+#ADDRESS_2#
+#ADDRESS_3#
+#CITY#
+#STATE#
+#COUNTRY#
+#ZIP#
+
+Client Id: #CLIENT_ID#
+
+Sub: Non receipt of hard copy for fax instructions
+
+Dear Sir/ Madam,
+
+We have not yet received the Instruction slip(s) for the fax instructions, given by you, as mentioned below 
+
+The details of you account are as under.
+
+</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="Sr No" maxlen="5" datatype="text" dateformat="" align="left" decimal="" dbfield="ID"></col>
+			<col lineno="1" colname="DRN No" maxlen="6" datatype="number" dateformat="" align="left" decimal="" dbfield="DRN"></col>
+			<col lineno="1" colname="Client ID" maxlen="10" datatype="text" dateformat="" align="left" decimal="" dbfield="CLIENT_ID"></col>
+			<col lineno="1" colname="Quantity" maxlen="15" datatype="decimal" dateformat="" align="right" decimal="three" dbfield="REQUEST_QTY"></col>
+			<col lineno="1" colname="No of Certs" maxlen="11" datatype="text" dateformat="" align="right" decimal="" dbfield="NO_OF_CERTIFICATES"></col>
+			<col lineno="1" colname="DRF No" maxlen="6" datatype="text" dateformat="" align="left" decimal="" dbfield="SLIP_NO"></col>
+			<col lineno="1" colname="Date" maxlen="10" datatype="text" dateformat="" align="left" decimal="" dbfield="ENTRY_ON"></col>
+		</TABLEBLOCK>
+<TEXTBLOCK>	
+
+Kindly arrange to send the same at your earliest.
+
+
+Thanking you,
+
+For #DP_NAME#
+
+
+Authorised Signatory,
+
+</TEXTBLOCK>
+	</LETTERBODY>
+</HEAD>

@@ -1,0 +1,57 @@
+<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="Client_ID" dbval="Client_ID"></KEY>
+		<KEY name="Client_Name" dbval="CLIENT_NAME"></KEY>
+		<KEY name="ADDRESS_1" dbval="ADDRESS_1"></KEY>
+		<KEY name="ADDRESS_2" dbval="ADDRESS_2"></KEY>
+		<KEY name="ADDRESS_3" dbval="ADDRESS_3"></KEY>
+		<KEY name="ZIP" dbval="ZIP"></KEY>
+		<KEY name="DP_Name" dbval="DP_Name"></KEY>
+		<KEY name="DATE" dbval="DATE"></KEY>
+		
+	</KEYS>
+<LETTERBODY>
+<TEXTBLOCK>
+                                                               Date:#DATE#
+To,
+#Client_Name#
+#ADDRESS_1#
+#ADDRESS_2#
+#ADDRESS_3#
+#ZIP#
+	
+Ref: Delivery Instruction of Client-ID #Client_ID#
+			
+Dear Sir/Madam,
+
+With reference to below mentioned delivery instructions given for
+execution which have been rejected by #DP#.
+Details below.
+</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="Slip No" maxlen="20" datatype="text" dateformat ="" align ="left" decimal="" dbfield="SLIP_NO"> </col>
+			<col lineno="1" colname="Inst No" maxlen="10" datatype="number" dateformat ="" align ="left" decimal="" dbfield="INSTRUCTION_NO"> </col>
+			<col lineno="1" colname="ISIN" maxlen="21" datatype="text" dateformat ="" align ="left" decimal="" dbfield="ISIN"> </col>
+			<col lineno="1" colname="Quantity" maxlen="25" datatype="deci" dateformat ="" align ="right" decimal="three" dbfield="QUANTITY"> </col>
+			<col lineno="2" colname="Inst ID" maxlen="20" datatype="text" dateformat ="" align ="left" decimal="" dbfield="INST_ID"> </col>
+			<col lineno="2" colname="Exec Date" maxlen="10" datatype="date" dateformat ="dd/MM/yyyy" align ="left" decimal="" dbfield="EXECUTION_DATE"> </col>
+			<col lineno="2" colname="Scrip Name" maxlen="21" datatype="text" dateformat ="" align ="left" decimal="" dbfield="Company_Name"> </col>
+			<col lineno="2" colname="Rejection Reason" maxlen="25" datatype="text" dateformat ="" align ="left" decimal="" dbfield="REJECTION_CODES"> </col>
+		</TABLEBLOCK>
+
+<TEXTBLOCK>	
+
+You are herby advised to rectify the above and submit the new 
+delivery before the CDSL Deadline date.
+		
+Thank You
+For #DP_Name#
+	
+Authorised Signatory.
+	
+Encl. Below
+
+</TEXTBLOCK>
+</LETTERBODY>
+</HEAD>

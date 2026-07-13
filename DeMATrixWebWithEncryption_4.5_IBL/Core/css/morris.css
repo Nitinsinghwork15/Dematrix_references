@@ -1,0 +1,120 @@
+.hide, pre {
+    display: none;
+}
+
+svg {
+    height: 400px;
+    min-height: 400px;
+}
+
+.graph {
+    background-color: #fff;
+}
+
+.show {
+    display: block;
+}
+
+rect {
+    opacity: 0.8;
+    filter: alpha(opacity=80);
+}
+
+.morris-hover {
+    position: absolute;
+    z-index: 1000;
+}
+
+    .morris-hover.morris-default-style {
+        border-radius: 10px;
+        padding: 6px;
+        color: #666;
+        opacity: 0.9;
+        filter: alpha(opacity=90);
+        background: rgba(255,255,255,0.9);
+        background-color: #fff;
+        border: solid 2px #FF9966;
+        font-family: sans-serif;
+        font-size: 11px;
+        text-align: left;
+    }
+
+        .morris-hover.morris-default-style .morris-hover-row-label {
+            font-weight: bold;
+            margin: 0.25em 0;
+            font-size: 15px;
+            background-color: #fff;
+        }
+
+        .morris-hover.morris-default-style .morris-hover-point {
+            white-space: normal;
+            margin: 0.1em 0 0 10px;
+            /*display: inline-block;*/
+            width: 250px;
+            float: left;
+        }
+
+.morris-hover-point span {
+    padding: 3px 5px 3px 5px;
+    width: 50px;
+    text-align: center;
+}
+
+.legend-donut {
+    display: list-item;
+}
+
+.legend {
+    background-color: #fff;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    /*-ms-grid-columns:1fr 1fr 1fr;*/
+    -ms-grid-column: 4;
+}
+
+    .legend > span, .legend span {
+        display: inline-block;
+        margin: 5px 10px 5px 10px;
+        margin-left: 10px;
+        /*margin-bottom: 10px;*/
+        font-size: 11px;
+        min-width: 250px !important;
+        width: 250px !important;
+        white-space: normal;
+    }
+
+        .legend > span:last-child {
+            margin-right: 0;
+        }
+
+        .legend > span > i, .legend span i {
+            display: inline-block;
+            min-width: 15px !important;
+            width: 15px;
+            height: 15px;
+            margin-right: 7px;
+            margin-top: -3px;
+            vertical-align: middle;
+            border-radius: 2px;
+        }
+
+#gridDPsummaryReport table {
+    border-collapse: collapse;
+    border: 1px solid #5D8AA8;
+    font-family: arial, sans-serif;
+    font-size: 12px;
+}
+
+    #gridDPsummaryReport table th {
+        background-color: #87A96B; /*steelblue;*/
+    }
+
+#gridDPsummaryReport td, th {
+    text-align: left;
+    padding: 5px;
+}
+#graphDonutTitle{
+    font-size:15px;
+    text-align:center;
+    padding:5px;
+}

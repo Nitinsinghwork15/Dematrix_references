@@ -1,0 +1,51 @@
+<?xml version="1.0" ?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+<xsl:template match="/">
+<HEAD>
+<script>
+</script>
+</HEAD>
+<BODY >
+<font size="1">
+<TABLE BORDER="1" CELLPADDING="0" CELLSPACING="0" class="XMLgridRow">
+<THEAD ALIGN="CENTER" BGCOLOR="SILVER">
+	<TD>INST ID</TD>
+	<TD  >Slip No/SrNo.</TD>
+	<TD  >BUSINESS DATE</TD>
+	<TD  >INST NO</TD>
+	<TD  >QUANTITY</TD>
+	<TD >BO-STATUS</TD>
+</THEAD>
+<TBODY>                    
+<xsl:for-each select="NewDataSet/PLEDGE_CONFISCATION1">
+<script> RecordCount = RecordCount + 1; </script>
+<TR class="XMLgridRow">
+<xsl:attribute name="onmouseover">//this.bgColor="red";
+</xsl:attribute> 
+<xsl:attribute name="onmouseout">//this.bgColor="#999900";
+</xsl:attribute>
+<xsl:attribute name="onclick">
+</xsl:attribute>
+		   <TD name="InstId" ><xsl:value-of select="INST_ID" /></TD>
+		   <TD name="SlipSeries" ><xsl:value-of select="SLIP_SERIES"/><xsl:value-of select="SLIP_NO" />/<xsl:value-of select="SLIP_SR_NO" /></TD>
+		   <TD name="BUSINESS DATE" ><xsl:value-of select="BUSINESS_DATE" /></TD>
+		   <TD align="right"><xsl:value-of select="INSTRUCTION_NO" /></TD>
+		   <TD align="right"><xsl:value-of select="QUANTITY" /></TD>
+		   <TD name="Isin" ><xsl:value-of select="BO_STATUS" /></TD>
+</TR>
+</xsl:for-each>
+</TBODY>
+</TABLE>
+</font>
+<span id="ResultSpan" style="display:none" class="labelerror">No Records found</span>
+<script>
+if(RecordCount == 0)
+{
+document.all("ResultSpan").style.display="block";
+}
+</script>
+</BODY>
+</xsl:template>
+</xsl:stylesheet>
+
+  

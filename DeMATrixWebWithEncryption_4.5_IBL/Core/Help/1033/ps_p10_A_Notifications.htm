@@ -1,0 +1,65 @@
+<!--4D9A3602-7442-11d2-8097-00C04FB9070C-->
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+<link rel="stylesheet" href="../MSPC.css" type="text/css" />
+<script language="JScript" src="../MSPC.js"></script>
+<title>Set notification message defaults and schedule e-mail reminders</title>
+</head>
+<body>
+<table class="ButtonBar" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td>
+<table class="ButtonBarTable" border="0" cellspacing="0">
+<tr>
+<td class="ButtonBarHyperLinkFirstCell">
+<a id="idContentsBtn" class="ButtonBarHyperLink" href="ps_p10_A_AdminTOC.htm" title="Table of Contents">Contents</a>
+</td>
+<td class="ButtonBarHyperLinkCell">
+<a id="idBackBtn" class="ButtonBarHyperLink" href="*" onclick="GoBack();" title="Go back to the last page">Back</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h4>Set notification message defaults and schedule e-mail reminders</h4><p>You can set defaults for the e-mail notifications sent by <a href="ps_p10_H_Glossary.htm#defMicrosoftProjectServer">Microsoft Project Server</a>. The defaults include the host and domain name for users at your company, the return reply address for messages, and any default text to include in all messages. You can also specify the time of day that reminder messages are sent.</p><p>To set defaults:</p><table>
+<tr>
+<td width="20" valign="top" align="right"><b>1</b></td>
+<td valign="top"></td>
+<td valign="top">In the <a href="ps_p10_H_Glossary.htm#defSidepane">side pane</a>, click <b>Customize Microsoft Project Web Access</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>2</b></td>
+<td valign="top"></td>
+<td valign="top">In the side pane, under <b>Customization options</b>, click <b>Notifications and reminders</b>.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>3</b></td>
+<td valign="top"></td>
+<td valign="top">Under <b>Set default sender e-mail address and e-mail message</b>, set default e-mail information: <ul>
+<li>In the <b>SMTP mail server</b> box, type the name of your SMTP server. Verify the port number in the <b>Port</b> box.</li><li>In the <b>From address</b> box, type the default e-mail address. This address is the reply-to address for all notification and reminder e-mails.</li><li>In the <b>Company e-mail address </b>box, type the host and domain portion of your company's default e-mail address. The company e-mail address is appended to all user e-mail addresses. For example, for users at Microsoft, the address microsoft.com is appended to a user's e-mail address: someone@microsoft.com<p><b>Note</b>  Each user's e-mail name is entered in the <b>E-mail</b> field on the <b>Add user</b> page (click <b>Manage users and groups</b>, <b>User accounts</b>, <b>Add user</b>). The part of the address entered here is appended to the user's e-mail name, creating a full e-mail address for the user. Learn how to <a href="ps_p10_A_AddUser.htm">add a user</a>. </p></li><li>In the<b> Default e-mail message</b> box, type the default message you want appended to all notification e-mails. For example: <p><b>Note</b>  If you don't want a message automatically appended to notification e-mails, leave the <b>Default e-mail message</b> box blank.</p></li></ul>
+</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>3</b></td>
+<td valign="top"></td>
+<td valign="top">Under <b>Schedule e-mail reminder service</b>, select the time of day you want Microsoft Project Server to scan for and send e-mail reminders to users about upcoming or overdue tasks and status reports.</td>
+</tr>
+</table>
+<table>
+<tr>
+<td width="20" valign="top" align="right"><b>4</b></td>
+<td valign="top"></td>
+<td valign="top">Click <b>Save Changes</b>.<p><b>Note</b>  A message is displayed if the e-mail processing engine is not set up properly on the Microsoft Project Server.</p></td>
+</tr>
+</table>
+</body>
+</html>

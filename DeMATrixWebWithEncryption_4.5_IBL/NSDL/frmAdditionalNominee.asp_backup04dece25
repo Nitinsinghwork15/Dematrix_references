@@ -1,0 +1,2150 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="frmAdditionalNominee.aspx.cs" Inherits="eDPBOS.NSDL.frmAdditionalNominee" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>Additional Nominee Registration</title>
+    <style>
+        xml, XML, Xml {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            position: absolute !important;
+            left: -9999px !important;
+        }
+    </style>
+    <meta name="vs_showGrid" content="True">
+    <meta name="GENERATOR" content="Microsoft Visual Studio 7.0">
+    <meta name="CODE_LANGUAGE" content="C#">
+    <meta name="vs_defaultClientScript" content="JavaScript">
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5">
+    <link rel="stylesheet" type="text/css" href="css/eDPBOSS.css">
+    <link rel="stylesheet" type="text/css" href="css/menu.css">
+    <link rel="stylesheet" type="text/css" href="css/tabsheet.css">
+    <script language="Javascript" src="../core/scripts/DefaultValues.js"></script>
+    <script language="Javascript" src="../Core/scripts/util.js"></script>
+    <script language="Javascript" src="scripts/tabsheet.js"></script>
+    <script language="Javascript" src="Scripts/IndividualAccnt.js"></script>
+    <script language="Javascript" src="scripts/validations.js"></script>
+    <script language="Javascript" src="../core/scripts/menu.js"></script>
+    <script language="Javascript" src="scripts/util.js"></script>
+    <script language="Javascript" src="../core/scripts/util.js"></script>
+    <script language="Javascript" src="scripts/tabsheet.js"></script>
+    <script language="Javascript" src="../core/scripts/maskcontrols.js"></script>
+    <script language="Javascript" src="../NSDL/scripts/util.js"></script>
+    <script language="Javascript" src="../NSDL/scripts/validations.js"></script>
+
+    <script language="Javascript">
+
+
+        //function addError(msg) {
+        //    var table = parent.frames["main"].document.getElementById("Tblerror");
+        //    if (!table) return;
+
+        //    var row = table.insertRow(-1);
+        //    var cell = row.insertCell(0);
+        //    cell.innerHTML = msg;
+        //}
+
+
+        //function clearSummary() {
+        //    var table = parent.frames["main"].document.getElementById("Tblerror");
+        //    if (table) {
+        //        while (table.rows.length > 0) table.deleteRow(0);
+        //    }
+        //}
+
+
+        function CopyLocalAddressToNominee3() {
+            if (document.all("chkCopyToNG3Address").checked) {
+                document.all("txtThirdNomineeAddress1").value
+                    = window.parent.document.all("txtLAddress1").value;
+                document.all("txtThirdNomineeAddress2").value
+                    = window.parent.document.all("txtLAddress2").value;
+                document.all("txtThirdNomineeAddress3").value
+                    = window.parent.document.all("txtLAddress3").value;
+                document.all("txtThirdNomineeAddress4").value
+                    = window.parent.document.all("txtLAddress4").value;
+                document.all("txtThirdNomineePin").value
+                    = window.parent.document.all("txtLPIN").value;
+                document.getElementById("txtThirdNomineeMobileNo").value = window.parent.document.getElementById("txtFstMobileNo").value;
+                document.getElementById("txtThirdNomineeEmailId").value = window.parent.document.getElementById("txtEmail").value;
+                document.getElementById("txtThirdNomineeFax").value = window.parent.document.getElementById("txtLFax").value;
+                document.getElementById("txtThirdNomineePhoneNo").value = window.parent.document.getElementById("txtLPhone").value;
+
+            }
+            else {
+                document.all("txtThirdNomineeAddress1").value = "";
+                document.all("txtThirdNomineeAddress2").value = "";
+                document.all("txtThirdNomineeAddress3").value = "";
+                document.all("txtThirdNomineeAddress4").value = "";
+                document.all("txtThirdNomineePin").value = "";
+                document.getElementById("txtThirdNomineeMobileNo").value = "";
+                document.getElementById("txtThirdNomineeEmailId").value = "";
+                document.getElementById("txtThirdNomineeFax").value = "";
+                document.getElementById("txtThirdNomineePhoneNo").value = "";
+
+            }
+        }
+
+        function AllowOnlyDigits(e) {
+            var evt = e || window.event;
+            var charCode = evt.which || evt.keyCode;
+
+            // Allow: backspace, tab, left, right, delete
+            if (charCode == 8 || charCode == 9 || charCode == 37 ||
+                charCode == 39 || charCode == 46) {
+                return true;
+            }
+
+            // Allow digits 0-9
+            if (charCode >= 48 && charCode <= 57) {
+                return true;
+            }
+
+            // Block everything else
+            return false;
+        }
+
+        function maskDOB(input) {
+            var v = input.value;
+
+            // Automatically add slashes
+            if (v.length == 2 || v.length == 5) {
+                input.value = v + "/";
+            }
+
+            // Allow only numbers and slash
+            input.value = input.value.replace(/[^0-9\/]/g, '');
+        }
+
+        function cmdAddNewNominee_onClick() {
+            var tblnominee3 = document.all("tblnominee3");
+            tblnominee3.style.display = "inline";
+            return true;
+        }
+
+        function getErrorTable() {
+            return document.getElementById("Tblerror");
+        }
+
+        function clearSummary() {
+            var tbl = getErrorTable();
+            if (!tbl) return;
+
+            // Remove all existing rows (IE-friendly)
+            while (tbl.rows.length > 0) {
+                tbl.deleteRow(0);
+            }
+        }
+
+        function addError(msg) {
+            var tbl = getErrorTable();
+            if (!tbl) return;
+
+            var row = tbl.insertRow(-1);      // -1 = append row (works in IE)
+            var cell = row.insertCell(0);
+            cell.innerText = msg;             // innerText is fine for IE
+        }
+
+        function ddlThrdNomineeGrdCountry_onchange() {
+
+            if (document.all("ddlThrdNomineeGrdCountry").value == "356") {
+                document.all("ddlThrdNomineeGrdState").value = "27";
+                document.all("ddlThrdNomineeGrdState").disabled = false;
+            }
+            else {
+                document.all("ddlThrdNomineeGrdState").value = " ";
+                document.all("ddlThrdNomineeGrdState").disabled = true;
+            }
+            
+                    
+               
+        }
+
+
+        function btntxtThirdMinorNomineeGuardianIsdCode_onclick() {
+            var oArg = null;
+            var retVal = window.showModalDialog("FrameMobileHolder.htm", oArg);
+            if (retVal != null) {
+
+                document.getElementById("txtThirdMinorNomineeGuardianIsdCode").value = retVal.ISDCode;
+            }
+        }
+
+        function btnThirdfNomineeISDCode_onclick() {
+            var oArg = null;
+            var retVal = window.showModalDialog("FrameMobileHolder.htm", oArg);
+            if (retVal != null) {
+
+                document.getElementById("txtThirdfNomineeISDCode").value = retVal.ISDCode;
+            }
+        }
+
+
+        function txtThirdMinorNomineeGuardianAddr4_onChange() {
+            if (!ValidateName(document.all("txtThirdMinorNomineeGuardianAddr4").value)) {
+                alert("Invalid Guardian City");
+                document.getElementById("txtThirdMinorNomineeGuardianAddr4").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianAddr4").focus();
+            }
+        }
+
+        function GetKRAStatus(sourcectrlname, targetctrlname) {
+            //alert(document.all(sourcectrlname).value);
+            document.all(targetctrlname).value = "";
+            if (document.all(sourcectrlname).value != "") {
+                var KeyValue = getKeyValueSetting('KRA_SUPPORT', 'SYS');
+                alert(KeyValue);
+                if (KeyValue.toString().toUpperCase() == "TRUE")
+                    GET_DECRIPTION_FOR_CODE('', 'GETKYCSTATUS', document.all(sourcectrlname).value, targetctrlname + ',null,null');
+            }
+        }
+
+
+        function txtPAN_onChange(mCtrl) {
+            //SBI CAP
+            if (!txt) return true;
+
+            var pan = txt.value;
+
+            // Trim spaces
+            pan = pan.replace(/^\s+|\s+$/g, "");
+
+            // If empty, do nothing (optional – you can force mandatory separately)
+            if (pan.length === 0) {
+                txt.value = "";
+                return true;
+            }
+
+            // Convert to upper case
+            pan = pan.toUpperCase();
+            txt.value = pan;
+
+            // PAN format: 5 letters, 4 digits, 1 letter (total 10)
+            var panRegex = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
+
+            if (!panRegex.test(pan)) {
+                alert("Please enter a valid PAN in format AAAAA9999A.");
+                try {
+                    txt.focus();
+                    txt.select();
+                } catch (e) { }
+                return false;
+            }
+
+            
+
+            var PANCtrl = "";
+            var PANChkCtrl = "";
+            if (mCtrl.name == "txtITPANo") {
+                PANCtrl = "cmdVerifyPANFst";
+                PANChkCtrl = "chkFirstHolderPanNo";
+            }
+            else if (mCtrl.name == "txtITPANo1") {
+                PANCtrl = "cmdVerifyPANFst1";
+                PANChkCtrl = "chkFirstHolderPanNo1";
+            }
+            else if (mCtrl.name == "txtSecPAN") {
+                PANCtrl = "cmdVerifyPANSec";
+                PANChkCtrl = "chkSecondHolderPanNo";
+            }
+            else if (mCtrl.name == "txtTrdPAN") {
+                PANCtrl = "cmdVerifyPANTrd";
+                PANChkCtrl = "chkThirdHolderPanNo";
+            }
+            // Added by Chandani
+
+            else if (mCtrl.name == "txtFirstNomineePan") {
+                PANCtrl = "cmdVerifyPANFirstNominee";
+                PANChkCtrl = "ChkFirstNomineePan";
+            }
+            else if (mCtrl.name == "txtFirstMinorNomineeGuardianPan") {
+                PANCtrl = "cmdVerifyPANFirstNomineegrd";
+                PANChkCtrl = "ChkFirstNomineeGrdPan";
+            }
+            else if (mCtrl.name == "txtSecondNomineePan") {
+                PANCtrl = "cmdVerifyPANSecNominee";
+                PANChkCtrl = "ChkSecondNomineePan";
+            }
+            else if (mCtrl.name == "txtSecondMinorNomineeGuardianPan") {
+                PANCtrl = "cmdVerifyPANSecNomineegrd";
+                PANChkCtrl = "ChkSecNomineeGrdPan";
+            }
+            else if (mCtrl.name == "txtThirdNomineePan") {
+                PANCtrl = "cmdVerifyPANThrdNominee";
+                PANChkCtrl = "chkThirdNomineePanNo";
+            }
+            else if (mCtrl.name == "txtThirdMinorNomineeGuardianPan") {
+                PANCtrl = "cmdVerifyPANThrdNomineegrd";
+                PANChkCtrl = "ChkThrdNomineeGrdPan";
+            }
+
+
+
+            document.getElementById(PANCtrl).disabled = false;
+            var ValidatePANOnline = getKeyValueSetting('VALIDATE_PAN_ONLINE', 'NSDL');
+            if (ValidatePANOnline == "Y") {
+                document.getElementById(PANChkCtrl).checked = false;
+                document.getElementById(PANChkCtrl).disabled = true;
+            }
+            return true;
+        }
+
+
+        function chkThirdNomineeIsMinor_onclick(isMinorFlagthird) {
+            //if (isMinorFlagthird == true) {
+            //    document.all("pnlMinorNomineeGuardianDetails3").style.display = "inline";
+            //    document.all("txtThirdNomineeDob").disabled = false;
+            //    if (document.all("chkMinor").checked == true)
+            //        document.all("chkFirstThirdGuardianSameFlag").disabled = false;
+
+
+            //}
+            //else {
+            //    document.all("pnlMinorNomineeGuardianDetails3").style.display = "none";
+            //    document.all("txtThirdNomineeDob").disabled = true;
+            //    document.all("chkFirstThirdGuardianSameFlag").checked = false;
+            //    document.all("chkFirstThirdGuardianSameFlag").disabled = true;
+
+            //}
+
+            if (isMinorFlagthird == true) {
+
+                document.all("pnlMinorNomineeGuardianDetails3").style.display = "inline";
+                document.all("txtThirdNomineeDob").disabled = false;
+
+                var chkMinorCtrl = document.all("chkMinor");
+                if (chkMinorCtrl && chkMinorCtrl.checked == true)
+                    document.all("chkFirstThirdGuardianSameFlag").disabled = false;
+
+            }
+            else {
+
+                document.all("pnlMinorNomineeGuardianDetails3").style.display = "none";
+                document.all("txtThirdNomineeDob").disabled = true;
+                document.all("chkFirstThirdGuardianSameFlag").checked = false;
+                document.all("chkFirstThirdGuardianSameFlag").disabled = true;
+
+            }
+        }
+
+
+        function ddlThirdNomineeRelationshipCode_onChange() {
+            if (document.all("ddlThirdNomineeRelationshipCode").value == "1" || document.all("ddlThirdNomineeRelationshipCode").value == "2" ||
+                document.all("ddlThirdNomineeRelationshipCode").value == "3" || document.all("ddlThirdNomineeRelationshipCode").value == "4" ||
+                document.all("ddlThirdNomineeRelationshipCode").value == "16" || document.all("ddlThirdNomineeRelationshipCode").value == "17" ||
+                document.all("ddlThirdNomineeRelationshipCode").value == "20" || document.all("ddlThirdNomineeRelationshipCode").value == "21") {
+                document.all("chkThirdNomineeIsMinor").checked = false;
+                document.all("chkThirdNomineeIsMinor").disabled = true;
+                document.all("pnlMinorNomineeGuardianDetails3").style.display = "none";
+            }
+            else {
+                document.all("chkThirdNomineeIsMinor").disabled = false;
+            }
+
+        }
+
+
+        function OnThrdNomineegrdPanCheck_Click() {
+            if (document.all("txtThirdMinorNomineeGuardianPan").readOnly == true) {
+                if (document.all("ChkThrdNomineeGrdPan").checked)
+                    document.all("ChkThrdNomineeGrdPan").checked = false;
+                else
+                    document.all("ChkThrdNomineeGrdPan").checked = true;
+
+                alert("PAN Modification is not allowed");
+                return;
+            }
+
+            if (document.all("txtThirdMinorNomineeGuardianName").value.length == 0) {
+                alert("Please Enter Minor Nominee Guardian Name.");
+                document.all("txtThirdMinorNomineeGuardianPan").disabled = false;
+                return false;
+            }
+            else {
+
+                if (document.all("ChkThrdNomineeGrdPan").checked == true) {
+                    document.all("txtThirdMinorNomineeGuardianPan").disabled = false;
+                }
+                else {
+                    document.all("txtThirdMinorNomineeGuardianPan").value = "";
+                    document.all("txtThirdMinorNomineeGuardianPan").disabled = true;
+                }
+                return true;
+            }
+
+        }
+
+
+        function cmbAddressesSameAs3_onchange() {
+            if (document.all("cmbAddressesSameAs3").selectedIndex == 0) {
+                document.getElementById("txtThirdMinorNomineeGuardianAddr1").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianAddr2").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianAddr3").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianAddr4").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianPin").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianMobile").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianEmail").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianFax").value = "";
+                document.getElementById("txtThirdMinorNomineeGuardianPhone").value = "";
+
+            }
+            else if (document.all("cmbAddressesSameAs3").selectedIndex == 1) {
+                document.getElementById("txtThirdMinorNomineeGuardianAddr1").value = window.parent.document.all("txtLAddress1").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr2").value = window.parent.document.all("txtLAddress2").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr3").value = window.parent.document.all("txtLAddress3").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr4").value = window.parent.document.all("txtLAddress4").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPin").value = window.parent.document.all("txtLPIN").value;
+                document.getElementById("txtThirdMinorNomineeGuardianMobile").value = window.parent.document.getElementById("txtFstMobileNo").value;
+                document.getElementById("txtThirdMinorNomineeGuardianEmail").value = window.parent.document.getElementById("txtEmail").value;
+                document.getElementById("txtThirdMinorNomineeGuardianFax").value = window.parent.document.getElementById("txtLFax").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPhone").value = window.parent.document.getElementById("txtLPhone").value;
+
+            }
+            else if (document.all("cmbAddressesSameAs3").selectedIndex == 2) {
+                document.getElementById("txtThirdMinorNomineeGuardianAddr1").value = window.parent.document.all("txtFAddress1").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr2").value = window.parent.document.all("txtFAddress2").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr3").value = window.parent.document.all("txtFAddress3").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr4").value = window.parent.document.all("txtFAddress4").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPin").value = window.parent.document.all("txtFZIP").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPhone").value = window.parent.document.getElementById("txtFPhone").value;
+                document.getElementById("txtThirdMinorNomineeGuardianFax").value = window.parent.document.getElementById("txtFFax").value;
+            }
+            else if (document.all("cmbAddressesSameAs3").selectedIndex == 3) {
+                document.getElementById("txtThirdMinorNomineeGuardianAddr1").value = window.parent.document.all("txtNGAddress1").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr2").value = window.parent.document.all("txtNGAddress2").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr3").value = window.parent.document.all("txtNGAddress3").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr4").value = window.parent.document.all("txtNGAddress4").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPin").value = window.parent.document.all("txtNGZIP").value;
+                document.getElementById("txtThirdMinorNomineeGuardianMobile").value = window.parent.document.getElementById("txtFirstNomineeMobileNo").value;
+                document.getElementById("txtThirdMinorNomineeGuardianEmail").value = window.parent.document.getElementById("txtFirstNomineeEmailId").value;
+                document.getElementById("txtThirdMinorNomineeGuardianFax").value = window.parent.document.getElementById("txtFirstNomineeFax").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPhone").value = window.parent.document.getElementById("txtFirstNomineePhoneNo").value;
+            }
+            else if (document.all("cmbAddressesSameAs3").selectedIndex == 4) {
+                document.getElementById("txtThirdMinorNomineeGuardianAddr1").value = window.parent.document.all("txtSecondNomineeAddress1").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr2").value = window.parent.document.all("txtSecondNomineeAddress2").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr3").value = window.parent.document.all("txtSecondNomineeAddress3").value;
+                document.getElementById("txtThirdMinorNomineeGuardianAddr4").value = window.parent.document.all("txtSecondNomineeAddress4").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPin").value = window.parent.document.all("txtSecondNomineePin").value;
+                document.getElementById("txtThirdMinorNomineeGuardianMobile").value = window.parent.document.getElementById("txtSecondNomineeMobileNo").value;
+                document.getElementById("txtThirdMinorNomineeGuardianEmail").value = window.parent.document.getElementById("txtSecondNomineeEmailId").value;
+                document.getElementById("txtThirdMinorNomineeGuardianFax").value = window.parent.document.getElementById("txtSecondNomineeFax").value;
+                document.getElementById("txtThirdMinorNomineeGuardianPhone").value = window.parent.document.getElementById("txtSecondNomineePhoneNo").value;
+
+            }
+
+
+        }
+
+        function RequireBankAccNo() {
+            if (document.all("txtFirstNomineeBankCode").value.toString() != "") {
+                document.all("spnFirstNomineeBankAcctNo").style.display = "inline";
+            }
+            else {
+                document.all("spnFirstNomineeBankAcctNo").style.display = "none";
+            }
+
+            if (document.all("txtSecondNomineeBankCode").value.toString() != "") {
+                document.all("spnSecondNomineeBankAcctNo").style.display = "inline";
+            }
+            else {
+                document.all("spnSecondNomineeBankAcctNo").style.display = "none";
+            }
+
+            if (document.all("txtThirdNomineeBankCode").value.toString() != "") {
+                document.all("spnThirdNomineeBankAcctNo").style.display = "inline";
+            }
+            else {
+                document.all("spnThirdNomineeBankAcctNo").style.display = "none";
+            }
+        }
+
+
+        function OnThrdNomineePanCheck_Click() {
+            if (document.all("txtThirdNomineePan").readOnly == true) {
+                if (document.all("chkThirdNomineePanNo").checked)
+                    document.all("chkThirdNomineePanNo").checked = false;
+                else
+                    document.all("chkThirdNomineePanNo").checked = true;
+
+                alert("PAN Modification is not allowed");
+                return;
+            }
+
+            if (document.all("txtThirdNomineeName").value.length == 0) {
+                alert("Please Enter Nominee Name.");
+                document.all("txtThirdNomineePan").disabled = false;
+                return false;
+            }
+            else {
+
+                if (document.all("chkThirdNomineePanNo").checked == true) {
+                    document.all("txtThirdNomineePan").disabled = false;
+                }
+                else {
+                    document.all("txtThirdNomineePan").value = "";
+                    document.all("txtThirdNomineePan").disabled = true;
+                }
+                return true;
+            }
+
+        }
+
+        function DisableSharePercentEqualityFlag_onChange() {
+            if (document.all("txtThirdNomineeSharePercentage").value != "") {
+                document.all("chkSharePercentageEqualityFlag").disabled = true;
+
+            }
+            else {
+                document.all("chkSharePercentageEqualityFlag").disabled = false;
+            }
+        }
+
+        function cmdVerifyPAN_onclick(mCtrl) {
+            //SBI CAP
+            var PANCtrl = "";
+            var PANHlderName = "";
+            var PANChkCtrl = "";
+            var ValidPAN = false;
+            if (mCtrl.name == "cmdVerifyPANFst") {
+                PANCtrl = "txtITPANo";
+                PANHlderName = "txtName";
+                PANChkCtrl = "chkFirstHolderPanNo";
+            }
+            else if (mCtrl.name == "cmdVerifyPANFst1") {
+                PANCtrl = "txtITPANo1";
+                PANHlderName = "txtName";
+                PANChkCtrl = "chkFirstHolderPanNo1";
+            }
+            else if (mCtrl.name == "cmdVerifyPANSec") {
+                PANCtrl = "txtSecPAN";
+                PANHlderName = "txtSecHolderName";
+                PANChkCtrl = "chkSecondHolderPanNo";
+            }
+            else if (mCtrl.name == "cmdVerifyPANTrd") {
+                PANCtrl = "txtTrdPAN";
+                PANHlderName = "txtTrdHolderName";
+                PANChkCtrl = "chkThirdHolderPanNo";
+            }
+            // Added By Chadnani
+
+            else if (mCtrl.name == "cmdVerifyPANFirstNominee") {
+                PANCtrl = "txtFirstNomineePan";
+                PANHlderName = "txtNGName";
+                PANChkCtrl = "ChkFirstNomineePan";
+            }
+            else if (mCtrl.name == "cmdVerifyPANSecNominee") {
+                PANCtrl = "txtSecondNomineePan";
+                PANHlderName = "txtSecondNomineeName";
+                PANChkCtrl = "ChkSecondNomineePan";
+            }
+            else if (mCtrl.name == "cmdVerifyPANThrdNominee") {
+                PANCtrl = "txtThirdNomineePan";
+                PANHlderName = "txtThirdNomineeName";
+                PANChkCtrl = "chkThirdNomineePanNo";
+            }
+            else if (mCtrl.name == "cmdVerifyPANFirstNomineegrd") {
+                PANCtrl = "txtFirstMinorNomineeGuardianPan";
+                PANHlderName = "txtMinorNomGrdName";
+                PANChkCtrl = "ChkFirstNomineeGrdPan";
+            }
+            else if (mCtrl.name == "cmdVerifyPANSecNomineegrd") {
+                PANCtrl = "txtSecondMinorNomineeGuardianPan";
+                PANHlderName = "txtSecondMinorNomineeGuardianName";
+                PANChkCtrl = "ChkSecNomineeGrdPan";
+            }
+            else if (mCtrl.name == "cmdVerifyPANThrdNomineegrd") {
+                PANCtrl = "txtThirdMinorNomineeGuardianPan";
+                PANHlderName = "txtThirdMinorNomineeGuardianName";
+                PANChkCtrl = "ChkThrdNomineeGrdPan";
+            }
+            //End
+
+            var PANNo = document.getElementById(PANCtrl).value;
+            var PANHldrName = document.getElementById(PANHlderName).value;
+            if (PANNo != "" && PANNo.length == 10) {
+                ValidPAN = ValidatePANOnline(PANNo, 'NSDL', PANHldrName);
+                document.getElementById(PANChkCtrl).checked = ValidPAN;
+            }
+            else {
+                alert("Invalid PAN Number, Enter valid PAN Number.");
+                document.getElementById(PANCtrl).value = "";
+                if (!document.getElementById(PANCtrl).disabled)
+                    document.getElementById(PANCtrl).focus();
+            }
+            //alert("Unable to verify PAN online due to Digital Certificate details are not configured.");	
+
+            mCtrl.disabled = ValidPAN;
+        }
+
+
+        function ddlThirdfNomineeCountry_onchange() {
+
+            if (document.all("ddlThirdfNomineeCountry").value == "356") {
+                document.all("ddlThirdfNomineeState").value = "27";
+                document.all("ddlThirdfNomineeState").disabled = false;
+            }
+            else {
+                document.all("ddlThirdfNomineeState").value = " ";
+                document.all("ddlThirdfNomineeState").disabled = true;
+            }
+            
+                    
+                
+        }
+
+
+        function txtThirdNomineeAddress4_onChange() {
+            if (!ValidateName(document.all("txtThirdNomineeAddress4").value)) {
+                alert("Invalid Nominee City");
+                document.getElementById("txtThirdNomineeAddress4").value = "";
+                document.getElementById("txtThirdNomineeAddress4").focus();
+            }
+        }
+
+        function cmdDivIFSCSearchThirdNominee_onClick() {
+            var oArg = null;
+            var retVal = window.showModalDialog("frameIFSCSearch.htm", oArg);
+            if (retVal != null) {
+
+                document.getElementById("txtThirdNomineeBankCode").value = retVal.IFSC;
+                document.getElementById("txtThirdNomineeBankAcctName").value = retVal.BankName;
+            }
+
+            //openHelpList({
+            //    title: "IFSC BANK DETAILS",
+            //    iframeUrl: "IFSCHelpList.aspx",
+            //    mappings: {
+            //        IFSC: "txtThirdNomineeBankCode",
+            //        BankName: "txtThirdNomineeBankAcctName"
+            //    },
+            //    cellIndexes: {
+            //        IFSC: 0,
+            //        BankName: 1
+            //    }
+            //});
+
+        }
+
+
+        function validateDates() {
+            sDateErrors = "";
+            
+            
+            
+            //Third Nominee
+            if (document.all("txtThirdNomineeDob").value != "dd/mm/yyyy") {
+                var BusinessDate = window.parent.frames("Header").document.all('lblNSDLBusinessDate').innerText;
+                var ExecutionDate = document.all("txtThirdNomineeDob").value;
+
+                if ((isDate(ExecutionDate, "dd-MM-yyyy")) || (isDate(ExecutionDate, "dd/MM/yyyy"))) {
+                    var retValCompare = compareDates(ExecutionDate, BusinessDate);
+                    if (!retValCompare) {
+                        sDateErrors = "THIRD NOMINEE :Nominee DOB must be less or equal to Business Date";
+                        populateErrorTable(sDateErrors);
+                    }
+                }
+            }
+            
+            
+
+            //End
+            if (document.all("txtSIExecDate").value != "dd/mm/yyyy") {
+                var BusinessDate = window.parent.frames("Header").document.all('lblNSDLBusinessDate').innerText;
+                var ExecutionDate = document.all("txtSIExecDate").value;
+
+                if ((isDate(ExecutionDate, "dd-MM-yyyy")) || (isDate(ExecutionDate, "dd/MM/yyyy"))) {
+                    var retValCompare = compareDates(BusinessDate, ExecutionDate);
+                    //alert(retValCompare);
+                    if (!retValCompare) {
+                        sDateErrors = "Other Details : SI Execution Date must be greater than Business Date.";
+                        populateErrorTable(sDateErrors);
+                    }
+                }
+            }
+            if (sDateErrors.trim().length > 0) {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+
+        function cmd_DisplayErrDialog_onclick() {
+
+            var errDlg = document.all("Tblerror");
+            if (errDlg.style.display == "none")
+                errDlg.style.display = "inline";
+            else
+                errDlg.style.display = "none";
+            //	showPopupErrorDialog();		
+        }
+
+        function clearErrorTable() {
+            var oTable;
+            oTable = document.all("Tblerror");
+            for (curr_row = oTable.rows.length - 1; curr_row >= 0; curr_row--) {
+                oTable.deleteRow(curr_row);
+            }
+        }
+
+        //function cmdSave_onClick() {
+        //   // alert('Hi');
+        //}
+
+        function isNewValidation(strValidationMsg) {
+            oTable = document.all("Tblerror");
+            var nrows = oTable.rows.length;
+            var i = 0;
+            var strTmpMsg;
+            for (i = 0; i < nrows; i++) {
+                strTmpMsg = oTable.rows(i).cells(0).innerHTML.trim();
+                ///alert(strTmpMsg.toUpperCase() +":::::"+strValidationMsg.toUpperCase());
+                if (strTmpMsg.toUpperCase().trim() == strValidationMsg.toUpperCase().trim()) {
+
+                    return false;
+                }
+            }
+            return true;
+        }
+
+
+        function populateErrorTable(sErrMsg) {
+            var newErrorRow;
+            var newErrorCell;
+            var oTable;
+            oTable = document.all("Tblerror");
+            var innrHtml = "";
+            innrHtml = "<font color=red size=1>" + sErrMsg + "</font>";
+            if (isNewValidation(innrHtml)) {
+                newErrorRow = oTable.insertRow();
+                newErrorCell = newErrorRow.insertCell();
+                newErrorCell.innerHTML = innrHtml;
+            }
+            IsValidEntryForm = false;
+        }
+
+
+        // ------------------ Helper: Empty Check ------------------
+        function isEmpty(v) {
+            return v == null || v.trim() === "";
+        }
+
+        // ------------------ Helper: Popup Error ------------------
+        function showError(msg) {
+            alert(msg);
+            return false;
+        }
+
+        // ------------------ Helper: Validate DD/MM/YYYY ------------------
+        function isValidDateDDMMYYYY(input) {
+
+            if (!/^\d{2}\/\d{2}\/\d{4}$/.test(input)) return false;
+
+            var parts = input.split("/");
+            var d = parseInt(parts[0], 10);
+            var m = parseInt(parts[1], 10) - 1;
+            var y = parseInt(parts[2], 10);
+
+            var dt = new Date(y, m, d);
+
+            return (dt.getFullYear() === y &&
+                dt.getMonth() === m &&
+                dt.getDate() === d);
+        }
+
+        // ========================================================================
+        //                     MAIN VALIDATION FOR NOMINEE 3
+        // ========================================================================
+        function ValidateNominee() {
+
+            // ========== NAME ==========
+           <%-- var name = document.getElementById("<%= txtThirdNomineeName.ClientID %>").value;
+    if (isEmpty(name)) return showError("Nominee Name is required.");
+    if (!/^[A-Za-z ]+$/.test(name))
+        return showError("Nominee Name must contain alphabets only.");
+
+    // ========== ADDRESS ==========
+    if (isEmpty(document.getElementById("<%= txtThirdNomineeAddress1.ClientID %>").value))
+        return showError("Address/Bldg is required.");
+
+    if (isEmpty(document.getElementById("<%= txtThirdNomineeAddress4.ClientID %>").value))
+        return showError("City is required.");
+
+    // ========== PIN ==========
+    var pin = document.getElementById("<%= txtThirdNomineePin.ClientID %>").value;
+    if (isEmpty(pin)) return showError("PIN is required.");
+    if (!/^\d{6}$/.test(pin)) return showError("PIN must be 6 digits.");
+
+    // ========== COUNTRY ==========
+    var country = document.getElementById("<%= ddlThirdfNomineeCountry.ClientID %>").value;
+    if (isEmpty(country)) return showError("Country is required.");
+
+    // ========== MOBILE ==========
+    var mobile = document.getElementById("<%= txtThirdNomineeMobileNo.ClientID %>").value;
+    if (isEmpty(mobile)) return showError("Mobile number is required.");
+    if (!/^\d{10}$/.test(mobile)) return showError("Mobile number must be 10 digits.");
+
+    // ========== EMAIL ==========
+    var email = document.getElementById("<%= txtThirdNomineeEmailId.ClientID %>").value;
+    if (isEmpty(email)) return showError("Email is required.");
+
+    var mailFormat = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!mailFormat.test(email))
+        return showError("Invalid Email format.");
+
+    // ========== AADHAR ==========
+    var aadhaar = document.getElementById("<%= txtThirdNomineeAadhar.ClientID %>").value;
+    if (!isEmpty(aadhaar) && !/^\d{12}$/.test(aadhaar))
+        return showError("Aadhar must be 12 digits.");
+
+    // ========== PAN ==========
+    var chkPan = document.getElementById("<%= chkThirdNomineePanNo.ClientID %>").checked;
+    var pan = document.getElementById("<%= txtThirdNomineePan.ClientID %>").value;
+
+    if (!chkPan) {
+        if (isEmpty(pan)) return showError("PAN No. is required.");
+
+        if (!/^[A-Z]{5}[0-9]{4}[A-Z]$/.test(pan.toUpperCase()))
+            return showError("Invalid PAN format.");
+    }
+
+    // ========== DOB IF MINOR ==========
+    var minor = document.getElementById("<%= chkThirdNomineeIsMinor.ClientID %>").checked;
+    var dob = document.getElementById("<%= txtThirdNomineeDob.ClientID %>").value;
+
+    if (minor) {
+        if (isEmpty(dob) || dob == "dd/mm/yyyy")
+            return showError("Minor Nominee Date of Birth is required.");
+
+        if (!isValidDateDDMMYYYY(dob))
+            return showError("Invalid Date of Birth Format (dd/mm/yyyy).");
+    }
+
+    // ========== BANK ACCOUNT NUMBER ==========
+    var bankAcct = document.getElementById("<%= txtThirdNomineeBankAcctNo.ClientID %>").value;
+    if (!isEmpty(bankAcct) && !/^\d{6,18}$/.test(bankAcct))
+        return showError("Bank Account No. must be 6–18 digits.");
+
+    // ========== IFSC ==========
+    var ifsc = document.getElementById("<%= txtThirdNomineeBankCode.ClientID %>").value;
+    if (!isEmpty(ifsc) && !/^[A-Za-z]{4}\d{7}$/.test(ifsc))
+        return showError("Invalid IFSC format (e.g., HDFC0001234).");
+
+    // ========== SHARE % ==========
+            var share = document.getElementById("<%= txtThirdNomineeSharePercentage.ClientID %>").value;
+            if (!isEmpty(share) && (isNaN(share) || share < 0 || share > 100))
+                return showError("Share Percentage must be between 0 and 100.");
+
+            return true; // allow submit--%>
+
+            var hasError = false;
+
+            // local wrapper so we track if any errors exist
+            function addLocalError(msg) {
+                hasError = true;
+                addError(msg);     // this writes to Tblerror
+            }
+
+            // ========== SERIAL NUMBER ==========
+            var serial = document.getElementById("<%= hdnSerialNumber.ClientID %>").value;
+
+            if (isEmpty(serial))
+                addLocalError("Serial No. cannot be blank.");
+
+
+            // ========== NAME ==========
+            var name = document.getElementById("<%= txtThirdNomineeName.ClientID %>").value;
+            if (isEmpty(name)) addLocalError("Nominee Name is required.");
+            else if (!/^[A-Za-z ]+$/.test(name)) addLocalError("Nominee Name must contain alphabets only.");
+
+            // ========== ADDRESS ==========
+            if (isEmpty(document.getElementById("<%= txtThirdNomineeAddress1.ClientID %>").value))
+                addLocalError("Address/Bldg is required.");
+
+            if (isEmpty(document.getElementById("<%= txtThirdNomineeAddress4.ClientID %>").value))
+                addLocalError("City is required.");
+
+            // ========== PIN ==========
+            var pin = document.getElementById("<%= txtThirdNomineePin.ClientID %>").value;
+            if (isEmpty(pin)) addLocalError("PIN is required.");
+            else if (!/^\d{6}$/.test(pin)) addLocalError("PIN must be 6 digits.");
+
+            // ========== COUNTRY ==========
+            var country = document.getElementById("<%= ddlThirdfNomineeCountry.ClientID %>").value;
+            if (isEmpty(country)) addLocalError("Country is required.");
+
+            // ========== MOBILE ==========
+            var mobile = document.getElementById("<%= txtThirdNomineeMobileNo.ClientID %>").value;
+            if (isEmpty(mobile)) addLocalError("Mobile number is required.");
+            else if (!/^\d{10}$/.test(mobile)) addLocalError("Mobile number must be 10 digits.");
+
+            // ========== EMAIL ==========
+            var email = document.getElementById("<%= txtThirdNomineeEmailId.ClientID %>").value;
+            if (isEmpty(email)) addLocalError("Email is required.");
+            else {
+                var mailFormat = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!mailFormat.test(email))
+                    addLocalError("Invalid Email format.");
+            }
+
+            
+
+            // ========== AADHAR ==========
+            var aadhaar = document.getElementById("<%= txtThirdNomineeAadhar.ClientID %>").value;
+    if (!isEmpty(aadhaar) && !/^\d{12}$/.test(aadhaar))
+        addLocalError("Aadhar must be 12 digits.");
+
+    // ========== PAN ==========
+    var chkPan = document.getElementById("<%= chkThirdNomineePanNo.ClientID %>").checked;
+    var pan = document.getElementById("<%= txtThirdNomineePan.ClientID %>").value;
+
+    if (!chkPan) {
+        if (isEmpty(pan)) addLocalError("PAN No. is required.");
+        else if (!/^[A-Z]{5}[0-9]{4}[A-Z]$/.test(pan.toUpperCase()))
+            addLocalError("Invalid PAN format.");
+            }
+
+            if (document.all("ddlThirdNomineeRelationshipCode").value.toString() == "" ||
+                document.all("ddlThirdNomineeRelationshipCode").value.toString() == "-1") {
+
+                addLocalError("Relation required ");
+
+            }
+
+    // ========== DOB IF MINOR ==========
+    var minor = document.getElementById("<%= chkThirdNomineeIsMinor.ClientID %>").checked;
+    var dob = document.getElementById("<%= txtThirdNomineeDob.ClientID %>").value;
+
+    if (minor) {
+        if (isEmpty(dob) || dob === "dd/mm/yyyy")
+            addLocalError("Minor Nominee Date of Birth is required.");
+        else if (!isValidDateDDMMYYYY(dob))
+            addLocalError("Invalid Date of Birth Format (dd/mm/yyyy).");
+    }
+
+    // ========== BANK ACCOUNT NUMBER ==========
+    var bankAcct = document.getElementById("<%= txtThirdNomineeBankAcctNo.ClientID %>").value;
+    if (!isEmpty(bankAcct) && !/^\d{6,18}$/.test(bankAcct))
+        addLocalError("Bank Account No. must be 6–18 digits.");
+
+    // ========== IFSC ==========
+    var ifsc = document.getElementById("<%= txtThirdNomineeBankCode.ClientID %>").value;
+    if (!isEmpty(ifsc) && !/^[A-Za-z]{4}\d{7}$/.test(ifsc))
+        addLocalError("Invalid IFSC format (e.g., HDFC0001234).");
+
+    // ========== SHARE % ==========
+    var share = document.getElementById("<%= txtThirdNomineeSharePercentage.ClientID %>").value;
+    if (!isEmpty(share) && (isNaN(share) || share < 0 || share > 100))
+        addLocalError("Share Percentage must be between 0 and 100.");
+
+    // ---------------- FINAL CHECK ----------------
+            if (hasError) {
+                return false;   // important: NO alert here
+            }
+            return true;
+        }
+
+
+        function ValidateGuardianSection() {
+
+            // Validate **only if Nominee is Minor**
+            <%--var isMinor = document.getElementById("<%= chkThirdNomineeIsMinor.ClientID %>").checked;
+            if (!isMinor) return true;   // If not minor → skip guardian validation
+
+            // ---------------------- Guardian Name ----------------------
+            var name = document.getElementById("<%= txtThirdMinorNomineeGuardianName.ClientID %>").value;
+            if (isEmpty(name)) return showError("Guardian Name is required.");
+
+            // ---------------------- Address 1 ----------------------
+            var a1 = document.getElementById("<%= txtThirdMinorNomineeGuardianAddr1.ClientID %>").value;
+            if (isEmpty(a1)) return showError("Guardian Address/Bldg is required.");
+
+            // ---------------------- Address 4 (City) ----------------------
+            var a4 = document.getElementById("<%= txtThirdMinorNomineeGuardianAddr4.ClientID %>").value;
+            if (isEmpty(a4)) return showError("Guardian City is required.");
+
+            // ---------------------- PIN ----------------------
+            var pin = document.getElementById("<%= txtThirdMinorNomineeGuardianPin.ClientID %>").value;
+            if (isEmpty(pin)) return showError("Guardian PIN is required.");
+            if (!/^\d{6}$/.test(pin)) return showError("Guardian PIN must be 6 digits.");
+
+            // ---------------------- ISD Code ----------------------
+            var isd = document.getElementById("<%= txtThirdMinorNomineeGuardianIsdCode.ClientID %>").value;
+            if (!isEmpty(isd) && !/^\d{1,3}$/.test(isd))
+                return showError("Guardian ISD Code must be numeric (1–3 digits).");
+
+            // ---------------------- Mobile ----------------------
+            var mob = document.getElementById("<%= txtThirdMinorNomineeGuardianMobile.ClientID %>").value;
+            if (!isEmpty(mob) && !/^\d{10,13}$/.test(mob))
+                return showError("Guardian Mobile number must be 10–13 digits.");
+
+            // ---------------------- Phone ----------------------
+            var phone = document.getElementById("<%= txtThirdMinorNomineeGuardianPhone.ClientID %>").value;
+    if (!isEmpty(phone) && !/^\d{6,15}$/.test(phone))
+        return showError("Guardian Phone number must be 6–15 digits.");
+
+    // ---------------------- Fax ----------------------
+    var fax = document.getElementById("<%= txtThirdMinorNomineeGuardianFax.ClientID %>").value;
+    if (!isEmpty(fax) && !/^\d{6,15}$/.test(fax))
+        return showError("Guardian Fax must be 6–15 digits.");
+
+    // ---------------------- Email ----------------------
+    var email = document.getElementById("<%= txtThirdMinorNomineeGuardianEmail.ClientID %>").value;
+    if (!isEmpty(email)) {
+        var mailFormat = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!mailFormat.test(email))
+            return showError("Invalid Guardian Email format.");
+    }
+
+    // ---------------------- Aadhaar ----------------------
+    var aad = document.getElementById("<%= txtThirdMinorNomineeGuardianAadhar.ClientID %>").value;
+    if (!isEmpty(aad) && !/^\d{12}$/.test(aad))
+        return showError("Guardian Aadhaar must be 12 digits.");
+
+    // ---------------------- Vault Ref ----------------------
+    var vault = document.getElementById("<%= txtThirdMinorNomineeGuardianVaultRefNo.ClientID %>").value;
+    if (!isEmpty(vault) && vault.length < 5)
+        return showError("Invalid Guardian Aadhar Vault Reference Number.");
+
+    // ---------------------- PAN ----------------------
+    var panChecked = document.getElementById("<%= ChkThrdNomineeGrdPan.ClientID %>").checked;
+    var pan = document.getElementById("<%= txtThirdMinorNomineeGuardianPan.ClientID %>").value;
+
+    if (!panChecked) {
+        if (isEmpty(pan)) return showError("Guardian PAN is required.");
+        if (!/^[A-Z]{5}[0-9]{4}[A-Z]$/.test(pan.toUpperCase()))
+            return showError("Invalid Guardian PAN format.");
+    }
+
+    // ---------------------- Country ----------------------
+    var country = document.getElementById("<%= ddlThrdNomineeGrdCountry.ClientID %>").value;
+    if (isEmpty(country)) return showError("Guardian Country is required.");
+
+    // ---------------------- State ----------------------
+            var state = document.getElementById("<%= ddlThrdNomineeGrdState.ClientID %>").value;
+            if (isEmpty(state)) return showError("Guardian State is required.");
+
+            return true; // VALID--%>
+            var hasError = false;
+
+            function addLocalError(msg) {
+                hasError = true;
+                addError(msg);
+            }
+
+            var isValid = true;
+
+            // Guardian Name
+            var name = document.getElementById("<%= txtThirdMinorNomineeGuardianName.ClientID %>").value;
+            if (isEmpty(name)) { addLocalError("Guardian Name is required."); isValid = false; }
+
+            // Address 1
+            var a1 = document.getElementById("<%= txtThirdMinorNomineeGuardianAddr1.ClientID %>").value;
+            if (isEmpty(a1)) { addLocalError("Guardian Address/Bldg is required."); isValid = false; }
+
+            // City
+            var a4 = document.getElementById("<%= txtThirdMinorNomineeGuardianAddr4.ClientID %>").value;
+            if (isEmpty(a4)) { addLocalError("Guardian City is required."); isValid = false; }
+
+            // PIN
+            var pin = document.getElementById("<%= txtThirdMinorNomineeGuardianPin.ClientID %>").value;
+            if (isEmpty(pin)) { addLocalError("Guardian PIN is required."); isValid = false; }
+            else if (!/^\d{6}$/.test(pin)) { addLocalError("Guardian PIN must be 6 digits."); isValid = false; }
+
+            // ISD Code
+            var isd = document.getElementById("<%= txtThirdMinorNomineeGuardianIsdCode.ClientID %>").value;
+            if (!isEmpty(isd) && !/^\d{1,3}$/.test(isd)) {
+                addLocalError("Guardian ISD Code must be numeric (1–3 digits).");
+                isValid = false;
+            }
+
+            // Mobile
+            var mob = document.getElementById("<%= txtThirdMinorNomineeGuardianMobile.ClientID %>").value;
+            if (!isEmpty(mob) && !/^\d{10,13}$/.test(mob)) {
+                addLocalError("Guardian Mobile number must be 10–13 digits.");
+                isValid = false;
+            }
+
+            // Phone
+            var phone = document.getElementById("<%= txtThirdMinorNomineeGuardianPhone.ClientID %>").value;
+            if (!isEmpty(phone) && !/^\d{6,15}$/.test(phone)) {
+                addLocalError("Guardian Phone number must be 6–15 digits.");
+                isValid = false;
+            }
+
+            // Fax
+            var fax = document.getElementById("<%= txtThirdMinorNomineeGuardianFax.ClientID %>").value;
+    if (!isEmpty(fax) && !/^\d{6,15}$/.test(fax)) {
+        addLocalError("Guardian Fax must be 6–15 digits.");
+        isValid = false;
+    }
+
+    // Email
+    var email = document.getElementById("<%= txtThirdMinorNomineeGuardianEmail.ClientID %>").value;
+    if (!isEmpty(email)) {
+        var mailFormat = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!mailFormat.test(email)) {
+            addLocalError("Invalid Guardian Email format.");
+            isValid = false;
+        }
+    }
+
+    // Aadhaar
+    var aad = document.getElementById("<%= txtThirdMinorNomineeGuardianAadhar.ClientID %>").value;
+    if (!isEmpty(aad) && !/^\d{12}$/.test(aad)) {
+        addLocalError("Guardian Aadhaar must be 12 digits.");
+        isValid = false;
+    }
+
+    // Vault Reference
+    var vault = document.getElementById("<%= txtThirdMinorNomineeGuardianVaultRefNo.ClientID %>").value;
+    if (!isEmpty(vault) && vault.length < 5) {
+        addLocalError("Invalid Guardian Aadhar Vault Reference Number.");
+        isValid = false;
+    }
+
+    // PAN
+    var panChecked = document.getElementById("<%= ChkThrdNomineeGrdPan.ClientID %>").checked;
+    var pan = document.getElementById("<%= txtThirdMinorNomineeGuardianPan.ClientID %>").value;
+
+    if (!panChecked) {
+        if (isEmpty(pan)) {
+            addLocalError("Guardian PAN is required.");
+            isValid = false;
+        } else if (!/^[A-Z]{5}[0-9]{4}[A-Z]$/.test(pan.toUpperCase())) {
+            addLocalError("Invalid Guardian PAN format.");
+            isValid = false;
+        }
+    }
+
+    // Country
+    var country = document.getElementById("<%= ddlThrdNomineeGrdCountry.ClientID %>").value;
+    if (isEmpty(country)) { addLocalError("Guardian Country is required."); isValid = false; }
+
+    // State
+            var state = document.getElementById("<%= ddlThrdNomineeGrdState.ClientID %>").value;
+            if (isEmpty(state)) { addLocalError("Guardian State is required."); isValid = false; }
+
+            //return isValid;
+            if (hasError) return false;
+            return true;
+        }
+
+
+        function cmdSave_onClick() {
+
+            clearSummary();        // clear old rows
+
+            var overallValid = true;
+
+            if (!ValidateNominee()) {
+                overallValid = false;
+            }
+
+            var isMinor = document.getElementById("<%= chkThirdNomineeIsMinor.ClientID %>").checked;
+            if (isMinor) {
+                if (!ValidateGuardianSection()) {
+                    overallValid = false;
+                }
+            }
+
+            if (!overallValid) {
+                // show error area (if you have a wrapper div)
+                var tbl = getErrorTable();
+                if (tbl && tbl.style.display === "none") {
+                    tbl.style.display = "block"; // or "inline" depending on your CSS
+                }
+
+                // if you have an outer dialog div
+                var dlg = document.getElementById("errorDialog");
+                if (dlg) {
+                    dlg.style.visibility = "visible";
+                }
+
+                return false;  // cancel submit
+            }
+
+            return true;       // submit
+            //if (!ValidateNominee()) return false;
+
+            //if (!ValidateGuardianSection()) return false;
+
+            //return true;
+            //try {
+            //    // Check if parent frames and Header frame exist before accessing
+            //    if (window.parent && window.parent.frames && window.parent.frames["Header"] &&
+            //        window.parent.frames["Header"].document &&
+            //        window.parent.frames["Header"].document.all("lblNSDLDpId")) {
+
+            //        var dpId = window.parent.frames["Header"].document.all("lblNSDLDpId").innerText;
+
+            //        if (dpId == 'IN300159' || dpId == 'IN300214') {
+            //            if (document.all("hdnDPID") != null) {
+            //                document.all("hdnDPID").value = dpId;
+            //            }
+            //        }
+            //    }
+            //} catch (error) {
+            //    // Continue execution even if frame access fails
+            //}
+
+            //// Hide save button to prevent double submission
+            //if (document.all("cmdSave") != null) {
+            //    document.all("cmdSave").style.display = "none";
+            //}
+
+            //var isValid = false;
+
+            //// Call the validateEntryForm function
+            //isValid = ValidateNominee();
+
+            //// If validation passes, allow form submission
+            //if (isValid == true) {
+            //    return true;
+            //} else {
+            //    // Show validation errors
+            //    if (document.all("errorDialog") != null) {
+            //        document.all("errorDialog").style.visibility = "visible";
+            //    }
+
+            //    // Call function to display error dialog if it exists
+            //    if (typeof cmd_DisplayErrDialog_onclick == 'function') {
+            //        cmd_DisplayErrDialog_onclick();
+            //    }
+
+            //    // Show the error table
+            //    var Tblerror = document.all("Tblerror");
+            //    if (Tblerror != null && Tblerror.style.display == "none") {
+            //        Tblerror.style.display = "inline";
+            //    }
+
+            //    // Show save button again so user can retry
+            //    if (document.all("cmdSave") != null) {
+            //        document.all("cmdSave").style.display = "inline";
+            //    }
+
+            //    return false;
+            //}
+            //alert('Hi');
+            //return true;
+            //try {
+            //    // Added By Chandni on 16-1-2017
+            //    // Check if parent frames and Header frame exist before accessing
+            //    if (window.parent &&
+            //        window.parent.frames &&
+            //        window.parent.frames["Header"] &&
+            //        window.parent.frames["Header"].document &&
+            //        window.parent.frames["Header"].document.all("lblNSDLDpId")) {
+
+            //        var dpId = window.parent.frames["Header"].document.all("lblNSDLDpId").innerText;
+
+            //        if (dpId == 'IN300159' || dpId == 'IN300214') {
+            //            document.all("hdnDPID").value = dpId;
+            //        }
+
+            //        //Changes Start for SBI CAP
+            //        if (dpId == 'IN306114') {
+            //            if (document.all("lstAccntType").value != 4 && document.all("lstAccntType").value != 7) {
+            //                document.getElementById("txtLAddress4").value = document.getElementById("ddlLAddress4").value;
+            //                document.getElementById("txtCAddress4").value = document.getElementById("ddlCAddress4").value;
+            //                document.getElementById("txtFAddress4").value = document.getElementById("ddlFAddress4").value;
+            //                document.getElementById("txtNGAddress4").value = document.getElementById("ddlNGAddress4").value;
+            //                document.getElementById("txtBnkAddress4").value = document.getElementById("ddlBnkAddress4").value;
+            //                document.getElementById("txtMinorNomGrdAdd4").value = document.getElementById("ddlMinorNomGrdAdd4").value;
+            //                document.getElementById("txtSecCity").value = document.getElementById("ddlSecCity").value;
+            //                document.getElementById("txtThrdCity").value = document.getElementById("ddlThrdCity").value;
+            //                document.getElementById("txtMinorHldrNomAdd4").value = document.getElementById("ddlMinorHldrNomAdd4").value;
+            //            }
+            //            //document.getElementById("chkFirstHolderPanNo").checked = document.getElementById("chkFirstHolderPanNo1").checked;
+            //            document.getElementById("txtITPANo").value = document.getElementById("txtITPANo1").value;
+            //        }
+            //        //Changes End for SBI CAP
+            //    }
+            //} catch (error) {
+            //    console.error("Error accessing parent frame:", error);
+            //    // Continue execution even if frame access fails
+            //}
+
+            ////if (document.all("optGuardian") && document.all("optGuardian").checked == true) {
+            ////    document.all("ckhSecGetParAddress").checked = false;
+            ////    document.all("ckhThrdGetParAddress").checked = false;
+            ////    document.all("chkSecHldrGetCoAddress").checked = false;
+            ////    document.all("chkThrdHldrGetCoAddress").checked = false;
+            ////    if (typeof optMinorGuardian_Click === 'function') {
+            ////        optMinorGuardian_Click();
+            ////    }
+            ////}
+
+            //var retval = true;
+            //document.all("cmdSave").style.display = "None";
+
+            //if (document.all("lstAccntType") && document.all("lstAccntType").disabled != false) {
+            //    retval = CheckFor_Changes(document.forms[0].all);
+            //}
+
+            //if (retval == false) {
+            //    alert("No Details modified on the form,\nPlease update any of the allowed data before proceeding.");
+            //    document.all("cmdSave").style.display = "inline";
+            //    return false;
+            //}
+
+            //var isValid;
+            //var isDateValid;
+            //var isIFSCValid;
+            //var isOtherBankValid;
+            //var isFinancialBankValid;
+            //var isPanValidate;
+            //alert("validateEntryForm");
+            //isValid = validateEntryForm();
+            //alert("validateDates");
+            //isDateValid = validateDates();
+            //alert("Validate_IFSC");
+            //isIFSCValid = Validate_IFSC();
+            //isOtherBankValid = validate_OtherDetailTab_BankDetails();
+            //isFinancialBankValid = validate_FinancialTab_BankDetails();
+            //isPanValidate = ValidatePANForAllHolders();
+
+            //if (isValid && isDateValid && isIFSCValid && IsValidEntryForm && isOtherBankValid && isFinancialBankValid && isPanValidate && ValidateInwardId()) {
+            //    return true;
+            //} else {
+            //    document.getElementById("errorDialog").style.visibility = "visible";
+            //    cmd_DisplayErrDialog_onclick();
+
+            //    if (parent.frames("main") && parent.frames("main").Tblerror) {
+            //        var errDlg = parent.frames("main").Tblerror;
+            //        if (errDlg.style.display == "none") { 
+            //            errDlg.style.display = "inline";
+            //        }
+            //    }
+
+            //    document.all("cmdSave").style.display = "inline";
+            //    return false;
+            //}
+        }
+
+    </script>
+
+    <script language="Javascript">
+
+        function cmdDivIFSCSearchThirdNominee_onClick() {
+            var oArg = null;
+            var retVal = window.showModalDialog("frameIFSCSearch.htm", oArg);
+            if (retVal != null) {
+
+                document.getElementById("txtThirdNomineeBankCode").value = retVal.IFSC;
+                document.getElementById("txtThirdNomineeBankAcctName").value = retVal.BankName;
+            }
+
+            //openHelpList({
+            //    title: "IFSC BANK DETAILS",
+            //    iframeUrl: "IFSCHelpList.aspx",
+            //    mappings: {
+            //        IFSC: "txtThirdNomineeBankCode",
+            //        BankName: "txtThirdNomineeBankAcctName"
+            //    },
+            //    cellIndexes: {
+            //        IFSC: 0,
+            //        BankName: 1
+            //    }
+            //});
+
+        }
+
+
+        //function ValidateEntryForm() {
+
+        //    // Check dropdown
+        //    var serial = document.getElementById("lstSerialNumber");
+        //    if (serial.value.trim() === "") {
+        //        alert("Please select a Serial Number.");
+        //        serial.focus();
+        //        return false;
+        //    }
+
+        //    // Check nominee name
+        //    var nominee = document.getElementById("Text1");
+        //    if (nominee.value.trim() === "") {
+        //        alert("Please enter Nominee Name.");
+        //        nominee.focus();
+        //        return false;
+        //    }
+
+        //    return true; // Validation passed
+        //}
+
+        function FirstThirdGaurdianSame() {
+            if (document.all("chkFirstThirdGuardianSameFlag").checked) {
+                document.all("chkThirdNomineeIsMinor").checked = true;
+                document.all("pnlMinorNomineeGuardianDetails3").style.display = "inline";
+                document.all("txtThirdMinorNomineeGuardianName").value
+                    = window.parent.document.all("txtMinorNomGrdName").value;
+                document.all("txtThirdMinorNomineeGuardianAddr1").value
+                    = window.parent.document.all("txtMinorNomGrdAdd1").value;
+                document.all("txtThirdMinorNomineeGuardianAddr2").value
+                    = window.parent.document.all("txtMinorNomGrdAdd2").value;
+                document.all("txtThirdMinorNomineeGuardianAddr3").value
+                    = window.parent.document.all("txtMinorNomGrdAdd3").value;
+                document.all("txtThirdMinorNomineeGuardianAddr4").value
+                    = window.parent.document.all("txtMinorNomGrdAdd4").value;
+                document.all("txtThirdMinorNomineeGuardianPin").value
+                    = window.parent.document.all("txtMinorNomGrdPIN").value;
+                document.all("txtThirdMinorNomineeGuardianMobile").value
+                    = window.parent.document.all("txtFirstMinorNomineeGuardianMobile").value;
+                document.all("txtThirdMinorNomineeGuardianPhone").value
+                    = window.parent.document.all("txtFirstMinorNomineeGuardianPhone").value;
+                document.all("txtThirdMinorNomineeGuardianFax").value
+                    = window.parent.document.all("txtFirstMinorNomineeGuardianFax").value;
+                document.all("txtThirdMinorNomineeGuardianEmail").value
+                    = window.parent.document.all("txtFirstMinorNomineeGuardianEmail").value;
+                document.all("txtThirdMinorNomineeGuardianAadhar").value
+                    = window.parent.document.all("txtFirstMinorNomineeGuardianAadhar").value;
+                document.all("txtThirdMinorNomineeGuardianPan").value
+                    = window.parent.document.all("txtFirstMinorNomineeGuardianPan").value;
+                if (window.parent.document.all("ChkFirstNomineeGrdPan").checked == true) {
+                    document.all("ChkThrdNomineeGrdPan").checked = true;
+                }
+                else {
+                    document.all("ChkThrdNomineeGrdPan").checked = false;
+                }
+
+                document.all("txtThirdMinorNomineeGuardianName").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianAddr1").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianAddr2").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianAddr3").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianAddr4").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianPin").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianMobile").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianPhone").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianFax").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianEmail").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianAadhar").readOnly = true;
+                document.all("txtThirdMinorNomineeGuardianPan").readOnly = true;
+                document.all("cmbAddressesSameAs3").readOnly = true;
+                document.all("ChkThrdNomineeGrdPan").readOnly = true;
+                //document.all("chkThirdNomineeIsMinor").disabled = true;
+
+
+            }
+            else {
+
+                document.all("txtThirdMinorNomineeGuardianName").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianAddr1").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianAddr2").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianAddr3").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianAddr4").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianPin").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianMobile").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianPhone").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianFax").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianEmail").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianAadhar").readOnly = false;
+                document.all("txtThirdMinorNomineeGuardianPan").readOnly = false;
+                document.all("cmbAddressesSameAs3").readOnly = false;
+                document.all("ChkThrdNomineeGrdPan").readOnly = false;
+                //document.all("chkThirdNomineeIsMinor").disabled = false;
+
+                document.all("txtThirdMinorNomineeGuardianName").value = "";
+                document.all("txtThirdMinorNomineeGuardianAddr1").value = "";
+                document.all("txtThirdMinorNomineeGuardianAddr2").value = "";
+                document.all("txtThirdMinorNomineeGuardianAddr3").value = "";
+                document.all("txtThirdMinorNomineeGuardianAddr4").value = "";
+                document.all("txtThirdMinorNomineeGuardianPin").value = "";
+                document.all("txtThirdMinorNomineeGuardianMobile").value = "";
+                document.all("txtThirdMinorNomineeGuardianPhone").value = "";
+                document.all("txtThirdMinorNomineeGuardianFax").value = "";
+                document.all("txtThirdMinorNomineeGuardianEmail").value = "";
+                document.all("txtThirdMinorNomineeGuardianAadhar").value = "";
+                document.all("txtThirdMinorNomineeGuardianPan").value = "";
+                document.all("ChkThrdNomineeGrdPan").checked = false;
+
+                //  document.all("pnlMinorNomineeGuardianDetails3").style.display = "none";
+                // document.all("txtThirdNomineeDob").disabled = true;
+            }
+        }
+
+
+        
+        
+    </script>
+</head>
+<body language="javascript">
+    <div style="z-index: 1; left: 40px; visibility: visible; width: 95%; position: absolute; top: 10px">
+        <form id="InwardSlips" method="post" runat="server">
+            <table width="100%">
+                <asp:HiddenField ID="hdnSerialNumber" runat="server" />
+                <input style="width: 20px; height: 19px" id="hdnToken" size="1" type="hidden" name="hdnToken"
+                runat="server">
+                <input style="width: 20px; height: 19px" id="hdnAcctId" size="1" type="hidden" name="hdnAcctId"
+                runat="server">
+                <input style="width: 20px; height: 19px" id="hdnMode" size="1" type="hidden" name="hdnMode"
+                runat="server">
+                <tr width="100%">
+                    <td style="width: 761px; height: 16px" align="left">
+                        <asp:Label ID="lblTitle" runat="server" ForeColor="Blue" Width="200px" Font-Bold="True" Font-Size="X-Small"
+                            CssClass="&#13;&#10;&#9;&#9;&#9;&#9;&#9;&#9;Title"> Additional Nominee Details</asp:Label><asp:Label ID="lblMessage" runat="server" ForeColor="Red" Width="330px" Visible="false">Label</asp:Label></td>
+                </tr>
+                <tr>
+                    <td valign="top"  align="left">
+                        <div style="overflow: auto; width: 100%; height: 100%" id="divResult">
+                            <asp:Xml ID="XMlViewECSDetails" runat="server" TransformSource="css/ViewAdditionalNomineeDetails.xslt"></asp:Xml>
+                        </div>
+                        &nbsp;
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                            <input accesskey="N" style="width: 130px; height: 20px" id="cmdAddNewNominee" class="InputButton"
+                                tabindex="19"  value="+ Add New Nominee" type="submit" name="cmdAddNewNominee" runat="server">&nbsp;
+                        </td>
+                </tr>
+                <tr>
+                    <td><table>
+                    <%--<tr>
+                        <td style="width: 92px; height: 24px">Select No. </td>
+                        <td style="width: 379px; height: 24px"><font color="red"><SELECT style="WIDTH: 160px" id="lstSerialNumber" tabIndex="14" name="lstBnkAccntType" runat="server" onchange="document.getElementById('hdnSerialNumber').value = this.value;">
+															<OPTION selected></OPTION>
+														</SELECT><FONT color="red">*</FONT></font></td>
+                    </tr>--%>
+                    <tr>
+                        <%--<td style="width: 88px; height: 17px">Nominee Name
+                        </td>
+                        <td style="width: 59px; height: 17px" colspan="3">
+                            <input style="width: 264px; height: 20px" id="Text1" class="InputText" tabindex="28"
+                                maxlength="135" size="38" name="txtNomineeName" runat="server"></td>--%>
+                    </tr>
+                    <%--<tr>
+                        <td>
+                            <input accesskey="N" style="width: 80px; height: 20px" id="cmdSave" class="InputButton" 
+                                tabindex="19"  onclick="return cmdSave_onClick();" value="Save" type="submit" name="cmdSave" runat="server">&nbsp;
+                        </td>
+                        <td>
+                            <input accesskey="S" style="width: 80px; height: 20px" id="cmdUpdate" class="InputButton"
+                                tabindex="20"  value="Update" type="submit" name="cmdUpdate"
+                                runat="server">&nbsp;
+                             <input accesskey="C" style="width: 80px; height: 20px" id="cmdCancel" class="InputButton"
+                                tabindex="24" value="Delete" type="submit" name="cmdDelete" runat="server">
+                        </td>
+                       
+                    </tr>--%>
+                </table></td>
+                </tr>
+                <tr>
+                    <td>
+                        <table id="tblnominee3" runat="server" style="display:none;">
+                        <tr>
+                            <td valign="top" rowspan="8" align="left">
+                                <table id="pnlNGDetails3" border="0" cellspacing="1" cellpadding="1" width="100%" name="pnlNGDetails3">
+                                    <tr>
+                                        <td width="20%"></td>
+                                        <td width="80%"></td>
+                                    </tr>
+                                    <tr>
+                                        <td colspan="2" class="auto-style4"><%--<strong>Nominee 3</strong>--%>
+                                           <%-- <input style="width: 80px; height: 20px" id="btnThirdNomineeChange" class="inputButton"
+                                                tabindex="30" onclick="cmdNomineeChange_onclick()" value="Change" type="button" name="btnThirdNomineeChange" runat="server">--%>
+                                            <input style="width: 80px; display: none; height: 20px" id="btnThirdNomineeDone" class="inputButton"
+                                                tabindex="31" onclick="cmdNomineeDone_onclick()" value="Done" type="button" name="btnThirdNomineeDone"
+                                                runat="server">&nbsp;
+                                            <input style="width: 80px; display: none; height: 20px" id="btnThirdNomineeCancel" class="inputButton"
+                                                tabindex="32" onclick="cmdNomineeCancel_onclick()" value="Cancel" type="button" name="btnThirdNomineeCancel"
+                                                runat="server">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td></td>
+                                        <td>
+                                            <input id="chkCopyToNG3Address" tabindex="33" onclick="CopyLocalAddressToNominee3()" type="checkbox"
+                                                name="chkCopyToNG3Address" runat="server"><font size="1">Same as Local Address</font>
+                                        </td>
+                                    </tr>
+                                    <tr>
+    <td style="width: 92px; height: 24px">Select No. </td>
+    <td style="width: 379px; height: 24px"><font color="red"><SELECT style="WIDTH: 160px" id="lstSerialNumber" tabIndex="14" name="lstSerialNumber" runat="server" onchange="document.getElementById('hdnSerialNumber').value = this.value;">
+													<OPTION selected></OPTION>
+												</SELECT><FONT color="red">*</FONT></font></td>
+</tr>
+                                    <tr>
+                                        <td class="Label">UCIC</td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeUCIC"
+                                                         runat="server"
+                                                         MaxLength="10"
+                                                         CssClass="TextBox"
+                                                         onkeypress="return AllowOnlyDigits(event);">
+                                            </asp:TextBox>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>Name
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeName" TabIndex="1" runat="server" Width="250px" CssClass="InputText"
+                                                MaxLength="45" Height="20px" Columns="45"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Address/Bldg</td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeAddress1" TabIndex="2" runat="server" Width="250px" CssClass="InputText"
+                                                MaxLength="100" Height="20px" Columns="35"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Street/Area</td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeAddress2" TabIndex="3" runat="server" Width="250px" CssClass="InputText"
+                                                MaxLength="36" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="locality">Locality </label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeAddress3" TabIndex="4" runat="server" Width="250px" CssClass="InputText"
+                                                MaxLength="36" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="city">City</label></td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeAddress4" TabIndex="5" runat="server" Width="250px" CssClass="inputText"
+                                                MaxLength="36" Height="20px" Columns="35" onchange="return txtThirdNomineeAddress4_onChange();"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td>PIN</td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineePin" TabIndex="6" runat="server" Width="72px" CssClass="InputText" onkeypress="return isDigit(String.fromCharCode(event.keyCode || event.which));" 
+                                                MaxLength="6" Height="20px" Columns="6"></asp:TextBox>&nbsp;<font color="red">*</font></td>
+                                    </tr>
+                                     <tr class="pmlaSupport">
+                                                <td style="width: 80px">
+                                                    <label for="ddlThirdfNomineeCountry">Country</label>
+                                                </td>
+                                                <td>
+                                                    <asp:DropDownList Style="heigth: 20px" ID="ddlThirdfNomineeCountry" TabIndex="6" Width="150" runat="server" onchange="ddlThirdfNomineeCountry_onchange()"></asp:DropDownList><font color="red">*</font></td>
+                                            </tr>
+                                                  <tr class="pmlaSupport">
+                                                    <td style="width: 80px">
+                                                        <label for="ddlThirdfNomineeState">State</label>
+                                                    </td>
+                                                    <td>
+                                                        <asp:DropDownList Style="heigth: 20px" ID="ddlThirdfNomineeState" TabIndex="6" Width="150" runat="server"></asp:DropDownList></td>
+                                                </tr>
+                                    <%--<tr class="pmlaSupport">
+										<td style="WIDTH: 80px"><label for="ddlNGCountry">Country</label>
+										</td>
+										<td><asp:dropdownlist style="HEIGTH: 20px" id="ddlNGCountry" tabIndex="39" Width="150" Runat="server"></asp:dropdownlist></td>
+									</tr>--%>
+                                    <tr>
+                                        <td>
+                                            <label class="MobileNo">Mobile No</label>
+                                        </td>
+                                        <td>
+                                                     &nbsp;<asp:Textbox id="txtThirdfNomineeISDCode" style="WIDTH: 40px; HEIGHT: 20px" tabindex="9"
+                                                    value="91" name="txtISDCode" runat="server"></asp:Textbox>&nbsp;
+                                                            <input class="btnThirdfNomineeISDCode" id="Button1" style="WIDTH: 20px; HEIGHT: 20px" 
+                                                                    onclick="btnThirdfNomineeISDCode_onclick()"
+                                                    tabindex="9" type="button" value="..." name="btnthirdmobholder" runat="server"/>
+                                            <asp:TextBox ID="txtThirdNomineeMobileNo" TabIndex="7" runat="server" Width="175px" CssClass="InputText" onkeypress="return isDigit(String.fromCharCode(event.keyCode || event.which));"
+                                                MaxLength="13" Height="20px" Columns="35"></asp:TextBox>&nbsp;<font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="PhoneNo">Phone No</label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineePhoneNo" TabIndex="8" runat="server" Width="175px" CssClass="InputText" onkeypress="return isDigit(String.fromCharCode(event.keyCode || event.which));"
+                                                MaxLength="24" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="Fax">Fax</label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeFax" TabIndex="9" runat="server" Width="175px" CssClass="InputText"
+                                                MaxLength="24" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="EmailId">Email Id</label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeEmailId" TabIndex="10" runat="server" Width="250px" CssClass="InputText"
+                                                MaxLength="50" Height="20px" Columns="35"></asp:TextBox>&nbsp;<font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="AadharNo">Aadhar Id</label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeAadhar" TabIndex="11" runat="server" Width="106" CssClass="InputText"
+                                                MaxLength="12" Height="20px" Columns="35"></asp:TextBox>
+                                            <input style="width: 80px; height: 20px" id="btnGetTokenThirdNominee" class="inputButton"
+                                                runat="server" tabindex="34" value="Get Token" type="button" name="btnGetTokenThirdNominee">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label id="lblThirdNomineeVaultRefNumber" class="AadharNo">
+                                                Aadhar Vault Reference 
+														Number</label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeVaultRefNumber" Enabled="true" MaxLength="75" TabIndex="11" runat="server"
+                                                Width="106" CssClass="InputText" Height="20px" Columns="35"></asp:TextBox>
+                                            <input style="width: 80px; height: 20px" id="btnGetAadharThirdNominee" class="inputButton"
+                                                runat="server" tabindex="13" value="Get Aadhar" type="button" name="btnGetAadharThirdNominee">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="auto-style4">Virtual ID (VID)</td>
+                                        <td class="auto-style4">
+                                            <input id="txtVIDThirednominee" maxlength="16" class="InputText" runat="server">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 80px">PAN No.<br>
+                                            <span style="color: red" id="spnThrdNomineePanKraStatus"></span>
+                                        </td>
+                                        <td>
+                                            <input id="chkThirdNomineePanNo" tabindex="12" onclick="return OnThrdNomineePanCheck_Click();"
+                                                type="checkbox" name="chkThirdNomineePanNo" runat="server">
+                                            <asp:TextBox onblur="if(this.value!='') GetKRAStatus('txtThirdNomineePan','spnThrdNomineePanKraStatus');" ID="txtThirdNomineePan"
+                                                TabIndex="13" runat="server" Width="80px" CssClass="InputText" MaxLength="10" Height="20px"
+                                                onchange="txtPAN_onChange(this)" Enabled="False"></asp:TextBox>&nbsp;
+                                            <input accesskey="G" style="width: 40px; height: 20px" id="cmdVerifyPANThrdNominee" class="inputButton"
+                                                tabindex="13" onclick="cmdVerifyPAN_onclick(this)" value="Verify" type="button" name="cmdVerifyPANThrdNominee">
+                                        </td>
+                                    </tr>
+                                     <tr><td> Driving License Number</td>
+                                                    <td> <asp:TextBox ID="txtThirdNomineeDrivingLicense" TabIndex="1" runat="server" Width="100px" CssClass="inputText"
+                                            MaxLength="20" Height="20px"></asp:TextBox></td></tr>
+                                                 <tr><td>Passport Number</td>
+                                                    <td> <asp:TextBox ID="txtThirdNomineePassport" TabIndex="1" runat="server" Width="100px" CssClass="inputText"
+                                            MaxLength="20" Height="20px"></asp:TextBox></td></tr>
+                                    <tr>
+                                        <td style="width: 123px; height: 22px" width="123" align="left">Bank Acct No</td>
+                                        <td style="height: 22px" align="left">
+                                            <asp:TextBox ID="txtThirdNomineeBankAcctNo" TabIndex="13" runat="server" Width="106" CssClass="InputText"
+                                                MaxLength="17" Height="20px"></asp:TextBox><span id="spnThirdNomineeBankAcctNo" style="display: none"><font color="red">
+															* </font></span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 123px; height: 22px" width="123" align="left">Bank Name</td>
+                                        <td style="height: 22px" colspan="3" align="left">
+                                            <asp:TextBox ID="txtThirdNomineeBankAcctName" TabIndex="14" runat="server" Width="250px" CssClass="InputText"
+                                                MaxLength="11" Height="20px"></asp:TextBox>&nbsp;<input style="width: 20px; height: 20px" id="cmdDivIFSCSearchThirdNominee" class="InputButton"
+                                                    tabindex="3" onclick="cmdDivIFSCSearchThirdNominee_onClick();" value="..." type="button" name="cmdDivIFSCSearchThirdNominee" runat="server">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="BankCode">IFSC Code</label></td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeBankCode" TabIndex="15" runat="server" Width="125px" CssClass="InputText"
+                                                onChange="return RequireBankAccNo();" MaxLength="12" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr class="pmlaSupport">
+                                        <td style="width: 166px; height: 22px" width="166">Account Type</td>
+                                        <td style="height: 22px">
+                                            <select style="width: 121px" id="ddlThirdNomineeBankAcctType" tabindex="16" name="ddlThirdNomineeBankAcctType"
+                                                runat="server">
+                                            </select>&nbsp;</td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="ClientId">Client Id</label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeClientId" TabIndex="17" runat="server" Width="125px" CssClass="InputText"
+                                                MaxLength="16" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <label class="NomineeSharePercentage">Nominee Share Percentage </label>
+                                        </td>
+                                        <td>
+                                            <asp:TextBox ID="txtThirdNomineeSharePercentage" TabIndex="18" runat="server" Width="72px" CssClass="InputText"
+                                                MaxLength="6" Height="20px" Columns="35" onchange="DisableSharePercentEqualityFlag_onChange();"></asp:TextBox></td>
+                                    </tr>
+                                    <%-- <tr>
+										<td width="50%" colSpan="2" class="auto-style3"><input id="chkSharePercentageEqualityFlag" tabIndex="50"  type="checkbox" name="chkSharePercentageEqualityFlag"
+												runat="server" >Share Percentage Equality Flag</td>
+										
+									</tr>   --%>
+                                    <tr>
+                                        <td width="50%" colspan="2" class="auto-style3">
+                                            <input id="chkFirstThirdGuardianSameFlag" tabindex="19" type="checkbox" name="chkFirstThirdGuardianSameFlag"
+                                                onclick="FirstThirdGaurdianSame()" runat="server">First Guardian Flag 
+													same</td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td valign="top" align="right">
+                                <!--style="DISPLAY: none" -->
+                                <table id="pnlNomineeDetails3" border="0" cellspacing="1" cellpadding="1" width="100%">
+                                    <tr>
+                                        <td style="text-align:left;">Relationship</td>
+                                        <td>
+                                            <asp:DropDownList ID="ddlThirdNomineeRelationshipCode" TabIndex="20" runat="server" Width="100px" Height="20px"  onchange="return ddlThirdNomineeRelationshipCode_onChange();">
+                                            </asp:DropDownList><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align:left;"><label id="lblFirstNomineeIncapacitationFlag">Nominee Mark for Incapacitation</label></td>
+     
+                                        <td>
+                                            <input id="ChkFirstNomineeIncapacitationFlag" tabindex="12"
+                                                type="checkbox" name="ChkFirstNomineeIncapacitationFlag" runat="server"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align:left;">Minor (Nominee)</td>
+                                        <td>
+                                            <input id="chkThirdNomineeIsMinor" tabindex="21" type="checkbox" onclick="chkThirdNomineeIsMinor_onclick(this.checked)"
+                                                name="chkThirdNomineeIsMinor" runat="server"></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="text-align:left;">Minor Nominee's&nbsp;DOB</td>
+                                        <td>
+                                            <input style="width: 77px; height: 20px" id="txtThirdNomineeDob" class="inputText" tabindex="22" onkeyup="maskDOB(this);"
+                                                value="dd/mm/yyyy" maxlength="10" size="7" name="txtThirdNomineeDob" runat="server"></td>
+                                    </tr>
+                                </table>
+                                <!--style="DISPLAY: none" -->
+                                <table id="pnlApplicantDetails3" style="display: none" border="0" cellspacing="1" cellpadding="1"
+                                    width="100%">
+                                    <%--<tr>
+										<td style="WIDTH: 145px">Minor Holder's Nominee Details
+										</td>
+										<td><input id="chkThirdNomineeIsMinorHldrNominee" tabIndex="41" onclick="chkThirdNomineeIsMinorHldrNominee_onclick(this.checked)"
+												type="checkbox" name="chkThirdNomineeIsMinorHldrNominee" runat="server">
+										</td>
+									</tr>--%>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top" align="left">
+                                <!--style="DISPLAY: none"-->
+                                <%--<table id="pnlMinorNomineeGuardianDetails3" style="display: none" width="100%">
+                                    <tr>
+                                        <td colspan="2" align="left"><strong>Minor Nominee's Guardian Details</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left" height="20">Address Same as
+                                        </td>
+                                        <td>
+                                            <select language="javascript" id="cmbAddressesSameAs3" style="width: 224px" onchange="return cmbAddressesSameAs3_onchange()"
+                                                name="cmbAddressesSameAs3" runat="server">
+                                                <option value="0" selected>Select Address</option>
+                                                <option value="1">Same As Local Address</option>
+                                                <option value="2">Same As Correspondance Address</option>
+                                                <option value="3">Same As Nominee1 Address</option>
+                                                <option value="4">Same As Nominee2 Address</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Guardian Name</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianName" TabIndex="23" runat="server" Width="250px"
+                                                CssClass="InputText" Height="20px" Columns="45"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Address/Bldg</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr1" TabIndex="24" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="36" Height="20px" Columns="35"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Street/Area</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr2" TabIndex="25" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="36" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">
+                                            <label class="locality">Locality </label>
+                                        </td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr3" TabIndex="26" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="36" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">
+                                            <label class="city">City</label></td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr4" TabIndex="27" runat="server" Width="250px"
+                                                CssClass="inputText" MaxLength="36" Height="20px" Columns="35" onchange="return txtThirdMinorNomineeGuardianAddr4_onChange();"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">PIN</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianPin" TabIndex="28" runat="server" Width="72px" CssClass="InputText"
+                                                MaxLength="6" Height="20px" Columns="6"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Mobile No</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianMobile" TabIndex="29" runat="server" Width="175px"
+                                                CssClass="InputText" MaxLength="13" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Phone No</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianPhone" TabIndex="30" runat="server" Width="175px"
+                                                CssClass="InputText" MaxLength="24" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">FAX</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianFax" TabIndex="31" runat="server" Width="175px"
+                                                CssClass="InputText" MaxLength="24" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Email Id</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianEmail" TabIndex="32" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="50" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Aadhar Id</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAadhar" TabIndex="33" runat="server" Width="106"
+                                                CssClass="InputText" MaxLength="12" Height="20px" Columns="6"></asp:TextBox>
+                                            <input style="width: 80px; height: 20px" id="btnGetTokenThirdMinorNomineeGuar" class="inputButton"
+                                                runat="server" tabindex="34" value="Get Token" type="button" name="btnGetTokenThirdMinorNomineeGuar">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td id="tdThrdNomGuardVault" align="left">Aadhar Vault Reference Number</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianVaultRefNo" Enabled="true" MaxLength="75" TabIndex="35"
+                                                runat="server" Width="106" CssClass="InputText" Height="20px" Columns="6"></asp:TextBox>
+                                            <input style="width: 80px; height: 20px" id="btnGetAadharThirdMinorNomineeGuar" class="inputButton"
+                                                runat="server" tabindex="13" value="Get Aadhar" type="button" name="btnGetAadharThirdMinorNomineeGuar">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Virtual ID (VID)</td>
+                                        <td align="left">
+                                            <input id="txtThirdMinorNomineeGuardianVID" enabled="true" maxlength="16" runat="server"
+                                                width="106" class="InputText" height="20px" columns="6">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 80px">PAN No.<br>
+                                            <span style="color: red" id="spnThrdNomineeGrdPanKraStatus"></span>
+                                        </td>
+                                        <td>
+                                            <input id="ChkThrdNomineeGrdPan" tabindex="12" onclick="return OnThrdNomineegrdPanCheck_Click();"
+                                                type="checkbox" name="ChkThrdNomineeGrdPan" runat="server">
+                                            <asp:TextBox onblur="GetKRAStatus('txtThirdMinorNomineeGuardianPan','spnThrdNomineeGrdPanKraStatus');"
+                                                ID="txtThirdMinorNomineeGuardianPan" TabIndex="13" runat="server" Width="80px" CssClass="InputText"
+                                                MaxLength="10" Height="20px" onchange="txtPAN_onChange(this)" Enabled="False"></asp:TextBox>&nbsp;
+													<input accesskey="G" style="width: 40px; height: 20px" id="cmdVerifyPANThrdNomineegrd"
+                                                        class="inputButton" tabindex="13" onclick="cmdVerifyPAN_onclick(this)" value="Verify"
+                                                        type="button" name="cmdVerifyPANThrdNomineegrd">
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>--%>
+                    </td>
+                </tr>
+                 <tr>
+                            <td valign="top" align="left">
+                                <!--style="DISPLAY: none"-->
+                                <table id="pnlMinorNomineeGuardianDetails3" style="display: none" width="100%">
+                                    <tr>
+                                        <td colspan="2" align="left"><strong>Minor Nominee's Guardian Details</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left" height="20">Address Same as
+                                        </td>
+                                        <td>
+                                            <select language="javascript" id="cmbAddressesSameAs3" style="width: 224px" onchange="return cmbAddressesSameAs3_onchange()"
+                                                name="cmbAddressesSameAs3" runat="server" ClientIDMode="Static">
+                                                <option value="0" selected>Select Address</option>
+                                                <option value="1">Same As Local Address</option>
+                                                <option value="2">Same As Correspondance Address</option>
+                                                <option value="3">Same As Nominee1 Address</option>
+                                                <option value="4">Same As Nominee2 Address</option>
+                                            </select>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Guardian Name</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianName" TabIndex="23" runat="server" Width="250px"
+                                                CssClass="InputText" Height="20px" Columns="45"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Address/Bldg</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr1" TabIndex="24" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="36" Height="20px" Columns="35"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Street/Area</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr2" TabIndex="25" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="36" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">
+                                            <label class="locality">Locality </label>
+                                        </td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr3" TabIndex="26" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="36" Height="20px" Columns="35"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">
+                                            <label class="city">City</label></td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAddr4" TabIndex="27" runat="server" Width="250px"
+                                                CssClass="inputText" MaxLength="36" Height="20px" Columns="35" onchange="return txtThirdMinorNomineeGuardianAddr4_onChange();"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">PIN</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianPin" TabIndex="28" runat="server" Width="72px" CssClass="InputText" onkeypress="return isDigit(String.fromCharCode(event.keyCode || event.which));"
+                                                MaxLength="6" Height="20px" Columns="6"></asp:TextBox><font color="red">*</font></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Mobile No</td>
+                                        <td align="left">
+                                                      &nbsp;<asp:Textbox id="txtThirdMinorNomineeGuardianIsdCode" style="WIDTH: 40px; HEIGHT: 20px" tabindex="9"
+                                                    value="91" name="txtThirdMinorNomineeGuardianIsdCode" runat="server"></asp:Textbox>&nbsp;
+                                                            <input class="InputButton" id="btntxtThirdMinorNomineeGuardianIsdCode" style="WIDTH: 20px; HEIGHT: 20px" 
+                                                                    onclick="btntxtThirdMinorNomineeGuardianIsdCode_onclick()"
+                                                    tabindex="9" type="button" value="..." name="btntxtThirdMinorNomineeGuardianIsdCode" runat="server"/>
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianMobile" TabIndex="29" runat="server" Width="175px" onkeypress="return isDigit(String.fromCharCode(event.keyCode || event.which));"
+                                                CssClass="InputText" MaxLength="13" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Phone No</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianPhone" TabIndex="30" runat="server" Width="175px" onkeypress="return isDigit(String.fromCharCode(event.keyCode || event.which));"
+                                                CssClass="InputText" MaxLength="24" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">FAX</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianFax" TabIndex="31" runat="server" Width="175px"
+                                                CssClass="InputText" MaxLength="24" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Email Id</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianEmail" TabIndex="32" runat="server" Width="250px"
+                                                CssClass="InputText" MaxLength="50" Height="20px" Columns="6"></asp:TextBox></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Aadhar Id</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianAadhar" TabIndex="33" runat="server" Width="106"
+                                                CssClass="InputText" MaxLength="12" Height="20px" Columns="6"></asp:TextBox>
+                                            <input style="width: 80px; height: 20px" id="Button2" class="inputButton"
+                                                runat="server" tabindex="34" value="Get Token" type="button" name="btnGetTokenThirdMinorNomineeGuar">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td id="tdThrdNomGuardVault" align="left">Aadhar Vault Reference Number</td>
+                                        <td align="left">
+                                            <asp:TextBox ID="txtThirdMinorNomineeGuardianVaultRefNo" Enabled="true" MaxLength="75" TabIndex="35"
+                                                runat="server" Width="106" CssClass="InputText" Height="20px" Columns="6"></asp:TextBox>
+                                            <input style="width: 80px; height: 20px" id="Button3" class="inputButton"
+                                                runat="server" tabindex="13" value="Get Aadhar" type="button" name="btnGetAadharThirdMinorNomineeGuar">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left">Virtual ID (VID)</td>
+                                        <td align="left">
+                                            <input id="txtThirdMinorNomineeGuardianVID" enabled="true" maxlength="16" runat="server"
+                                                width="106" class="InputText" height="20px" columns="6">
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td style="width: 80px">PAN No.<br>
+                                            <span style="color: red" id="spnThrdNomineeGrdPanKraStatus"></span>
+                                        </td>
+                                        <td>
+                                            <input id="ChkThrdNomineeGrdPan" tabindex="12" onclick="return OnThrdNomineegrdPanCheck_Click();"
+                                                type="checkbox" name="ChkThrdNomineeGrdPan" runat="server">
+                                            <asp:TextBox onblur="if(this.value!='') GetKRAStatus('txtThirdNomineePan','spnThrdNomineePanKraStatus');"
+                                                ID="txtThirdMinorNomineeGuardianPan" TabIndex="13" runat="server" Width="80px" CssClass="InputText"
+                                                MaxLength="10" Height="20px" onchange="txtPAN_onChange(this)" Enabled="False"></asp:TextBox>&nbsp;
+													<input accesskey="G" style="width: 40px; height: 20px" id="cmdVerifyPANThrdNomineegrd"
+                                                        class="inputButton" tabindex="13" onclick="cmdVerifyPAN_onclick(this)" value="Verify"
+                                                        type="button" name="cmdVerifyPANThrdNomineegrd">
+                                        </td>
+                                    </tr>
+                                         <tr>
+                                            <td style="width: 80px">
+                                                <label for="drpThrdNomineeGrdCountry"  id="lblThrdNomineeGrdCountry">Country</label>
+                                            </td>
+                                            <td>
+                                                <asp:DropDownList Style="heigth: 20px" ID="ddlThrdNomineeGrdCountry" TabIndex="6" Width="150" runat="server" onchange="ddlThrdNomineeGrdCountry_onchange()"></asp:DropDownList><font color="red">*</font></td>
+                                        </tr>
+                                              <tr>
+                                                <td style="width: 80px">
+                                                    <label for="drpThrdNomineeGrdState" id="lblThrdNomineeGrdState">State</label>
+                                                </td>
+                                                <td>
+                                                    <asp:DropDownList Style="heigth: 20px" ID="ddlThrdNomineeGrdState" TabIndex="6" Width="150" runat="server"></asp:DropDownList></td>
+                                            </tr>
+                                </table>
+                            </td>
+                        </tr>
+            </table>
+            <table>
+                <tr>
+                        <td>
+                            <input accesskey="N" style="width: 80px; height: 20px" id="cmdSave" class="InputButton" 
+                                tabindex="19"  onclick="return cmdSave_onClick();" value="Save" type="submit" name="cmdSave" runat="server">&nbsp;
+                        </td>
+                        <td>
+                            <input accesskey="S" style="width: 80px; height: 20px" id="cmdUpdate" class="InputButton"
+                                tabindex="20"  value="Update" type="submit" name="cmdUpdate" onclick="return cmdSave_onClick();"
+                                runat="server">&nbsp;
+                             <input accesskey="C" style="width: 80px; height: 20px" id="cmdCancel" class="InputButton"
+                                tabindex="24" value="Delete" type="submit" name="cmdCancel" runat="server">
+                        </td>
+                       
+                    </tr>
+            </table>
+            
+        </form>
+
+         <div style="z-index: 100; border-bottom: #ffffcc 1px solid; position: absolute; filter: CheckerBoard; border-left: #ffffcc 1px solid; background-color: #ffffcc; width: 300px; visibility: hidden; border-top: #ffffcc 1px solid; top: 5px; border-right: #ffffcc 1px solid; left: 28px"
+            id="errorDialog" runat="server">
+            <table id="TblerrorHeader">
+                <tr>
+                    <th>
+                        <font color="#0000f">Validation summary&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+								&nbsp;&nbsp;&nbsp;</font></th>
+                    <th>
+                        <a accesskey="V" id="DisplayErrDialog" onclick="return cmd_DisplayErrDialog_onclick()"
+                            href="#" name="DisplayErrDialog">V </a>
+                    </th>
+                </tr>
+                <tr>
+                    <th>
+                        <table style="display: none" id="Tblerror" runat="server">
+                        </table>
+                    </th>
+                </tr>
+            </table>
+        </div>
+
+
+
+    </div>
+</body>
+</html>

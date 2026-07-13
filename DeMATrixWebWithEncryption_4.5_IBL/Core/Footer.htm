@@ -1,0 +1,58 @@
+<LINK rel="stylesheet" type="text/css" href="css/eDPBOSS.css">
+	<script>
+	var xmlIntrCache = new ActiveXObject("MSXML2.DOMDocument");
+	function getCacheObject()
+	{
+		return xmlIntrCache;
+	}
+	function setCacheObject(objXmlCache)
+	{
+		xmlIntrCache = objXmlCache;
+	}
+	function UpdateCachedInstruction(UpdatedInstr,InstId)
+	{
+		var InstrNode = xmlIntrCache.selectSingleNode("NewDataSet/INSTRUCTIONS[INST_ID = \""+InstId+"\"]");
+
+		InstrNode.selectSingleNode("BO_STATUS").text=UpdatedInstr.selectSingleNode("BO_STATUS").text;
+		InstrNode.selectSingleNode("BO_STATUS_DESCRIPTION").text=UpdatedInstr.selectSingleNode("BO_STATUS_DESCRIPTION").text;;
+		InstrNode.selectSingleNode("LAST_MODIFIED_ON").text=UpdatedInstr.selectSingleNode("LAST_MODIFIED_ON").text;
+
+		return InstrNode;
+	}	
+	function getKeyValueSetting(mKey,mDpType)
+	{
+		try
+		{
+			var xmlKeyValue = new ActiveXObject("MSXML2.DOMDocument");
+			if(mDpType == "NSDL")
+				xmlKeyValue.loadXML(document.all("xmlNSDLKeyValue").innerText); 
+			else if(mDpType == "SYS")
+				xmlKeyValue.loadXML(document.all("xmlSYSKeyValue").innerText); 
+			else 
+				xmlKeyValue.loadXML(document.all("xmlCDSLKeyValue").innerText); 
+				
+			var KeyValueNode = xmlKeyValue.selectSingleNode("NewDataSet/KEY_VALUE[KEY = \""+mKey+"\"]");
+			var KeyValue = KeyValueNode.selectSingleNode("VALUE").text;
+			
+			if(KeyValue == 'true')
+				return true;			
+			else if(KeyValue == 'false')
+				return false;
+			else 
+				return KeyValue;
+		}catch(e)
+		{
+			alert("getKeyValueSetting : Key Value details not available - Key [" + mKey +"],  DP ["+ mDpType + "] Execption : " +  e.description );
+		}
+	}
+	</script>
+	<BODY tabindex="-1" class="BodyColoured" topmargin="0" leftmargin="0">
+		<P>&nbsp;</P>
+		<span id="xmlCmBpCcDtls"></span>
+		<span id="xmlReleaseInstr"></span>
+		<span id="xmlInstrDtls"></span>
+		<span id="xmlNSDLKeyValue"></span>
+		<span id="xmlCDSLKeyValue"></span>
+		<span id="xmlSYSKeyValue"></span>
+		<span id="XMLExchangeMKTFTT"></span>
+	</BODY>

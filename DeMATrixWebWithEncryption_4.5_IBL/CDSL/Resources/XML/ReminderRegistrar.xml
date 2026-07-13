@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="BUSINESS_DATE" dbval="BUSINESS_DATE"></KEY>
+		<KEY name="SR_NO" dbval="SR_NO"></KEY>
+		<KEY name="DESIGNATION" dbval="DESIGNATION"></KEY>
+		<KEY name="REGISTRAR" dbval="REGISTRAR_NAME"></KEY>
+		<KEY name="REGISTRAR_ADDRESS" dbval="REGISTRAR_ADDRESS"></KEY>
+		<KEY name="REGISTRAR_ADDRESS1" dbval="REGISTRAR_ADDRESS1"></KEY>
+		<KEY name="REGISTRAR_ADDRESS2" dbval="REGISTRAR_ADDRESS2"></KEY>
+		<KEY name="REGISTRAR_ADDRESS3" dbval="REGISTRAR_ADDRESS3"></KEY>
+		<KEY name="REGISTRAR_ADDRESS4" dbval="REGISTRAR_ADDRESS4"></KEY>
+		<KEY name="ISIN" dbval="ISIN"></KEY>
+		<KEY name="COMPANY_NAME" dbval="COMPANY_NAME"></KEY>
+		<KEY name="PERSON_INCHARGE" dbval="PERSON_INCHARGE"></KEY>		
+		<KEY name="DP_NAME" dbval="DP_NAME"></KEY>
+	</KEYS>
+	<LETTERBODY>
+	<TEXTBLOCK1>
+	
+Address mismatch found in following dispatches, Please confirm the details.
+	
+	</TEXTBLOCK1>
+	<TABLEBLOCK1>
+			<col lineno="1" colname="Sr No" maxlen="5" datatype="text" dateformat="" align="left" decimal="" dbfield="ID"></col>
+			<col lineno="1" colname="Dispatch Sr No" maxlen="20" datatype="number" dateformat="" align="left" decimal="" dbfield="Dispatch_Sr_No"></col>
+			<col lineno="1" colname="Register Code" maxlen="20" datatype="number" dateformat="" align="left" decimal="" dbfield="Register_Code"></col>
+	</TABLEBLOCK1>
+		<TEXTBLOCK>
+Date:#BUSINESS_DATE#
+Ref No. #SR_NO#
+To,
+The #REGISTRAR#
+#REGISTRAR_ADDRESS#
+#REGISTRAR_ADDRESS1#
+#REGISTRAR_ADDRESS2#
+#REGISTRAR_ADDRESS3#
+#REGISTRAR_ADDRESS4#
+
+Subject:  Non-Receipt of Rejected shares sent for Demat 
+
+
+Dear Sir / Madam,
+This has reference to our request sent for dematerialization as per the list attached which are been 
+rejected by you in the system.
+
+Since many days passed after the rejection and we have not received the Physical shares 
+for the below mentioned shares. Hence, we request you to please look 
+into the matter urgently and let us know about the present status at the earliest.
+
+Thanking You,
+
+Yours Faithfully
+
+For #DP_NAME#
+	
+Authorised Signatory.
+--------------------------------------------------------------------------------
+ISIN: #ISIN#       Name: #COMPANY_NAME#
+--------------------------------------------------------------------------------
+		</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="Sr No" maxlen="5" datatype="text" dateformat="" align="left" decimal="" dbfield="ID"></col>
+			<col lineno="1" colname="DRN No" maxlen="6" datatype="number" dateformat="" align="left" decimal="" dbfield="DRN"></col>
+			<col lineno="1" colname="Client ID" maxlen="16" datatype="text" dateformat="" align="left" decimal="" dbfield="CLIENT_ID"></col>
+			<col lineno="1" colname="Quantity" maxlen="10" datatype="decimal" dateformat="" align="right" decimal="three" dbfield="REQUEST_QTY"></col>
+			<col lineno="1" colname="No of Certs" maxlen="10" datatype="text" dateformat="" align="right" decimal="" dbfield="NO_OF_CERTIFICATES"></col>
+			<col lineno="1" colname="DRF No" maxlen="6" datatype="text" dateformat="" align="left" decimal="" dbfield="SLIP_NO"></col>
+			<col lineno="1" colname="Rej Date" maxlen="10" datatype="text" dateformat="" align="left" decimal="" dbfield="LAST_MODIFIED_ON"></col>
+			<col lineno="1" colname="Elapsed Days" maxlen="12" datatype="text" dateformat="" align="right" decimal="" dbfield="ELAPSED_DAYS"></col>
+		</TABLEBLOCK>
+	</LETTERBODY>
+</HEAD>

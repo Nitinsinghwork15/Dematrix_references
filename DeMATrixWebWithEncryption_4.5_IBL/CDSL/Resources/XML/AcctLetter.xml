@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+<HEAD>
+	<KEYS>
+		<KEY name="ACCT_ID" dbval="ACCT_ID"></KEY>
+		<KEY name="CLIENT_NAME" dbval="CLIENT_NAME"></KEY>
+		<KEY name="ADDRESS_1" dbval="ADDRESS_1"></KEY>
+		<KEY name="ADDRESS_2" dbval="ADDRESS_2"></KEY>
+		<KEY name="ADDRESS_3" dbval="ADDRESS_3"></KEY>
+		<KEY name="ZIP" dbval="ZIP"></KEY>
+		<KEY name="ENTRY_DATE" dbval="ENTRY_DATE"></KEY>
+		<KEY name="DOC_MISSING" dbval="DOC_MISSING"></KEY>
+		<KEY name="DATE" dbval="DATE"></KEY>
+		
+	</KEYS>
+<LETTERBODY>
+<TEXTBLOCK>
+Ref No: #ACCT_ID#															Date: #DATE#
+To,
+#CLIENT_NAME#                                               
+#ADDRESS_1#
+#ADDRESS_2#
+#ADDRESS_3#
+#ZIP#
+	
+Dear Sir,
+
+Sub : Reminder letter for documents not received for account opening
+
+With reference to your demat account opening form submitted by you 
+as on #ENTRY_DATE#.We wish to inform you that some of the documents/information 
+are incomplete to proceed for activating your demat account. 
+We request you to submit the following at the earliest:
+</TEXTBLOCK>
+		<TABLEBLOCK>
+			<col lineno="1" colname="Sr No" maxlen="20" datatype="text" dateformat ="" align ="left" decimal="" dbfield=" "> </col>
+			<col lineno="1" colname="Missing Docs" maxlen="60" datatype="text" dateformat ="" align ="left" decimal="" dbfield="DOC_MISSING"> </col>
+		</TABLEBLOCK>
+<TEXTBLOCK>	
+Kindly mention the above refernce while submitting the same. Please note that your 		
+account will not be activated untill the discrepancies are fulfilled.
+
+
+Thanking you
+Yours truly,
+</TEXTBLOCK>
+</LETTERBODY>
+</HEAD>
